@@ -1,0 +1,72 @@
+{
+ "script": "scripts/04b_agent_sample_new_consensus.py",
+ "modo_prueba": false,
+ "argumentos": {
+  "consenso": "outputs/consensus/panel3/consensus_3raters.parquet",
+  "columnas": "nivel+minutos+share",
+  "out_dir": "outputs/consensus/agentes",
+  "modo_prueba": false
+ },
+ "comprobaciones": {
+  "14_clases": true,
+  "suma_1200": true,
+  "suma_300": true,
+  "asignacion_respetada": true,
+  "minimo_12_o_clase_entera": true,
+  "anidada_por_u": true,
+  "semilla": true,
+  "consenso_multiproveedor": true,
+  "dos_instancias_por_tarea": true,
+  "elegibles_son_L2_o_mas": true,
+  "nivel_del_consenso": true,
+  "share_y_minutos_del_consenso": true,
+  "determinista": true,
+  "oficiales_intactos": true
+ },
+ "commit": "5ec2d1662d33d4fba5fda837c453adaf5139a320",
+ "fecha": "2026-12-19T07:21:04",
+ "entradas_sha256": {
+  "consenso": "3d442642b34b31db2bd86439481919257eb6c18f841e17effdd71c26a3082ca7",
+  "adi_tarea_original": "7735d58e9afc8077ef5fa046aa15724f15fcba58e8feb9f41622af5298544879",
+  "adi_tarea_sandbox": "cb693e1688aace99eb79b9f9be92c8c838e6aac5cfa65e59f2a0cd5be58a9ae1",
+  "script_03b": "8db5901a488a58d03ab9e0cc423d813a81dedee10c900b1b1af63db6f5b38880",
+  "script_04b": "c14e77a7a78debe4665b5cc4a54c5b284aca1be2b193adbb52117dff652fee64"
+ },
+ "salidas_03b_sha256": {
+  "data/processed/agent_sample.csv": "043494d8e7431b5480654d5553c602bb6dd21aaaf88f02cb5455c2adbc749cc4",
+  "data/processed/agent_instances.csv": "f608af673b8920f8725e8c921ba9e5e2781cc3e416f07deb65290f127be9fa54",
+  "data/processed/agent_task_classes.parquet": "c0b7f613fb11cb053922535ceb62fe11332b3fd1f8bc2832cd8a608438a190bb",
+  "outputs/tables/agent_sample_allocation.csv": "dad4c3c44ef32933948061f4b7e37913fdba51de5307551a0f0a7fc67be14860",
+  "outputs/tables/agent_sample_summary.json": "ebf1c737f8c9d4825a64bade08cbb90dbf6ba928f292c8d47b3663e8d4fad399"
+ },
+ "salidas_sha256": {
+  "agent_sample_newconsensus.csv": "043494d8e7431b5480654d5553c602bb6dd21aaaf88f02cb5455c2adbc749cc4",
+  "agent_instances_newconsensus.csv": "f608af673b8920f8725e8c921ba9e5e2781cc3e416f07deb65290f127be9fa54",
+  "agent_task_classes_newconsensus.parquet": "c0b7f613fb11cb053922535ceb62fe11332b3fd1f8bc2832cd8a608438a190bb",
+  "agent_sample_allocation_newconsensus.csv": "dad4c3c44ef32933948061f4b7e37913fdba51de5307551a0f0a7fc67be14860",
+  "agent_sample_summary_newconsensus.json": "ebf1c737f8c9d4825a64bade08cbb90dbf6ba928f292c8d47b3663e8d4fad399"
+ },
+ "oficiales_sha256": {
+  "data/processed/agent_sample.csv": "30253c627ce8a6534285fdea6374c8a5bf7d0eec5ad7c52daec2e1d0d50da845",
+  "data/processed/agent_instances.csv": "8f9bb68ebe6bd3d5ed7e72f1cdfa9e905f980bf841194844222d579e9a847dfb",
+  "data/processed/agent_task_classes.parquet": "05a1933a0585973d6c957fb24db6888d48678382d2830e3d6a9a62ebdeb70ff9",
+  "outputs/tables/agent_sample_allocation.csv": "9a95008c95128bcab6598d2776d0c2baa5256abdec45bdf2112b46a9370da347",
+  "outputs/tables/agent_sample_summary.json": "ad83dd0fe78996a94911e164265c3d186f34604299fdc65e9b4f763b7ba8ddbe"
+ },
+ "consenso_manifiesto": {
+  "commit": "5ec2d1662d33d4fba5fda837c453adaf5139a320",
+  "fecha": "2026-12-19T07:20:46",
+  "etiqueta": "",
+  "pendientes": [
+   "PENDIENTE P04-1: corrida con --regla-par min --regla-par-continuas mediana; requiere ratificación",
+   "PENDIENTE P04-2: variante de D_o que sirve de criterio",
+   "PENDIENTE P04-3: calificación inválida; corrida con --faltantes detener",
+   "PENDIENTE P04-4: no aplica a 04a; se fija en 04b con --columnas (minutos y share de la muestra de agentes)",
+   "PENDIENTE P04-5: G2b-8: kappa entre versiones calculado; piloto ['0.40.19'], corrida ['0.40.22']; kappa_w = 1.0000, n = 50",
+   "PENDIENTE P04-6: Sonnet del ADI sin ID exacto del modelo (modelo='sonnet'); falta ratificar que se acepta y se declara",
+   "PENDIENTE P04-7: test-retest de sonnet: brecha mínima 57.57 días (cumple >= 7)",
+   "PENDIENTE P04-7: sin test-retest de openai",
+   "PENDIENTE P04-7: sin test-retest de gemma"
+  ]
+ }
+}

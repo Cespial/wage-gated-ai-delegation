@@ -1,0 +1,50 @@
+archivo,MB,licencia,filas,columnas,anios,paises,clasificacion
+data/raw/ilostat/EAR_EHRA_SEX_OCU_CUR_NB_A_2026-12-14.csv.gz,0.88,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,136896,12.0,1991–2025,136.0,CUR_TYPE; OCU_ISCO08; OCU_ISCO88; OCU_SKILL
+data/raw/ilostat/EAR_EHRA_SEX_OCU_NB_A_2026-12-14.csv.gz,0.33,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,48290,11.0,1969–2025,138.0,OCU_ISCO08; OCU_ISCO88; OCU_SKILL
+data/raw/ilostat/EAR_EMTA_SEX_OCU_CUR_NB_A_2026-12-14.csv.gz,1.88,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,238096,12.0,1989–2025,162.0,CUR_TYPE; OCU_ISCO08; OCU_ISCO88; OCU_SKILL
+data/raw/ilostat/EES_TEES_SEX_OC2_NB_A_2026-12-14.csv.gz,1.53,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,219897,11.0,1991–2025,159.0,OC2_ISCO08; OC2_ISCO88
+data/raw/ilostat/EMP_NIFL_SEX_OC2_NB_A_2026-12-14.csv.gz,0.76,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,125836,10.0,1999–2025,130.0,OC2_ISCO08; OC2_ISCO88
+data/raw/ilostat/EMP_NIFL_SEX_OCU_NB_A_2026-12-14.csv.gz,0.42,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,62845,11.0,1999–2025,142.0,OCU_ISCO08; OCU_ISCO88; OCU_SKILL
+data/raw/ilostat/EMP_TEMP_AGE_OC2_NB_A_2026-12-14.csv.gz,1.54,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,217287,11.0,1991–2025,160.0,AGE_YTHADULT; OC2_ISCO08; OC2_ISCO88
+data/raw/ilostat/EMP_TEMP_SEX_AGE_OCU_NB_A_2026-12-14.csv.gz,8.21,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,1241299,12.0,1982–2025,178.0,AGE_10YRBANDS; AGE_AGGREGATE; AGE_YTHADULT; OCU_ISCO08; OCU_ISCO88; OCU_SKILL
+data/raw/ilostat/EMP_TEMP_SEX_IFL_OCU_NB_A_2026-12-14.csv.gz,1.33,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,188017,12.0,1999–2025,142.0,IFL_NATURE; OCU_ISCO08; OCU_ISCO88; OCU_SKILL
+data/raw/ilostat/EMP_TEMP_SEX_OC2_NB_A_2026-12-14.csv.gz,1.58,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,222239,11.0,1991–2025,160.0,OC2_ISCO08; OC2_ISCO88
+data/raw/ilostat/EMP_TEMP_SEX_OCU_NB_A_2026-12-14.csv.gz,1.8,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,245143,11.0,1969–2026,296.0,OCU_ISCO08; OCU_ISCO68; OCU_ISCO88; OCU_SKILL
+data/raw/ilostat/HOW_TEMP_SEX_OC2_NB_A_2026-12-14.csv.gz,1.11,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,195170,10.0,1992–2025,142.0,OC2_ISCO08; OC2_ISCO88
+data/raw/ilostat/HOW_TEMP_SEX_OCU_NB_A_2026-12-14.csv.gz,0.58,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,103394,11.0,1991–2025,171.0,OCU_ISCO08; OCU_ISCO88; OCU_SKILL
+data/raw/ilostat/metadata/ilostat_dic_classif1_2026-12-14.csv,0.08,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,1343,2.0,,,
+data/raw/ilostat/metadata/ilostat_dic_ref_area_2026-12-14.csv,0.01,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,327,2.0,,327.0,
+data/raw/ilostat/metadata/ilostat_dic_sex_2026-12-14.csv,0.0,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,4,2.0,,,
+data/raw/ilostat/metadata/ilostat_toc_indicators_2026-12-14.csv,2.73,CC BY 4.0 (desde 3 may 2023) — https://www.ilo.org/rights-and-permissions,1971,25.0,,,
+data/raw/wdi/wdi_FP.CPI.TOTL_2026-12-14.zip,0.1,CC BY 4.0 (+ términos de datasets; License_Type 'CC BY-4.0' en los 5 indicadores) — https://www.worldbank.org/ext/en/legal/terms-conditions/datasets,266,71.0,1960–2025,266.0,ISO3 + agregados; indicador FP.CPI.TOTL
+data/raw/wdi/wdi_NY.GDP.PCAP.PP.KD_2026-12-14.zip,0.09,CC BY 4.0 (+ términos de datasets; License_Type 'CC BY-4.0' en los 5 indicadores) — https://www.worldbank.org/ext/en/legal/terms-conditions/datasets,266,71.0,1990–2025,266.0,ISO3 + agregados; indicador NY.GDP.PCAP.PP.KD
+data/raw/wdi/wdi_PA.NUS.FCRF_2026-12-14.zip,0.07,CC BY 4.0 (+ términos de datasets; License_Type 'CC BY-4.0' en los 5 indicadores) — https://www.worldbank.org/ext/en/legal/terms-conditions/datasets,266,71.0,1960–2025,266.0,ISO3 + agregados; indicador PA.NUS.FCRF
+data/raw/wdi/wdi_PA.NUS.PPP_2026-12-14.zip,0.07,CC BY 4.0 (+ términos de datasets; License_Type 'CC BY-4.0' en los 5 indicadores) — https://www.worldbank.org/ext/en/legal/terms-conditions/datasets,266,71.0,1990–2025,266.0,ISO3 + agregados; indicador PA.NUS.PPP
+data/raw/wdi/wdi_PA.NUS.PRVT.PP_2026-12-14.zip,0.07,CC BY 4.0 (+ términos de datasets; License_Type 'CC BY-4.0' en los 5 indicadores) — https://www.worldbank.org/ext/en/legal/terms-conditions/datasets,266,71.0,1990–2025,266.0,ISO3 + agregados; indicador PA.NUS.PRVT.PP
+data/raw/wdi/wdi_countries_2026-12-14.json,0.11,CC BY 4.0 (+ términos de datasets; License_Type 'CC BY-4.0' en los 5 indicadores) — https://www.worldbank.org/ext/en/legal/terms-conditions/datasets,296,10.0,,296.0,ISO3; incomeLevel (FY actual)
+data/raw/adi/release_v2026.1/adi_isco.csv,0.05,"CC BY 4.0 (Zenodo 10.5281/zenodo.23552918, campo license) — https://zenodo.org/api/records/23552918",433,13.0,,,ISCO-08 4 díg. (433)
+data/raw/adi/release_v2026.1/adi_pais.csv,0.01,"CC BY 4.0 (Zenodo 10.5281/zenodo.23552918, campo license) — https://zenodo.org/api/records/23552918",146,10.0,2019–2025,146.0,ISO3; ISCO 2d/1d; grupo de ingreso WB FY2026
+data/raw/adi/release_v2026.1/adi_tarea.csv,3.52,"CC BY 4.0 (Zenodo 10.5281/zenodo.23552918, campo license) — https://zenodo.org/api/records/23552918",18796,14.0,,,O*NET 30.2 Task ID
+data/raw/adi/release_v2026.1/ratings_sonnet.jsonl.gz,0.2,"CC BY 4.0 (Zenodo 10.5281/zenodo.23552918, campo license) — https://zenodo.org/api/records/23552918",18796,,,,O*NET Task ID; rúbrica v1
+data/raw/adi/release_v2026.1/ratings_haiku.jsonl.gz,0.21,"CC BY 4.0 (Zenodo 10.5281/zenodo.23552918, campo license) — https://zenodo.org/api/records/23552918",18799,,,,O*NET Task ID; rúbrica v1
+data/raw/adi/rubrica_v1.md,0.0,"CC BY 4.0 (Zenodo 10.5281/zenodo.23552918, campo license) — https://zenodo.org/api/records/23552918",,,,,SHA-256 bcd076fb705f0f36…
+data/raw/adi/delegation-divide-v2026.1.zip,9.2,"CC BY 4.0 (Zenodo 10.5281/zenodo.23552918, campo license) — https://zenodo.org/api/records/23552918",,,,,repositorio completo del ADI (código y datos derivados)
+data/raw/onet/db_30_2_text.zip,13.44,CC BY 4.0 — https://web.archive.org/web/20260413054034/https://www.onetcenter.org/license_db.html,18796,7.0,,,O*NET-SOC 2019 (923 ocupaciones con tareas); 42 archivos; filas = Task Statements
+data/raw/onet/db_31_0_text.zip,13.18,CC BY 4.0 — https://web.archive.org/web/20260413054034/https://www.onetcenter.org/license_db.html,18838,7.0,,,O*NET-SOC 2019 (923 ocupaciones con tareas); 47 archivos; filas = Task Statements
+data/raw/aei/labor_market_impacts/job_exposure.csv,0.04,"Datos CC BY, código MIT (README; la etiqueta HF dice 'mit') — https://huggingface.co/datasets/Anthropic/EconomicIndex/raw/main/README.md",756,3.0,,,occ_code; title; observed_exposure
+data/raw/aei/labor_market_impacts/task_penetration.csv,1.89,"Datos CC BY, código MIT (README; la etiqueta HF dice 'mit') — https://huggingface.co/datasets/Anthropic/EconomicIndex/raw/main/README.md",17998,2.0,,,task; penetration
+data/raw/aei/release_2026_06_26/data_documentation.md,0.01,"Datos CC BY, código MIT (README; la etiqueta HF dice 'mit') — https://huggingface.co/datasets/Anthropic/EconomicIndex/raw/main/README.md",,,,,documentación
+data/raw/crosswalks/ISCO_SOC_Crosswalk.xls,0.31,Dominio público EE. UU. — https://web.archive.org/web/20261212024131/https://www.bls.gov/bls/linksite.htm,1125,6.0,,,"ISCO-08 ↔ SOC 2010 (BLS, ago 2012, act. jun 2015); 2 hojas"
+data/raw/oews/oesm25all.zip,78.75,Dominio público EE. UU. — https://web.archive.org/web/20261212024131/https://www.bls.gov/bls/linksite.htm,ver oews_quality.json (830 ocup. detalladas nacionales),,2025 (mayo),1.0,SOC 2018; NAICS; áreas EE. UU.
+data/raw/prices/price_anthropic_2026-12-14.html,0.81,"Páginas públicas; instantánea como evidencia, no se redistribuye",,,,,HTML crudo
+data/raw/prices/price_deepseek_2026-12-14.html,0.03,"Páginas públicas; instantánea como evidencia, no se redistribuye",,,,,HTML crudo
+data/raw/prices/price_gemini_2026-12-14.html,0.16,"Páginas públicas; instantánea como evidencia, no se redistribuye",,,,,HTML crudo
+data/raw/prices/price_openai_2026-12-14.html,0.62,"Páginas públicas; instantánea como evidencia, no se redistribuye",,,,,HTML crudo
+data/processed/adi_isco1.parquet,0.01,derivado de este proyecto (hereda licencias de sus insumos),27,8.0,,,
+data/processed/adi_isco2.parquet,0.01,derivado de este proyecto (hereda licencias de sus insumos),120,8.0,,,
+data/processed/adi_pairs_isco_task.parquet,0.4,derivado de este proyecto (hereda licencias de sus insumos),30549,4.0,,,
+data/processed/coverage_matrix.csv,0.04,derivado de este proyecto (hereda licencias de sus insumos),146,50.0,,146.0,
+data/processed/crosswalk_isco_soc.parquet,0.04,derivado de este proyecto (hereda licencias de sus insumos),1132,14.0,,,
+data/processed/crosswalk_soc2018_isco.parquet,0.01,derivado de este proyecto (hereda licencias de sus insumos),2712,5.0,,,
+data/processed/isco4_weights.parquet,0.01,derivado de este proyecto (hereda licencias de sus insumos),433,6.0,,,
+data/processed/oews_relative_wages.parquet,0.01,Dominio público EE. UU. — https://web.archive.org/web/20261212024131/https://www.bls.gov/bls/linksite.htm,80,10.0,,,

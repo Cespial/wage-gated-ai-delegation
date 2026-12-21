@@ -1,0 +1,24 @@
+{
+ "oews_detalladas": 830,
+ "emp_total": 155481840.0,
+ "sin_salario": [],
+ "solo_anual_n": 58,
+ "BLS_sin_puente": [],
+ "BLS_emp_sin_puente_pct": 0.0,
+ "IBS_sin_puente": [],
+ "IBS_emp_sin_puente_pct": 0.0,
+ "n_isco2": 40,
+ "isco2_sin_dato": [],
+ "max_dif_r_BLS_IBS": 0.0,
+ "r_min": [
+  "23",
+  0.690452328418397
+ ],
+ "r_max": [
+  "54",
+  1.2914140453612881
+ ],
+ "isco2_n_soc_lt3": [
+  "63"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "filas": 1200,
+ "pendientes": 0,
+ "excluidas": 0,
+ "costo_imputado": 0,
+ "hinst_con_una_sola_estimacion": 0,
+ "max_dif_relativa_con_el_costo_del_cli": 0.5297860847855808,
+ "max_dif_relativa_con_el_costo_del_cli_tramo_alto": null,
+ "neto_disponible": true,
+ "ejecuciones_tramo_100k_prompt_medio_mayor": 0,
+ "freno_tramo_haiku": {
+  "tope_pct": 5,
+  "numerador": 0,
+  "denominador": 600,
+  "pct": 0.0,
+  "falla": false,
+  "definicion": "numerador: ejecuciones de Haiku en el tramo alto por falta de medida válida; denominador: ejecuciones de la configuración Haiku, de instancias no excluidas, con tokens medidos"
+ },
+ "tramo_haiku": {
+  "regla": "turno = llamada real al modelo (uso_por_turno.resumen.prompt_medio); medio <= 100000: tramo bajo; mayor: toda la ejecución en el tramo alto",
+  "tope_tokens": 100000.0,
+  "ejecuciones": 600,
+  "tramo_bajo": 600,
+  "tramo_alto": 0,
+  "sin_tokens_costo_imputado": 0,
+  "por_origen": {
+   "medio": 600,
+   "sin_medida_total_bajo": 0,
+   "sin_medida_cota": 0
+  },
+  "tramo_alto_por_medio": [],
+  "sin_medida_en_tramo_alto_por_cota": [],
+  "sin_medida_en_tramo_bajo_por_total": [],
+  "tramo_bajo_con_alguna_llamada_mayor_100k": 3,
+  "con_mas_de_un_modelo": 0,
+  "lista_con_mas_de_un_modelo": [],
+  "otras_configuraciones_con_haiku_auxiliar": {
+   "tramo_bajo": 0,
+   "tramo_alto": 0
+  },
+  "costo_total_usd_1h": {
+   "aplicado": {
+    "bruto": 7.81425746,
+    "neto": 7.38343346
+   },
+   "otro_tramo": {
+    "bruto": 39.0712873,
+    "neto": 36.9171673
+   },
+   "todas_en_tramo_bajo": {
+    "bruto": 7.81425746,
+    "neto": 7.38343346
+   },
+   "todas_en_tramo_alto": {
+    "bruto": 39.0712873,
+    "neto": 36.9171673
+   }
+  }
+ },
+ "lista_pendientes": [],
+ "sha256_precios": "406e0e1c51114b451668211a83def660977eed9690ea31cd130e24b1e7b3152e",
+ "sha256_muestra": "043494d8e7431b5480654d5553c602bb6dd21aaaf88f02cb5455c2adbc749cc4",
+ "sha256_script": "8d368a8a773eae58a2694c6ecb94cd0f22b2bfded5351a5e7528e7de11d70c0c",
+ "commit": "368431c88254fad1dbbc8e1b2b2c4154291fb24d",
+ "salidas_sha256": {
+  "agent_runs.parquet": "8e979102fc31ec4511f2f60665640ee7df15e0e990c6d79f29494f6c72b247ad"
+ }
+}

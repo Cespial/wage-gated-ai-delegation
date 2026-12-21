@@ -1,0 +1,274 @@
+{
+ "script": "analysis/wd_run.py",
+ "modo": "oficial",
+ "modo_prueba": false,
+ "B": 1000,
+ "semilla": 20261214,
+ "calificador_fallido": null,
+ "panel_S0": [
+  "sonnet",
+  "openai",
+  "gemma"
+ ],
+ "ejes_no_disponibles": [
+  "tareas/ESCO: no disponible: ESCO: descarga manual pendiente",
+  "informalidad nacional: sin serie a 2 dígitos en el inventario"
+ ],
+ "exclusiones": {
+  "paises": {
+   "MDG": {
+    "pais": "Madagascar",
+    "anio_ingreso": 2022,
+    "origen": "horario",
+    "factor_sensibilidad": 1000.0,
+    "motivo": "criterio: se excluye el país cuya serie de ingreso usada da un salario horario medio en US$ de 2024 más de 100 veces menor que el del siguiente país más bajo, si la fuente marca ruptura y la serie anterior del mismo país en moneda nacional lo contradice. Comprobado sobre los 100 países del panel; solo MDG lo cumple: 0,0008 US$ por hora frente a 0,37 de NGA, el siguiente (unas 463 veces, ponderado por asalariados; 0,31 y unas 381 veces, ponderado por empleo). Fuente: ILOSTAT, serie horaria de 2022 (BX:220, obs_status B), 3,649 ariary por hora (TOTAL) frente a 1.301,211 en 2015 (BA:7423), unas 357 veces menos. Se desconoce la causa y el factor del error",
+    "decision": "autor principal, 21 dic 2026, 12:42 PM (UTC-5), docs/decisions.md",
+    "nota_factor": "el factor 1.000 es un caso ilustrativo inferido, no una corrección estimada ni un dato documentado por ILOSTAT; el salario publicado se puede leer como cota inferior",
+    "en_el_panel": true
+   }
+  },
+  "alcance": "S0 y todas las especificaciones y sensibilidades, también todos los ejes de países; excepción: robustness_madagascar.csv",
+  "muestra_validada": {
+   "estrictos": 88,
+   "bajo": 7,
+   "medio_bajo": 17,
+   "medio_alto": 27,
+   "alto": 37,
+   "h2a": 46,
+   "h3c": 85,
+   "horario": 66
+  },
+  "muestra_analizada": {
+   "estrictos": 87,
+   "bajo": 6,
+   "medio_bajo": 17,
+   "medio_alto": 27,
+   "alto": 37,
+   "h2a": 45,
+   "h3c": 84,
+   "horario": 65
+  }
+ },
+ "decisiones": {
+  "pa2": {
+   "id": "PA-2",
+   "valor": "correr_y_rehacer",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa3": {
+   "id": "PA-3",
+   "valor": "sorteo",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa4": {
+   "id": "PA-4",
+   "valor": "onet_soc",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa5_dirichlet": {
+   "id": "PA-5",
+   "valor": "por_soc",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa5_r": {
+   "id": "PA-5",
+   "valor": "fija",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa6": {
+   "id": "PA-6",
+   "valor": "media_Mc",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa7_criterio": {
+   "id": "PA-7",
+   "valor": "puntual",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa7_grupos": {
+   "id": "PA-7",
+   "valor": "cuatro",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa8": {
+   "id": "PA-8",
+   "valor": "union",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa9": {
+   "id": "PA-9",
+   "valor": "excluir",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa10": {
+   "id": "PA-10",
+   "valor": "ponderada",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa11": {
+   "id": "PA-11",
+   "valor": "estudentizado",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa12": {
+   "id": "PA-12",
+   "valor": "una_cada_vez",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa13": {
+   "id": "PA-13",
+   "valor": "ejes_y_nucleo",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa14": {
+   "id": "PA-14",
+   "valor": "clase",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa15": {
+   "id": "PA-15",
+   "valor": "no_viables",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa16": {
+   "id": "PA-16",
+   "valor": "base",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa17": {
+   "id": "PA-17",
+   "valor": "promedio",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pn1": {
+   "id": "PN-1",
+   "valor": "BLS",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pn2": {
+   "id": "PN-2",
+   "valor": "comun",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pn4": {
+   "id": "PN-4",
+   "valor": "mediana_simple",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pn6": {
+   "id": "PN-6",
+   "valor": "respaldo_1_digito",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pn7": {
+   "id": "PN-7",
+   "valor": "excluir",
+   "estado": "decidida (docs/decisions.md)"
+  },
+  "pa18": {
+   "id": "PA-18",
+   "valor": null,
+   "estado": "no exigida: corrida sin --nivel-b (n3=pa18_solo_con_nivel_b)"
+  }
+ },
+ "entradas": {
+  "consenso": "outputs/consensus/panel3_retests/consensus_3raters.parquet",
+  "ratings": "outputs/consensus/panel3_retests/ratings_long.parquet",
+  "acuerdo": "outputs/consensus/panel3_retests/agreement.csv",
+  "man04a": "outputs/consensus/panel3_retests/run_manifest.json",
+  "man04b": "outputs/consensus/agentes/run_manifest_04b.json",
+  "muestra": "outputs/consensus/agentes/agent_sample_newconsensus.csv",
+  "clases": "outputs/consensus/agentes/agent_task_classes_newconsensus.parquet",
+  "tareas_meta": "data/interim/04c_BLS_v2/tasks_meta.parquet",
+  "enlaces": "data/interim/04c_BLS_v2/pairs_links.parquet",
+  "ejecuciones": "outputs/tables/agent_runs.parquet",
+  "panel": "data/interim/04d_definitivo_v3/country_panel.parquet",
+  "pesos4": "data/processed/isco4_weights.parquet",
+  "oews": "data/processed/oews_relative_wages.parquet",
+  "precios": "data/processed/price_table.csv",
+  "adi": "data/raw/adi/release_v2026.1/adi_tarea.csv",
+  "haiku": "data/raw/adi/release_v2026.1/ratings_haiku.jsonl.gz",
+  "inf04c": "data/interim/04c_BLS_v2/pairs_links_report.json",
+  "inf04d": "data/interim/04d_definitivo_v3/country_panel_report.json",
+  "inf04e": "outputs/tables/agent_runs_report.json"
+ },
+ "entradas_sha256": {
+  "consenso": "3d442642b34b31db2bd86439481919257eb6c18f841e17effdd71c26a3082ca7",
+  "ratings": "f2408a869dba04b5f13ce78b1548b2a042f63b2cb3065197471bde27dd3c9fbf",
+  "acuerdo": "12f0d6e3dd618624fcce62f13780f9c37f33a3b13f5903ede59d13f1326127d4",
+  "man04a": "361e15189815b5f9073555c25cd9c1d512b7a185cdd13b80243e92ac5ef24cc3",
+  "man04b": "06d18d9e82aa503f1d4d29b7ae559c128caa2f9b16402fce56da744a1ee7ac54",
+  "muestra": "043494d8e7431b5480654d5553c602bb6dd21aaaf88f02cb5455c2adbc749cc4",
+  "clases": "c0b7f613fb11cb053922535ceb62fe11332b3fd1f8bc2832cd8a608438a190bb",
+  "tareas_meta": "171b1611120dcbf3ddfb1f80534706d68142a1924603e03b59d7772a3c1968dc",
+  "enlaces": "4920d42eb3d7da3d069625259c716c39853864954b5d640ab9e5618bb0c89ae0",
+  "ejecuciones": "8e979102fc31ec4511f2f60665640ee7df15e0e990c6d79f29494f6c72b247ad",
+  "panel": "6e5f563e9c197c8e5c3f1963486661db573e097453545a731ccc86474cdf5c40",
+  "pesos4": "db9a028d21892d50dc70a500ac3a37fb51a1e1c5a338c78050ab73358926efc8",
+  "oews": "996e60358d31c68bac4e5115020d9be27dc0a0290543a152fa95851d66023db7",
+  "precios": "406e0e1c51114b451668211a83def660977eed9690ea31cd130e24b1e7b3152e",
+  "adi": "7735d58e9afc8077ef5fa046aa15724f15fcba58e8feb9f41622af5298544879",
+  "haiku": "b111d1743f1e93156f72fcedf8b926e051d0f12cf8a3e8f7fe2211cc5f1b7aeb",
+  "inf04c": "e31fca618eb169d48610e4788100a139f3dc05251e4d6ec85325a1c358ca75e4",
+  "inf04d": "74b89a4450f424d0ad20f6ee1c099206e9b432a10f00cec47c65c888b63e3b2c",
+  "inf04e": "f4c95a9c30c400c7808b5c23000695b3561852c9875ed89e32cd1dff23df416c"
+ },
+ "codigo_sha256": {
+  "analysis/cost_model.py": "7fe77914a9047584de441d7762c016d67dac98d591fe32e9f96f98e7704686ab",
+  "analysis/wd_inputs.py": "fdefc22c1c1e7be232e43d1347f885296ea3433f59342ebd5de187e5b6ed3f83",
+  "analysis/wd_estimands.py": "85b6554f7dc91f4fbe13f6b048dc76d15b851252bfed0c8b07a1e32300000cc9",
+  "analysis/wd_bootstrap.py": "b6866cf24ce501596ae765385d40a98ab3f2eee999726663a56238058d3fab27",
+  "analysis/wd_inference.py": "2066c7f34821f70fbe634c25392ad4bcfd37edaca1006b2743e9c56d5cfd254d",
+  "analysis/wd_specs.py": "8b457534285371d988dd60d3e391c8007c34b958f909f95f68c96dea332dbda1",
+  "analysis/wd_level_b.py": "1954aaef7e634b121c2e10d68a1565d7e94d34f553b51386d76665042b798b0e",
+  "analysis/wd_fig.py": "9b7d4dfa3ead1805b175c23f3f5bd0c5c31a1d7bc461d870dbc33981326fdd8e",
+  "analysis/wd_run.py": "e66c960a113ec6dc768b8e6bdfa305dd57bf5d0f3652936e50cb0e8bc32397c7",
+  "scripts/03b_agent_sample.py": "8db5901a488a58d03ab9e0cc423d813a81dedee10c900b1b1af63db6f5b38880",
+  "scripts/04a_consensus.py": "d1c19c44fe403774836ca7e5695c249c1022f2d3b8fe93cbcf407bca3b772420",
+  "scripts/04b_agent_sample_new_consensus.py": "c14e77a7a78debe4665b5cc4a54c5b284aca1be2b193adbb52117dff652fee64",
+  "scripts/04c_pairs_links.py": "f789db697f589d88f40f66376bb523ef62a1edc381292bad420eac1a55b9f5ea",
+  "scripts/04d_country_panel.py": "593731919101d036e960ed4607e5f16a0778d9158f702c7a5f0ef4480ab02fe0",
+  "scripts/04e_agent_runs_table.py": "8d368a8a773eae58a2694c6ecb94cd0f22b2bfded5351a5e7528e7de11d70c0c"
+ },
+ "salidas_sha256": {
+  "validation_report.json": "5a96d61fc69e35bcb5c0917cd2a8f4963b5b458dad0eba48217667809901244b",
+  "curve_Rc.csv": "7e7b1b7c2492501030b6108dbefedae1ae15c13784efe107cb52e3f1252042c4",
+  "kappa_star.csv": "81f4e4afa52e379bf5e1d541f70630c61f07bbad2ad69a41907fa95541d1fb4c",
+  "R_E_M_by_group.csv": "fd78250d3ed0ed4299737eea9132201cbb0ecd7694c66754d2721954bff58df8",
+  "R_E_M_by_group.tex": "741f6af8276a2cabdd2d3f715f09b2d0cb5f2ea7f749ba6323d9833434df877f",
+  "R_E_M_by_country.csv": "5975132c397807440384a4d9a9c202c291f3d975d4c9b580840bb2cf250e949e",
+  "H1.csv": "fe9584f323660e75aa2c4824351b75a56ec5a08977cd2923c8a71d3a26503807",
+  "H2a.csv": "ae39173b5432bd7a9c07153ec00cbdc6bfb7d495c6fd825b73c01aa56fda1d4f",
+  "H3a.csv": "6774ab123b2f1e034880f32ceb4484e9c91185e33e8bc48afda62f9f7ba6c090",
+  "H3b.csv": "58fe4a838cfddea73b6a1acf54f91e9e63e6d76a5652ea4c2b04083839d72ac4",
+  "H3c.csv": "dda7d7959854275f23875d7c6b0c1343010fe283763fc63a8e7eab0d03071c79",
+  "tests_family.csv": "1391546ab36460acc4c46ae59a92fecdbfdfa377a4f587f050a4befd0a09a46b",
+  "tests_family.tex": "19d387abc6b0977865c333328cef13838deb5fefe3f8b663cd01e0138d607bf8",
+  "null_rule.csv": "0fb39e714b8e5dd50dda0c9c7a0b4f95603ef7ae3094a8171087a51cbcc25fde",
+  "null_rule.tex": "316199bff2ba4b13f9eb0f33a4500396bf5bb48e491360bec691c51470cb92a8",
+  "variance_layers.csv": "ba2d4c6cedfd5ab422fbbf83a7ec8f6106853fb52b8fa7fd4a30fd467a776555",
+  "kappa_by_class.csv": "c5a433fa9c09979f7b540e83cd4321d5dd58462151e72a7f8cd306fefdece53e",
+  "kappa_by_class.tex": "fe7d3ff9e485e647a86f468bb67afc5e1d244ecdf32de44d7eee2c0fad1c27eb",
+  "agent_cost_by_class.parquet": "fe1a90ea452e73f5102f80f8c1d93e42529735b3c556dab063cc818024dab73b",
+  "spec_curve.csv": "ef599d857052d032f2a614dc34931da6b8a82ee185b1df5a98e3bd3e27e29292",
+  "spec_summary.csv": "c21bd4994c23ca6a65dbdea92e8ad7bb4cd5907754b865571ec17b724a08f46f",
+  "robustness_paises_ic.csv": "bdb4fe62c8cb524451f6c420fa755303a06738b149f8227dc9df0f3f0d7ef720",
+  "robustness_H3_asalariados.csv": "6548ef624beca5ed7e47ef0d08ca775fe972bf49f5ac7e7f5d1310b448f9d08e",
+  "robustness_madagascar.csv": "5e6142da0ed8bae4a653c664aa75ebf85ecf7acb2ce11cc5d0d0766a307f4509",
+  "robustness_paises.csv": "67a29c519bfc850b5d654eea04929e4adedeb0a26e1e9372ab3b7fa334a483b7",
+  "robustness_salario.csv": "932f771f5f6a60d5270d603ba16b99bb9b233b8caabb843190d3236c937b3ae7",
+  "robustness_poblacion.csv": "8a584feb51653340c7a83e85874e2e3ac8c1cecda0ffdfd506daaa98b514f0aa",
+  "robustness_agentes.csv": "25e87e75ecef74c7c4bb60d5a06097616fae5473d47fbebbb8dcacd85f1945fc",
+  "robustness_calificadores.csv": "197012f5906c9482187b1ef80b9b0e1570fcd53987160623618cfbb0a4ae10ef",
+  "robustness_origen_ingreso.csv": "010efe256b691fcaa8b3a6a6cc958be42a67d5a4ce044eca2f37648e70b63b20",
+  "fig_curve_Rc.pdf": "90cd9b31e99bfcbf14b85cef1eda3c1d2f0fdc6b5542b68660db077017eae3d2",
+  "fig_spec_curve.pdf": "5a270f00393e5add5d7ff26403be4f2cb74b5cb18938c06e9bef1c0676be7f06"
+ },
+ "commit": "50cb8cf8e1d825235ddc0566b6ded21aa37f1574",
+ "fecha": "2026-12-21T13:45:58",
+ "versiones": {
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2"
+ }
+}

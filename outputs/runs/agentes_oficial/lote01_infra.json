@@ -1,0 +1,1 @@
+{"lote": 1, "out": "outputs/api_raw/agentes_oficial", "muestra_sha256": "043494d8e7431b5480654d5553c602bb6dd21aaaf88f02cb5455c2adbc749cc4", "completo": true, "corte": null, "pendientes_infra": [], "n_filas": 200, "instancias_esperadas": 100, "llamadas_claude_pendientes": 0}

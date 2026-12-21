@@ -1,0 +1,209 @@
+{
+ "por_grupo": {
+  "low": {
+   "n": 17,
+   "emp2_si": 15,
+   "inf2_si": 13,
+   "ear_si": 9,
+   "horas2_si": 12,
+   "d6_res2d": 15,
+   "d6_emp": 13,
+   "d6_ear": 9,
+   "d6_strict": 7,
+   "d6_anyyear": 8
+  },
+  "lower-middle": {
+   "n": 33,
+   "emp2_si": 31,
+   "inf2_si": 28,
+   "ear_si": 24,
+   "horas2_si": 25,
+   "d6_res2d": 28,
+   "d6_emp": 26,
+   "d6_ear": 24,
+   "d6_strict": 18,
+   "d6_anyyear": 21
+  },
+  "upper-middle": {
+   "n": 43,
+   "emp2_si": 38,
+   "inf2_si": 33,
+   "ear_si": 32,
+   "horas2_si": 38,
+   "d6_res2d": 37,
+   "d6_emp": 36,
+   "d6_ear": 29,
+   "d6_strict": 28,
+   "d6_anyyear": 30
+  },
+  "high": {
+   "n": 53,
+   "emp2_si": 48,
+   "inf2_si": 39,
+   "ear_si": 40,
+   "horas2_si": 44,
+   "d6_res2d": 46,
+   "d6_emp": 46,
+   "d6_ear": 37,
+   "d6_strict": 37,
+   "d6_anyyear": 39
+  }
+ },
+ "total": {
+  "n": 146,
+  "emp2_si": 132,
+  "inf2_si": 113,
+  "ear_si": 105,
+  "horas2_si": 119,
+  "d6_res2d": 126,
+  "d6_emp": 121,
+  "d6_ear": 99,
+  "d6_strict": 90,
+  "d6_anyyear": 98
+ },
+ "motivos": {
+  "ingresos <8 grupos a ±2 años": 28,
+  "ADI a 1 dígito; sin empleo 2d por sexo 2019-25; ingresos <8 grupos a ±2 años": 14,
+  ">5% sin clasificar": 6,
+  "ADI a 1 dígito; ingresos <8 grupos a ±2 años": 2,
+  "ADI a 1 dígito; >5% sin clasificar": 2,
+  ">5% sin clasificar; ingresos <8 grupos a ±2 años": 2,
+  "ADI a 1 dígito; >5% sin clasificar; ingresos <8 grupos a ±2 años": 1,
+  "ADI a 1 dígito": 1
+ },
+ "strict_origen": {
+  "horario": 68,
+  "mensual/horas": 22
+ },
+ "strict_anio_emp": {
+  "2025": 40,
+  "2024": 32,
+  "2022": 5,
+  "2021": 5,
+  "2023": 5,
+  "2019": 2,
+  "2020": 1
+ },
+ "strict_con_informal2d": {
+  "high": 34,
+  "upper-middle": 26,
+  "lower-middle": 16,
+  "low": 6
+ },
+ "strict_ear_por_sexo_ge8": 86,
+ "strict_bajos": [
+  "BFA",
+  "ETH",
+  "MDG",
+  "MLI",
+  "MOZ",
+  "RWA",
+  "UGA"
+ ],
+ "strict_medio_bajos": [
+  "AGO",
+  "BGD",
+  "BOL",
+  "GHA",
+  "GIN",
+  "HND",
+  "IND",
+  "KHM",
+  "KIR",
+  "LBN",
+  "LSO",
+  "MMR",
+  "NGA",
+  "PAK",
+  "PSE",
+  "TUN",
+  "TZA",
+  "ZMB"
+ ],
+ "solo_anyyear": {
+  "AFG": 2020,
+  "BRN": 2019,
+  "EGY": 2022,
+  "GEO": 2023,
+  "MKD": 2020,
+  "RUS": 2023,
+  "SWZ": 2023,
+  "TLS": 2021
+ },
+ "pct_paises_strict_con_fx_e_ipc": {
+  "2020": 96.7,
+  "2021": 95.6,
+  "2022": 95.6,
+  "2023": 95.6,
+  "2024": 95.6,
+  "2025": 88.9
+ },
+ "strict_sin_fx2024": [
+  "GIN",
+  "MMR",
+  "PSE"
+ ],
+ "strict_sin_ipc2024": [
+  "MHL",
+  "MMR"
+ ],
+ "inflacion_gt50": [
+  "LBN"
+ ],
+ "ingreso_adi_vs_wdi_difieren": 0,
+ "anio_emp2_distinto_del_adi": {
+  "FRA": [
+   2024,
+   2025
+  ],
+  "IDN": [
+   2023,
+   2024
+  ],
+  "LKA": [
+   2024,
+   2025
+  ],
+  "MDV": [
+   2019,
+   2025
+  ],
+  "NGA": [
+   2024,
+   2025
+  ],
+  "PHL": [
+   2024,
+   2025
+  ]
+ },
+ "d6_inf_por_grupo": {
+  "upper-middle": 22,
+  "lower-middle": 16,
+  "low": 6,
+  "high": 4
+ },
+ "d6_inf_total": 48,
+ "strict_inf2_gt5pct": 34,
+ "strict_inf2_100pct": [
+  "CHE",
+  "DNK",
+  "HUN",
+  "NOR"
+ ],
+ "strict_pct_empleo_adi": 81.5,
+ "strict_pct_asalariados_mediana_por_grupo": {
+  "high": 85.9,
+  "low": 18.7,
+  "lower-middle": 37.95,
+  "upper-middle": 60.75
+ },
+ "strict_asal2_gt5pct": [
+  "ETH",
+  "GIN",
+  "NGA",
+  "WSM"
+ ],
+ "strict_pct_U_mediana": 2.4,
+ "strict_pct_U_gt30": 0
+}

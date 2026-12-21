@@ -1,0 +1,2433 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/global//global/global}
+    \entry{acemoglu2025}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ead6a4fdd114ed9b8c4c507081d69860}{%
+           family={Acemoglu},
+           familyi={A\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ead6a4fdd114ed9b8c4c507081d69860}
+      \strng{fullhash}{ead6a4fdd114ed9b8c4c507081d69860}
+      \strng{bibnamehash}{ead6a4fdd114ed9b8c4c507081d69860}
+      \strng{authorbibnamehash}{ead6a4fdd114ed9b8c4c507081d69860}
+      \strng{authornamehash}{ead6a4fdd114ed9b8c4c507081d69860}
+      \strng{authorfullhash}{ead6a4fdd114ed9b8c4c507081d69860}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Economic Policy}
+      \field{number}{121}
+      \field{title}{{The simple macroeconomics of AI}}
+      \field{volume}{40}
+      \field{year}{2025}
+      \field{pages}{13\bibrangedash 58}
+      \range{pages}{46}
+      \verb{urlraw}
+      \verb https://doi.org/10.1093/epolic/eiae042
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1093/epolic/eiae042
+      \endverb
+    \endentry
+    \entry{acemoglu2019}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ead6a4fdd114ed9b8c4c507081d69860}{%
+           family={Acemoglu},
+           familyi={A\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3f6bad4ff4a2c156df406fcac150f3ff}{%
+           family={Restrepo},
+           familyi={R\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b6fca17677916f4a11ea1f2e223be30c}
+      \strng{fullhash}{b6fca17677916f4a11ea1f2e223be30c}
+      \strng{bibnamehash}{b6fca17677916f4a11ea1f2e223be30c}
+      \strng{authorbibnamehash}{b6fca17677916f4a11ea1f2e223be30c}
+      \strng{authornamehash}{b6fca17677916f4a11ea1f2e223be30c}
+      \strng{authorfullhash}{b6fca17677916f4a11ea1f2e223be30c}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Economic Perspectives}
+      \field{number}{2}
+      \field{title}{{Automation and new tasks: How technology displaces and reinstates labor}}
+      \field{volume}{33}
+      \field{year}{2019}
+      \field{pages}{3\bibrangedash 30}
+      \range{pages}{28}
+      \verb{urlraw}
+      \verb https://doi.org/10.1257/jep.33.2.3
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1257/jep.33.2.3
+      \endverb
+    \endentry
+    \entry{angelopoulos2023}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=e664c70b932e0462320278893abe131b}{%
+           family={Angelopoulos},
+           familyi={A\bibinitperiod},
+           given={A.\bibnamedelimi N.},
+           giveni={A\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=964467ff063f2ec7ff17669c7476be32}{%
+           family={Bates},
+           familyi={B\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dd91be980163f69a6b98f3c7f2b6e492}{%
+           family={Fannjiang},
+           familyi={F\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0442c01fb14007ee1da9ccea3dfe2597}{%
+           family={Jordan},
+           familyi={J\bibinitperiod},
+           given={M.\bibnamedelimi I.},
+           giveni={M\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=568a0824140de40ad7c85044be08066f}{%
+           family={Zrnic},
+           familyi={Z\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d2c2422b43a8f0cab56d86a1bb150673}
+      \strng{fullhash}{346d8039d591f4adba49b8108de5e4b2}
+      \strng{bibnamehash}{346d8039d591f4adba49b8108de5e4b2}
+      \strng{authorbibnamehash}{346d8039d591f4adba49b8108de5e4b2}
+      \strng{authornamehash}{d2c2422b43a8f0cab56d86a1bb150673}
+      \strng{authorfullhash}{346d8039d591f4adba49b8108de5e4b2}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Science}
+      \field{number}{6671}
+      \field{title}{{Prediction-powered inference}}
+      \field{volume}{382}
+      \field{year}{2023}
+      \field{pages}{669\bibrangedash 674}
+      \range{pages}{6}
+      \verb{urlraw}
+      \verb https://doi.org/10.1126/science.adi6000
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1126/science.adi6000
+      \endverb
+    \endentry
+    \entry{anthropic2026sonnet}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f431db65cea024a5f19eab835afefee2}{%
+           family={{Anthropic}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{f431db65cea024a5f19eab835afefee2}
+      \strng{fullhash}{f431db65cea024a5f19eab835afefee2}
+      \strng{bibnamehash}{f431db65cea024a5f19eab835afefee2}
+      \strng{authorbibnamehash}{f431db65cea024a5f19eab835afefee2}
+      \strng{authornamehash}{f431db65cea024a5f19eab835afefee2}
+      \strng{authorfullhash}{f431db65cea024a5f19eab835afefee2}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Technical report}
+      \field{howpublished}{[Technical report]}
+      \field{title}{{System card: Claude Sonnet 5.5}}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.anthropic.com/claude-sonnet-5-5-system-card
+      \endverb
+      \verb{url}
+      \verb https://www.anthropic.com/claude-sonnet-5-5-system-card
+      \endverb
+    \endentry
+    \entry{arntz2016}{report}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=88576b61392b51ee860724aac7be749c}{%
+           family={Arntz},
+           familyi={A\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=993f9dc5c15778ed3631802bc4a15595}{%
+           family={Gregory},
+           familyi={G\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=359d743c377400a3e72faa7a9de5a8ea}{%
+           family={Zierahn},
+           familyi={Z\bibinitperiod},
+           given={U.},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {OECD Publishing}%
+      }
+      \strng{namehash}{59ae628a9be188a2e5cfee7cefa5fbc7}
+      \strng{fullhash}{37e6601e84ce530ce5334979cbbd675d}
+      \strng{bibnamehash}{37e6601e84ce530ce5334979cbbd675d}
+      \strng{authorbibnamehash}{37e6601e84ce530ce5334979cbbd675d}
+      \strng{authornamehash}{59ae628a9be188a2e5cfee7cefa5fbc7}
+      \strng{authorfullhash}{37e6601e84ce530ce5334979cbbd675d}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{189}
+      \field{title}{{The risk of automation for jobs in OECD countries: A comparative analysis}}
+      \field{type}{OECD Social, Employment and Migration Working Papers}
+      \field{year}{2016}
+      \verb{urlraw}
+      \verb https://doi.org/10.1787/5jlz9h56dvq7-en
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1787/5jlz9h56dvq7-en
+      \endverb
+    \endentry
+    \entry{autor2003}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=6db92c7f008c4704ee3a4262d870edc2}{%
+           family={Autor},
+           familyi={A\bibinitperiod},
+           given={D.\bibnamedelimi H.},
+           giveni={D\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6c559819721931b38ba8d329ff503c5e}{%
+           family={Levy},
+           familyi={L\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ce9bfe37a48ae5c11c3c89838dcffafb}{%
+           family={Murnane},
+           familyi={M\bibinitperiod},
+           given={R.\bibnamedelimi J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{623fcf2d651a614abc0711de3ab00b32}
+      \strng{fullhash}{2496baa7b79e987c5e5f007732150104}
+      \strng{bibnamehash}{2496baa7b79e987c5e5f007732150104}
+      \strng{authorbibnamehash}{2496baa7b79e987c5e5f007732150104}
+      \strng{authornamehash}{623fcf2d651a614abc0711de3ab00b32}
+      \strng{authorfullhash}{2496baa7b79e987c5e5f007732150104}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Quarterly Journal of Economics}
+      \field{number}{4}
+      \field{title}{{The skill content of recent technological change: An empirical exploration}}
+      \field{volume}{118}
+      \field{year}{2003}
+      \field{pages}{1279\bibrangedash 1333}
+      \range{pages}{55}
+      \verb{urlraw}
+      \verb https://doi.org/10.1162/003355303322552801
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1162/003355303322552801
+      \endverb
+    \endentry
+    \entry{cameron2011}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=1493063c0cab79fd5900f2c1ed36a5b4}{%
+           family={Cameron},
+           familyi={C\bibinitperiod},
+           given={A.\bibnamedelimi C.},
+           giveni={A\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=99d06e2908eb49b076cee5a7cb73012a}{%
+           family={Gelbach},
+           familyi={G\bibinitperiod},
+           given={J.\bibnamedelimi B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8a6241c3c1384702230af38cb9809145}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={D.\bibnamedelimi L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6842f8392c07de8f2a11b92e22cec85d}
+      \strng{fullhash}{32200b2787d7b8211e8b4523f64e1600}
+      \strng{bibnamehash}{32200b2787d7b8211e8b4523f64e1600}
+      \strng{authorbibnamehash}{32200b2787d7b8211e8b4523f64e1600}
+      \strng{authornamehash}{6842f8392c07de8f2a11b92e22cec85d}
+      \strng{authorfullhash}{32200b2787d7b8211e8b4523f64e1600}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Business \& Economic Statistics}
+      \field{number}{2}
+      \field{title}{{Robust inference with multiway clustering}}
+      \field{volume}{29}
+      \field{year}{2011}
+      \field{pages}{238\bibrangedash 249}
+      \range{pages}{12}
+      \verb{urlraw}
+      \verb https://doi.org/10.1198/jbes.2010.07136
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1198/jbes.2010.07136
+      \endverb
+    \endentry
+    \entry{caunedo2023}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2431f30d1fe23239f73fe6ebeca3a397}{%
+           family={Caunedo},
+           familyi={C\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=036f40f1ffc8734d291d2e5273a695d2}{%
+           family={Keller},
+           familyi={K\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d57e669da29b193fd96a96efc374dcbc}{%
+           family={Shin},
+           familyi={S\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ef84a1d4ea45e65804d7a4d2322555a4}
+      \strng{fullhash}{fe16815ec500eeb287d0baa395ea9347}
+      \strng{bibnamehash}{fe16815ec500eeb287d0baa395ea9347}
+      \strng{authorbibnamehash}{fe16815ec500eeb287d0baa395ea9347}
+      \strng{authornamehash}{ef84a1d4ea45e65804d7a4d2322555a4}
+      \strng{authorfullhash}{fe16815ec500eeb287d0baa395ea9347}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The World Bank Economic Review}
+      \field{number}{3}
+      \field{title}{{Technology and the task content of jobs across the development spectrum}}
+      \field{volume}{37}
+      \field{year}{2023}
+      \field{pages}{479\bibrangedash 493}
+      \range{pages}{15}
+      \verb{urlraw}
+      \verb https://doi.org/10.1093/wber/lhad015
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1093/wber/lhad015
+      \endverb
+    \endentry
+    \entry{cazzaniga2024}{report}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=c966dbb976184213ff7f8111f5980367}{%
+           family={Cazzaniga},
+           familyi={C\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=841ee54a51d72b054130bda306b1595d}{%
+           family={Jaumotte},
+           familyi={J\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4c305f909afd2192eedb6f46f0883d14}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d978b4e0ac4b73c66ffb8fa1a1866033}{%
+           family={Melina},
+           familyi={M\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55dea18072e31911802281f7bef45f8c}{%
+           family={Panton},
+           familyi={P\bibinitperiod},
+           given={A.\bibnamedelimi J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fd50e976d8da7f604cea13ff1ab340d9}{%
+           family={Pizzinelli},
+           familyi={P\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0b2bde38fae4bce481cefc2da507284a}{%
+           family={Rockall},
+           familyi={R\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8804aa8635c8f87ed9cb93b583d1810e}{%
+           family={{Mendes Tavares}},
+           familyi={M\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {International Monetary Fund}%
+      }
+      \strng{namehash}{3bb9e6c463d14b6488fb8b9565f69989}
+      \strng{fullhash}{4e9002ec4535638dbfe3d685bc0fea7c}
+      \strng{bibnamehash}{4e9002ec4535638dbfe3d685bc0fea7c}
+      \strng{authorbibnamehash}{4e9002ec4535638dbfe3d685bc0fea7c}
+      \strng{authornamehash}{3bb9e6c463d14b6488fb8b9565f69989}
+      \strng{authorfullhash}{4e9002ec4535638dbfe3d685bc0fea7c}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{SDN/2024/001}
+      \field{title}{{Gen-AI: Artificial intelligence and the future of work}}
+      \field{type}{IMF Staff Discussion Note}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://doi.org/10.5089/9798400262548.006
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.5089/9798400262548.006
+      \endverb
+    \endentry
+    \entry{cohen1968}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=90e1b93429e0013509f5a2e1f6d38806}{%
+           family={Cohen},
+           familyi={C\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{90e1b93429e0013509f5a2e1f6d38806}
+      \strng{fullhash}{90e1b93429e0013509f5a2e1f6d38806}
+      \strng{bibnamehash}{90e1b93429e0013509f5a2e1f6d38806}
+      \strng{authorbibnamehash}{90e1b93429e0013509f5a2e1f6d38806}
+      \strng{authornamehash}{90e1b93429e0013509f5a2e1f6d38806}
+      \strng{authorfullhash}{90e1b93429e0013509f5a2e1f6d38806}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Psychological Bulletin}
+      \field{number}{4}
+      \field{title}{{Weighted kappa: Nominal scale agreement with provision for scaled disagreement or partial credit}}
+      \field{volume}{70}
+      \field{year}{1968}
+      \field{pages}{213\bibrangedash 220}
+      \range{pages}{8}
+      \verb{urlraw}
+      \verb https://doi.org/10.1037/h0026256
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1037/h0026256
+      \endverb
+    \endentry
+    \entry{dingel2020}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=33489a8e1479a44d9dd9edddadcb0af5}{%
+           family={Dingel},
+           familyi={D\bibinitperiod},
+           given={J.\bibnamedelimi I.},
+           giveni={J\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d990c581bb08a617afe7cea89c8b2bbe}{%
+           family={Neiman},
+           familyi={N\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8bffa0d13597c891d4717479a58d7b39}
+      \strng{fullhash}{8bffa0d13597c891d4717479a58d7b39}
+      \strng{bibnamehash}{8bffa0d13597c891d4717479a58d7b39}
+      \strng{authorbibnamehash}{8bffa0d13597c891d4717479a58d7b39}
+      \strng{authornamehash}{8bffa0d13597c891d4717479a58d7b39}
+      \strng{authorfullhash}{8bffa0d13597c891d4717479a58d7b39}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Public Economics}
+      \field{title}{{How many jobs can be done at home?}}
+      \field{volume}{189}
+      \field{year}{2020}
+      \field{pages}{Article 104235}
+      \range{pages}{-1}
+      \verb{urlraw}
+      \verb https://doi.org/10.1016/j.jpubeco.2020.104235
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016/j.jpubeco.2020.104235
+      \endverb
+    \endentry
+    \entry{egami2023}{online}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=ae646fe82d6a7350ec97126446a673c4}{%
+           family={Egami},
+           familyi={E\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=85b7614d6dc291f860144763b5ab3f51}{%
+           family={Hinck},
+           familyi={H\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c66802faccfc08b190c9c4ef9164287e}{%
+           family={Stewart},
+           familyi={S\bibinitperiod},
+           given={B.\bibnamedelimi M.},
+           giveni={B\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5844a68d0d982891076ffe7954a725f6}{%
+           family={Wei},
+           familyi={W\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{fb7beea6d2cbfd7b354c16ff5f17632a}
+      \strng{fullhash}{a77a6527d3e027156111d48912a246a0}
+      \strng{bibnamehash}{a77a6527d3e027156111d48912a246a0}
+      \strng{authorbibnamehash}{a77a6527d3e027156111d48912a246a0}
+      \strng{authornamehash}{fb7beea6d2cbfd7b354c16ff5f17632a}
+      \strng{authorfullhash}{a77a6527d3e027156111d48912a246a0}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Preprint}
+      \field{howpublished}{[Preprint]. arXiv}
+      \field{title}{{Using imperfect surrogates for downstream inference: Design-based supervised learning for social science applications of large language models}}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2306.04746
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2306.04746
+      \endverb
+    \endentry
+    \entry{eloundou2024}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=b2e7f13563480a8f4cafc3fb5bacb30c}{%
+           family={Eloundou},
+           familyi={E\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c575a61638cdcbb31f9da189b5bc6cb}{%
+           family={Manning},
+           familyi={M\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1dfdfd6f6e86525adeeb7d7a44ccf9e8}{%
+           family={Mishkin},
+           familyi={M\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66fa07c21763117e2ea7244e4fe10e56}{%
+           family={Rock},
+           familyi={R\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5f744832bc1a9e541efd1cc1346ef3e8}
+      \strng{fullhash}{48549065859ef1fc980cf88aec1df9c9}
+      \strng{bibnamehash}{48549065859ef1fc980cf88aec1df9c9}
+      \strng{authorbibnamehash}{48549065859ef1fc980cf88aec1df9c9}
+      \strng{authornamehash}{5f744832bc1a9e541efd1cc1346ef3e8}
+      \strng{authorfullhash}{48549065859ef1fc980cf88aec1df9c9}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Science}
+      \field{number}{6702}
+      \field{title}{{GPTs are GPTs: Labor market impact potential of LLMs}}
+      \field{volume}{384}
+      \field{year}{2024}
+      \field{pages}{1306\bibrangedash 1308}
+      \range{pages}{3}
+      \verb{urlraw}
+      \verb https://doi.org/10.1126/science.adj0998
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1126/science.adj0998
+      \endverb
+    \endentry
+    \entry{adi2026a}{online}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=3972cca4d41edecbae63d52ca1427a39}{%
+           family={{Espinal Maya}},
+           familyi={E\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5aaf264fb76f7fe3c8a60c50355c203e}{%
+           family={{Jiménez Londoño}},
+           familyi={J\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{425c417c56625047f7a912b8b709e624}
+      \strng{fullhash}{425c417c56625047f7a912b8b709e624}
+      \strng{bibnamehash}{425c417c56625047f7a912b8b709e624}
+      \strng{authorbibnamehash}{425c417c56625047f7a912b8b709e624}
+      \strng{authornamehash}{425c417c56625047f7a912b8b709e624}
+      \strng{authorfullhash}{425c417c56625047f7a912b8b709e624}
+      \field{extraname}{1}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradate}{1}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Preprint}
+      \field{howpublished}{[Preprint]. arXiv}
+      \field{title}{{The delegation divide: An open index of AI-agent delegability across occupations and countries}}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2610.30752
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2610.30752
+      \endverb
+    \endentry
+    \entry{adi2026b}{dataset}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=3972cca4d41edecbae63d52ca1427a39}{%
+           family={{Espinal Maya}},
+           familyi={E\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5aaf264fb76f7fe3c8a60c50355c203e}{%
+           family={{Jiménez Londoño}},
+           familyi={J\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Zenodo}%
+      }
+      \strng{namehash}{425c417c56625047f7a912b8b709e624}
+      \strng{fullhash}{425c417c56625047f7a912b8b709e624}
+      \strng{bibnamehash}{425c417c56625047f7a912b8b709e624}
+      \strng{authorbibnamehash}{425c417c56625047f7a912b8b709e624}
+      \strng{authornamehash}{425c417c56625047f7a912b8b709e624}
+      \strng{authorfullhash}{425c417c56625047f7a912b8b709e624}
+      \field{extraname}{2}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradate}{2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Data set}
+      \field{howpublished}{[Data set]. Zenodo}
+      \field{title}{{ADI v2026.1 --- The delegation divide: An open index of AI-agent delegability across occupations and countries (data, code and MCP server)}}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://doi.org/10.5281/zenodo.23552918
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.5281/zenodo.23552918
+      \endverb
+    \endentry
+    \entry{felten2021}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=802b82b798e3f5b219a3eca854913fd3}{%
+           family={Felten},
+           familyi={F\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66f21cfc395a2745a344399c3057a238}{%
+           family={Raj},
+           familyi={R\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=678461a48d8801c4f487d6516d019f4a}{%
+           family={Seamans},
+           familyi={S\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0f93b6727f3d1cea7f5b22684ea6fe31}
+      \strng{fullhash}{704d8937480c66e8f080d4a07c119b25}
+      \strng{bibnamehash}{704d8937480c66e8f080d4a07c119b25}
+      \strng{authorbibnamehash}{704d8937480c66e8f080d4a07c119b25}
+      \strng{authornamehash}{0f93b6727f3d1cea7f5b22684ea6fe31}
+      \strng{authorfullhash}{704d8937480c66e8f080d4a07c119b25}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Strategic Management Journal}
+      \field{number}{12}
+      \field{title}{{Occupational, industry, and geographic exposure to artificial intelligence: A novel dataset and its potential uses}}
+      \field{volume}{42}
+      \field{year}{2021}
+      \field{pages}{2195\bibrangedash 2217}
+      \range{pages}{23}
+      \verb{urlraw}
+      \verb https://doi.org/10.1002/smj.3286
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1002/smj.3286
+      \endverb
+    \endentry
+    \entry{frey2017}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e8e5fe715c545a81ca43dec542448528}{%
+           family={Frey},
+           familyi={F\bibinitperiod},
+           given={C.\bibnamedelimi B.},
+           giveni={C\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9810aca5ed8a1ed8ef93432e683797d7}{%
+           family={Osborne},
+           familyi={O\bibinitperiod},
+           given={M.\bibnamedelimi A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c79d142ffb4c1c3be9c94c6ec1909972}
+      \strng{fullhash}{c79d142ffb4c1c3be9c94c6ec1909972}
+      \strng{bibnamehash}{c79d142ffb4c1c3be9c94c6ec1909972}
+      \strng{authorbibnamehash}{c79d142ffb4c1c3be9c94c6ec1909972}
+      \strng{authornamehash}{c79d142ffb4c1c3be9c94c6ec1909972}
+      \strng{authorfullhash}{c79d142ffb4c1c3be9c94c6ec1909972}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Technological Forecasting and Social Change}
+      \field{title}{{The future of employment: How susceptible are jobs to computerisation?}}
+      \field{volume}{114}
+      \field{year}{2017}
+      \field{pages}{254\bibrangedash 280}
+      \range{pages}{27}
+      \verb{urlraw}
+      \verb https://doi.org/10.1016/j.techfore.2016.08.019
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016/j.techfore.2016.08.019
+      \endverb
+    \endentry
+    \entry{gemma2025}{online}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=351c00969359c04c1e107ff4bdd80d9e}{%
+           family={{Gemma Team}},
+           familyi={G\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{4e671547a13554fd96313835d3961bf4}
+      \strng{fullhash}{4e671547a13554fd96313835d3961bf4}
+      \strng{bibnamehash}{4e671547a13554fd96313835d3961bf4}
+      \strng{authorbibnamehash}{4e671547a13554fd96313835d3961bf4}
+      \strng{authornamehash}{4e671547a13554fd96313835d3961bf4}
+      \strng{authorfullhash}{4e671547a13554fd96313835d3961bf4}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Preprint}
+      \field{howpublished}{[Preprint]. arXiv}
+      \field{title}{{Gemma 3 technical report}}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://doi.org/10.48550/arXiv.2503.19786
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.48550/arXiv.2503.19786
+      \endverb
+    \endentry
+    \entry{gmyrek2023}{book}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c11f8fba57b7211816f9f22baf68c29c}{%
+           family={Gmyrek},
+           familyi={G\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=670fe2b82d5d081c65bdeee29e23b763}{%
+           family={Berg},
+           familyi={B\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fe21856ce366a756de7228a9d1f4e1ed}{%
+           family={Bescond},
+           familyi={B\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {International Labour Organization}%
+      }
+      \strng{namehash}{339168a5d1ef4b0bd249e53c7a9c2e9c}
+      \strng{fullhash}{6b602acd28f129e4e82f6c871db6f069}
+      \strng{bibnamehash}{6b602acd28f129e4e82f6c871db6f069}
+      \strng{authorbibnamehash}{6b602acd28f129e4e82f6c871db6f069}
+      \strng{authornamehash}{339168a5d1ef4b0bd249e53c7a9c2e9c}
+      \strng{authorfullhash}{6b602acd28f129e4e82f6c871db6f069}
+      \field{extraname}{1}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Generative AI and jobs: A global analysis of potential effects on job quantity and quality}}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://doi.org/10.54394/FHEM8239
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.54394/FHEM8239
+      \endverb
+    \endentry
+    \entry{gmyrek2025}{book}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=c11f8fba57b7211816f9f22baf68c29c}{%
+           family={Gmyrek},
+           familyi={G\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=670fe2b82d5d081c65bdeee29e23b763}{%
+           family={Berg},
+           familyi={B\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2181d5b9b3b2bb163eb33701bd0bbf65}{%
+           family={Kamiński},
+           familyi={K\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aaac7a12773d43b5a2b97f027ab529ca}{%
+           family={Konopczyński},
+           familyi={K\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=468630b1b3c780fd24fa238d484ad3d7}{%
+           family={{Ł}adna},
+           familyi={Ł\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4bb1e6ab629c58457185f81fc62a9cc2}{%
+           family={Nafradi},
+           familyi={N\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a9c2324f762172c8eddfca0a5f45ae47}{%
+           family={Ros{ł}aniec},
+           familyi={R\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3aba5e392631df2ce21e6f568b7d2be3}{%
+           family={Troszyński},
+           familyi={T\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {International Labour Organization}%
+      }
+      \strng{namehash}{339168a5d1ef4b0bd249e53c7a9c2e9c}
+      \strng{fullhash}{556e095e1391262a246c0a5e52deb115}
+      \strng{bibnamehash}{556e095e1391262a246c0a5e52deb115}
+      \strng{authorbibnamehash}{556e095e1391262a246c0a5e52deb115}
+      \strng{authornamehash}{339168a5d1ef4b0bd249e53c7a9c2e9c}
+      \strng{authorfullhash}{556e095e1391262a246c0a5e52deb115}
+      \field{extraname}{2}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Generative AI and jobs: A refined global index of occupational exposure}}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://doi.org/10.54394/HETP0387
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.54394/HETP0387
+      \endverb
+    \endentry
+    \entry{gmyrek2024}{report}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c11f8fba57b7211816f9f22baf68c29c}{%
+           family={Gmyrek},
+           familyi={G\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae32b1a2a9788153ecdad7d9febb3280}{%
+           family={Winkler},
+           familyi={W\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=af55097d33fca8c278334cce3de32fdf}{%
+           family={Garganta},
+           familyi={G\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {World Bank}%
+      }
+      \strng{namehash}{339168a5d1ef4b0bd249e53c7a9c2e9c}
+      \strng{fullhash}{e430bad72a4f07cdae9395dba44eb8ce}
+      \strng{bibnamehash}{e430bad72a4f07cdae9395dba44eb8ce}
+      \strng{authorbibnamehash}{e430bad72a4f07cdae9395dba44eb8ce}
+      \strng{authornamehash}{339168a5d1ef4b0bd249e53c7a9c2e9c}
+      \strng{authorfullhash}{e430bad72a4f07cdae9395dba44eb8ce}
+      \field{extraname}{3}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{10863}
+      \field{title}{{Buffer or bottleneck? Employment exposure to generative AI and the digital divide in Latin America}}
+      \field{type}{Policy Research Working Paper}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://doi.org/10.1596/1813-9450-10863
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1596/1813-9450-10863
+      \endverb
+    \endentry
+    \entry{handa2025}{online}{}
+      \name{author}{15}{}{%
+        {{un=0,uniquepart=base,hash=b55a501831823b42480d08e4efb55956}{%
+           family={Handa},
+           familyi={H\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7f4f413a31b722e20e1b41d839e2aec6}{%
+           family={Tamkin},
+           familyi={T\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=66d1d07bfe786b756ebb867033d14564}{%
+           family={McCain},
+           familyi={M\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6d4d76d3dacb90eb76d32a306c6c87fd}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f011a78d5456b9f312f59a99bd298aaf}{%
+           family={Durmus},
+           familyi={D\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e7daabf797fbf5dc1130441bb68fc263}{%
+           family={Heck},
+           familyi={H\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=72a9f7972863e798dd44e4c544b15b10}{%
+           family={Mueller},
+           familyi={M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4d9d44918fd3389c5579c8a660aeff77}{%
+           family={Hong},
+           familyi={H\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5d64b3fbbfab7df12b7b066c5796241}{%
+           family={Ritchie},
+           familyi={R\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e292404465a19db56ce0594ae503ad01}{%
+           family={Belonax},
+           familyi={B\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=58f73d95638628e74769740cc00048ad}{%
+           family={Troy},
+           familyi={T\bibinitperiod},
+           given={K.\bibnamedelimi K.},
+           giveni={K\bibinitperiod\bibinitdelim K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=921548eb6eb26795f175f8c0c10d37f9}{%
+           family={Amodei},
+           familyi={A\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a685743a4dc39610e7bc83d058782274}{%
+           family={Kaplan},
+           familyi={K\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5abc8a5f199ff13afd3806380eb67c1d}{%
+           family={Clark},
+           familyi={C\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5e9635bde30b88cbe39f57b2e41c33d}{%
+           family={Ganguli},
+           familyi={G\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{b56072318e433698705e067fc4aaad30}
+      \strng{fullhash}{b9fc5d98a6a74314a4b0b867726b0df0}
+      \strng{bibnamehash}{b9fc5d98a6a74314a4b0b867726b0df0}
+      \strng{authorbibnamehash}{b9fc5d98a6a74314a4b0b867726b0df0}
+      \strng{authornamehash}{b56072318e433698705e067fc4aaad30}
+      \strng{authorfullhash}{b9fc5d98a6a74314a4b0b867726b0df0}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Preprint}
+      \field{howpublished}{[Preprint]. arXiv}
+      \field{title}{{Which economic tasks are performed with AI? Evidence from millions of Claude conversations}}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2503.04761
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2503.04761
+      \endverb
+    \endentry
+    \entry{hayes2007}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=0af18bba18e8dff5e4f68cb09dceb41d}{%
+           family={Hayes},
+           familyi={H\bibinitperiod},
+           given={A.\bibnamedelimi F.},
+           giveni={A\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d3f60e3cf7994df3e0ccc89a5a891427}{%
+           family={Krippendorff},
+           familyi={K\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5ffcaa06274ebaf5abced5ad2f2b0b0e}
+      \strng{fullhash}{5ffcaa06274ebaf5abced5ad2f2b0b0e}
+      \strng{bibnamehash}{5ffcaa06274ebaf5abced5ad2f2b0b0e}
+      \strng{authorbibnamehash}{5ffcaa06274ebaf5abced5ad2f2b0b0e}
+      \strng{authornamehash}{5ffcaa06274ebaf5abced5ad2f2b0b0e}
+      \strng{authorfullhash}{5ffcaa06274ebaf5abced5ad2f2b0b0e}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Communication Methods and Measures}
+      \field{number}{1}
+      \field{title}{{Answering the call for a standard reliability measure for coding data}}
+      \field{volume}{1}
+      \field{year}{2007}
+      \field{pages}{77\bibrangedash 89}
+      \range{pages}{13}
+      \verb{urlraw}
+      \verb https://doi.org/10.1080/19312450709336664
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1080/19312450709336664
+      \endverb
+    \endentry
+    \entry{heidari2016}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=544f8dc77623ed6cd3edd446bcf3b371}{%
+           family={Heidari},
+           familyi={H\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4388b18270e1cbc009b89715115dcb9d}{%
+           family={Babor},
+           familyi={B\bibinitperiod},
+           given={T.\bibnamedelimi F.},
+           giveni={T\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dc68daea8aa0541a145f617ca7f6381a}{%
+           family={{De Castro}},
+           familyi={D\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6cd041b181212ab91ac177e51baa2a9b}{%
+           family={Tort},
+           familyi={T\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=afa371545ccd9bd053afb44c36c46fe9}{%
+           family={Curno},
+           familyi={C\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{eded883785b868b2d435a9f5f7dc9ff9}
+      \strng{fullhash}{71d9d07fdaa2c1ab67584fc248f61629}
+      \strng{bibnamehash}{71d9d07fdaa2c1ab67584fc248f61629}
+      \strng{authorbibnamehash}{71d9d07fdaa2c1ab67584fc248f61629}
+      \strng{authornamehash}{eded883785b868b2d435a9f5f7dc9ff9}
+      \strng{authorfullhash}{71d9d07fdaa2c1ab67584fc248f61629}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Research Integrity and Peer Review}
+      \field{number}{1}
+      \field{title}{{Sex and gender equity in research: Rationale for the SAGER guidelines and recommended use}}
+      \field{volume}{1}
+      \field{year}{2016}
+      \field{pages}{Article 2}
+      \range{pages}{-1}
+      \verb{urlraw}
+      \verb https://doi.org/10.1186/s41073-016-0007-6
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1186/s41073-016-0007-6
+      \endverb
+    \endentry
+    \entry{holm1979}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c54c195629bd191b57a20ca89babe10d}{%
+           family={Holm},
+           familyi={H\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c54c195629bd191b57a20ca89babe10d}
+      \strng{fullhash}{c54c195629bd191b57a20ca89babe10d}
+      \strng{bibnamehash}{c54c195629bd191b57a20ca89babe10d}
+      \strng{authorbibnamehash}{c54c195629bd191b57a20ca89babe10d}
+      \strng{authornamehash}{c54c195629bd191b57a20ca89babe10d}
+      \strng{authorfullhash}{c54c195629bd191b57a20ca89babe10d}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Scandinavian Journal of Statistics}
+      \field{number}{2}
+      \field{title}{{A simple sequentially rejective multiple test procedure}}
+      \field{volume}{6}
+      \field{year}{1979}
+      \field{pages}{65\bibrangedash 70}
+      \range{pages}{6}
+      \verb{urlraw}
+      \verb https://www.jstor.org/stable/4615733
+      \endverb
+      \verb{url}
+      \verb https://www.jstor.org/stable/4615733
+      \endverb
+    \endentry
+    \entry{ilo2003}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c71304c785ea61a4cc5e87929348719}{%
+           family={{International Labour Organization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {17th International Conference of Labour Statisticians}%
+      }
+      \strng{namehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{fullhash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{bibnamehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{authorbibnamehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{authornamehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{authorfullhash}{4c71304c785ea61a4cc5e87929348719}
+      \field{extraname}{1}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{17th International Conference of Labour Statisticians}
+      \field{title}{{Guidelines concerning a statistical definition of informal employment}}
+      \field{year}{2003}
+      \verb{urlraw}
+      \verb https://www.ilo.org/resource/guidelines-concerning-statistical-definition-informal-employment
+      \endverb
+      \verb{url}
+      \verb https://www.ilo.org/resource/guidelines-concerning-statistical-definition-informal-employment
+      \endverb
+    \endentry
+    \entry{ilo2023}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c71304c785ea61a4cc5e87929348719}{%
+           family={{International Labour Organization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Resolution I, 21st International Conference of Labour Statisticians}%
+      }
+      \strng{namehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{fullhash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{bibnamehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{authorbibnamehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{authornamehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{authorfullhash}{4c71304c785ea61a4cc5e87929348719}
+      \field{extraname}{2}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{Resolution I, 21st International Conference of Labour Statisticians}
+      \field{title}{{Resolution concerning statistics on the informal economy}}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://www.ilo.org/resource/resolution-concerning-statistics-informal-economy
+      \endverb
+      \verb{url}
+      \verb https://www.ilo.org/resource/resolution-concerning-statistics-informal-economy
+      \endverb
+    \endentry
+    \entry{ilostat2026}{dataset}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c71304c785ea61a4cc5e87929348719}{%
+           family={{International Labour Organization}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \strng{namehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{fullhash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{bibnamehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{authorbibnamehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{authornamehash}{4c71304c785ea61a4cc5e87929348719}
+      \strng{authorfullhash}{4c71304c785ea61a4cc5e87929348719}
+      \field{extraname}{3}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Data set}
+      \field{howpublished}{[Data set]}
+      \field{note}{snapshots retrieved December 14 and 19, 2026, through the ILOSTAT bulk API (\url{https://rplumber.ilo.org})}
+      \field{title}{{ILOSTAT database}}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://ilostat.ilo.org/data/
+      \endverb
+      \verb{url}
+      \verb https://ilostat.ilo.org/data/
+      \endverb
+    \endentry
+    \entry{kwa2025}{online}{}
+      \name{author}{21}{}{%
+        {{un=0,uniquepart=base,hash=bfe08b7c31d2192b82ad3344714af002}{%
+           family={Kwa},
+           familyi={K\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=67f86de7f4cc542939fde4d61678ee06}{%
+           family={West},
+           familyi={W\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f983545724559e2e4de7449300b6989e}{%
+           family={Becker},
+           familyi={B\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=46c3b7ef3a675ef3f26b442d28a5bee7}{%
+           family={Deng},
+           familyi={D\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=52192cb4366f2f120db57ca97d1cfe12}{%
+           family={Garcia},
+           familyi={G\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e72fbe5b14604d6aac25eccdd6639e9b}{%
+           family={Hasin},
+           familyi={H\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ce11fb6e396e60b51bbc3b81586b6ba2}{%
+           family={Jawhar},
+           familyi={J\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ad7e4615bc62b4741fff198bbad06142}{%
+           family={Kinniment},
+           familyi={K\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7f7797441eab9517b60420a51c10bb51}{%
+           family={Rush},
+           familyi={R\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=312c3ae87bebb5d632165baec01ced93}{%
+           family={{Von Arx}},
+           familyi={V\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=830def6659afa0a3727f8a81ad90cf77}{%
+           family={Bloom},
+           familyi={B\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1885dc5f3152ddda95a5d52454a2f740}{%
+           family={Broadley},
+           familyi={B\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ed66ece7b5b230aaf5532d9aebabb5e4}{%
+           family={Du},
+           familyi={D\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=09f22d184d0bfba10f232ed14e09c289}{%
+           family={Goodrich},
+           familyi={G\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1ee8a426690b9c4f4537347e00aa2906}{%
+           family={Jurkovic},
+           familyi={J\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=41cdbb9080e281b5e4bc874388206957}{%
+           family={Miles},
+           familyi={M\bibinitperiod},
+           given={L.\bibnamedelimi H.},
+           giveni={L\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aaef40fd251b38e1ac9abcd9044db8ea}{%
+           family={Nix},
+           familyi={N\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7373bd817aea5a7be2c5aa79984d2623}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0288ee4856703675f48118f450c47d1a}{%
+           family={Painter},
+           familyi={P\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ff72faedaad3d7b4cb606d1b04f3b3e6}{%
+           family={{\ldots}},
+           familyi={\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=07f32a3683d79329cd614c05e3026e7a}{%
+           family={Chan},
+           familyi={C\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{ed34e869d040458c66e7deb9517e83ef}
+      \strng{fullhash}{ba8617cbf4cb7ba98cdfc61a20578bf0}
+      \strng{bibnamehash}{5ed817b273edfeb69647d5904c2073c3}
+      \strng{authorbibnamehash}{5ed817b273edfeb69647d5904c2073c3}
+      \strng{authornamehash}{ed34e869d040458c66e7deb9517e83ef}
+      \strng{authorfullhash}{ba8617cbf4cb7ba98cdfc61a20578bf0}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Preprint}
+      \field{howpublished}{[Preprint]. arXiv}
+      \field{title}{{Measuring AI ability to complete long software tasks}}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2503.14499
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2503.14499
+      \endverb
+    \endentry
+    \entry{lewandowski2022}{article}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=85864df1ae4fa84e1bc0a2c82a1d7126}{%
+           family={Lewandowski},
+           familyi={L\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f2bb77d3cc7b93d3fb0062c7ffb0f4ab}{%
+           family={Park},
+           familyi={P\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1301de7c2df23f1270c039e46a7707e4}{%
+           family={Hardy},
+           familyi={H\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=95afa5bc0488f1c916157ba828abd6c6}{%
+           family={Du},
+           familyi={D\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d88ef0c0ed31e6984ffe52032bd04a62}{%
+           family={Wu},
+           familyi={W\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{43c2ccf5fabfe2d9c57707ef10ea63af}
+      \strng{fullhash}{45505212ee34e8c81f41d3704e07a802}
+      \strng{bibnamehash}{45505212ee34e8c81f41d3704e07a802}
+      \strng{authorbibnamehash}{45505212ee34e8c81f41d3704e07a802}
+      \strng{authornamehash}{43c2ccf5fabfe2d9c57707ef10ea63af}
+      \strng{authorfullhash}{45505212ee34e8c81f41d3704e07a802}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The World Bank Economic Review}
+      \field{number}{3}
+      \field{title}{{Technology, skills, and globalization: Explaining international differences in routine and nonroutine work using survey data}}
+      \field{volume}{36}
+      \field{year}{2022}
+      \field{pages}{687\bibrangedash 708}
+      \range{pages}{22}
+      \verb{urlraw}
+      \verb https://doi.org/10.1093/wber/lhac005
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1093/wber/lhac005
+      \endverb
+    \endentry
+    \entry{lobello2019}{report}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=79ef70fc2910c69224fd2a3642460ee3}{%
+           family={{Lo Bello}},
+           familyi={L\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e76a401ce3653ec5d2165ac24bc11fd7}{%
+           family={{Sanchez Puerta}},
+           familyi={S\bibinitperiod},
+           given={M.\bibnamedelimi L.},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae32b1a2a9788153ecdad7d9febb3280}{%
+           family={Winkler},
+           familyi={W\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {World Bank}%
+      }
+      \strng{namehash}{6df7305c722557053b12151038ef0b52}
+      \strng{fullhash}{2c2cd90edfd664f569777d3fb7da50a4}
+      \strng{bibnamehash}{2c2cd90edfd664f569777d3fb7da50a4}
+      \strng{authorbibnamehash}{2c2cd90edfd664f569777d3fb7da50a4}
+      \strng{authornamehash}{6df7305c722557053b12151038ef0b52}
+      \strng{authorfullhash}{2c2cd90edfd664f569777d3fb7da50a4}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{8758}
+      \field{title}{{From Ghana to America: The skill content of jobs and economic development}}
+      \field{type}{Policy Research Working Paper}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb https://doi.org/10.1596/1813-9450-8758
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1596/1813-9450-8758
+      \endverb
+    \endentry
+    \entry{maloney2004}{article}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b58f989a5488df974f64b6963d23c317}{%
+           family={Maloney},
+           familyi={M\bibinitperiod},
+           given={W.\bibnamedelimi F.},
+           giveni={W\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b58f989a5488df974f64b6963d23c317}
+      \strng{fullhash}{b58f989a5488df974f64b6963d23c317}
+      \strng{bibnamehash}{b58f989a5488df974f64b6963d23c317}
+      \strng{authorbibnamehash}{b58f989a5488df974f64b6963d23c317}
+      \strng{authornamehash}{b58f989a5488df974f64b6963d23c317}
+      \strng{authorfullhash}{b58f989a5488df974f64b6963d23c317}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{World Development}
+      \field{number}{7}
+      \field{title}{{Informality revisited}}
+      \field{volume}{32}
+      \field{year}{2004}
+      \field{pages}{1159\bibrangedash 1178}
+      \range{pages}{20}
+      \verb{urlraw}
+      \verb https://doi.org/10.1016/j.worlddev.2004.01.008
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016/j.worlddev.2004.01.008
+      \endverb
+    \endentry
+    \entry{onet2026}{dataset}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=542cd90c52616746efdefa2118f486b3}{%
+           family={{National Center for O*NET Development}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {U.S. Department of Labor, Employment and Training Administration}%
+      }
+      \strng{namehash}{542cd90c52616746efdefa2118f486b3}
+      \strng{fullhash}{542cd90c52616746efdefa2118f486b3}
+      \strng{bibnamehash}{542cd90c52616746efdefa2118f486b3}
+      \strng{authorbibnamehash}{542cd90c52616746efdefa2118f486b3}
+      \strng{authornamehash}{542cd90c52616746efdefa2118f486b3}
+      \strng{authorfullhash}{542cd90c52616746efdefa2118f486b3}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Data set}
+      \field{howpublished}{[Data set]. U.S. Department of Labor, Employment and Training Administration. Retrieved December 14, 2026}
+      \field{note}{February 2026 release, CC BY 4.0}
+      \field{title}{{O*NET 30.2 Database}}
+      \field{urlday}{14}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.onetcenter.org/database.html
+      \endverb
+      \verb{url}
+      \verb https://www.onetcenter.org/database.html
+      \endverb
+    \endentry
+    \entry{ollama2026}{software}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c23e8db458397f37c8e8d98e94e55a18}{%
+           family={{Ollama}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {GitHub}%
+      }
+      \strng{namehash}{c23e8db458397f37c8e8d98e94e55a18}
+      \strng{fullhash}{c23e8db458397f37c8e8d98e94e55a18}
+      \strng{bibnamehash}{c23e8db458397f37c8e8d98e94e55a18}
+      \strng{authorbibnamehash}{c23e8db458397f37c8e8d98e94e55a18}
+      \strng{authornamehash}{c23e8db458397f37c8e8d98e94e55a18}
+      \strng{authorfullhash}{c23e8db458397f37c8e8d98e94e55a18}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Computer software}
+      \field{howpublished}{(Version 0.40.22) [Computer software]. GitHub}
+      \field{title}{{Ollama}}
+      \field{version}{0.40.22}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://github.com/ollama/ollama
+      \endverb
+      \verb{url}
+      \verb https://github.com/ollama/ollama
+      \endverb
+    \endentry
+    \entry{openai_gptsol}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0523b13262b12c215d8009938f5c14f1}{%
+           family={{OpenAI}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{fullhash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{bibnamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authorbibnamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authornamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authorfullhash}{0523b13262b12c215d8009938f5c14f1}
+      \field{extraname}{1}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Model documentation}
+      \field{howpublished}{[Model documentation]. Retrieved December 21, 2026}
+      \field{title}{{GPT-6.2 Sol}}
+      \field{urlday}{21}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://developers.openai.com/api/docs/models/gpt-6.2-sol
+      \endverb
+      \verb{url}
+      \verb https://developers.openai.com/api/docs/models/gpt-6.2-sol
+      \endverb
+    \endentry
+    \entry{codex2026}{software}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0523b13262b12c215d8009938f5c14f1}{%
+           family={{OpenAI}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {GitHub}%
+      }
+      \strng{namehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{fullhash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{bibnamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authorbibnamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authornamehash}{0523b13262b12c215d8009938f5c14f1}
+      \strng{authorfullhash}{0523b13262b12c215d8009938f5c14f1}
+      \field{extraname}{2}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Computer software}
+      \field{howpublished}{(Version 0.172.0) [Computer software]. GitHub}
+      \field{title}{{Codex CLI}}
+      \field{version}{0.172.0}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://github.com/openai/codex
+      \endverb
+      \verb{url}
+      \verb https://github.com/openai/codex
+      \endverb
+    \endentry
+    \entry{patwardhan2025}{online}{}
+      \name{author}{19}{}{%
+        {{un=0,uniquepart=base,hash=16ec54f12f039b811eed45fa1d76d1a5}{%
+           family={Patwardhan},
+           familyi={P\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b18438151b690751d0764a438c669013}{%
+           family={Dias},
+           familyi={D\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e1952e82472c6ad6673d40b0370df2e}{%
+           family={Proehl},
+           familyi={P\bibinitperiod},
+           given={E.},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=87b519a00b2eae1a40d639131cfc3c13}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c8036c92eb308087403a4876f318cba0}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b38b84800e0560e5759ee5b496802f73}{%
+           family={Watkins},
+           familyi={W\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9f8423ede9db2586fca020f16753a41c}{%
+           family={{Posada Fishman}},
+           familyi={P\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f3745c6656cf6de66843f0a37708ebed}{%
+           family={Aljubeh},
+           familyi={A\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9305d6bbc4df22de036b133f669ecf39}{%
+           family={Thacker},
+           familyi={T\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c2b8727808ccacf79aa6e981129e2f39}{%
+           family={Fauconnet},
+           familyi={F\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bcc31c855340743f01b462faff7fb087}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={N.\bibnamedelimi S.},
+           giveni={N\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=67a5741057da47b489cc5128aa31c651}{%
+           family={Chao},
+           familyi={C\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5920c840f16ac280831fab4c10592ad1}{%
+           family={Miserendino},
+           familyi={M\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=95b29d253bee642eec832b367762d23e}{%
+           family={Chabot},
+           familyi={C\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=71978c4b5986a507ef6d356436f8b574}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d2f5b1b05251c692c290bf891b381738}{%
+           family={Sharman},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e3b82fba477d8757195a6c0e6d34aa76}{%
+           family={Barr},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=41e3621fb8b1c34a837dcc311c02c64c}{%
+           family={Glaese},
+           familyi={G\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e634d8948d3a7034f46f53370b3bc60d}{%
+           family={Tworek},
+           familyi={T\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{94fb59c43435305dc9b8c7df0d8b8762}
+      \strng{fullhash}{5a9bcd04c9ffb30d4367b3f4762ce59e}
+      \strng{bibnamehash}{5a9bcd04c9ffb30d4367b3f4762ce59e}
+      \strng{authorbibnamehash}{5a9bcd04c9ffb30d4367b3f4762ce59e}
+      \strng{authornamehash}{94fb59c43435305dc9b8c7df0d8b8762}
+      \strng{authorfullhash}{5a9bcd04c9ffb30d4367b3f4762ce59e}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Preprint}
+      \field{howpublished}{[Preprint]. arXiv}
+      \field{title}{{GDPval: Evaluating AI model performance on real-world economically valuable tasks}}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2510.04374
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2510.04374
+      \endverb
+    \endentry
+    \entry{pizzinelli2023}{report}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=fd50e976d8da7f604cea13ff1ab340d9}{%
+           family={Pizzinelli},
+           familyi={P\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55dea18072e31911802281f7bef45f8c}{%
+           family={Panton},
+           familyi={P\bibinitperiod},
+           given={A.\bibnamedelimi J.},
+           giveni={A\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8804aa8635c8f87ed9cb93b583d1810e}{%
+           family={{Mendes Tavares}},
+           familyi={M\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c966dbb976184213ff7f8111f5980367}{%
+           family={Cazzaniga},
+           familyi={C\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4c305f909afd2192eedb6f46f0883d14}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{institution}{1}{%
+        {International Monetary Fund}%
+      }
+      \strng{namehash}{7722b4aa54e3ef1c9ffccf86894157aa}
+      \strng{fullhash}{939692c591918a50b30d1f665c174c2b}
+      \strng{bibnamehash}{939692c591918a50b30d1f665c174c2b}
+      \strng{authorbibnamehash}{939692c591918a50b30d1f665c174c2b}
+      \strng{authornamehash}{7722b4aa54e3ef1c9ffccf86894157aa}
+      \strng{authorfullhash}{939692c591918a50b30d1f665c174c2b}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{WP/2023/216}
+      \field{title}{{Labor market exposure to AI: Cross-country differences and distributional implications}}
+      \field{type}{IMF Working Paper}
+      \field{year}{2023}
+      \verb{urlraw}
+      \verb https://doi.org/10.5089/9798400254802.001
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.5089/9798400254802.001
+      \endverb
+    \endentry
+    \entry{romano2005}{article}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=903616d15550eb139665f5d5cc42f2ed}{%
+           family={Romano},
+           familyi={R\bibinitperiod},
+           given={J.\bibnamedelimi P.},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3f55508ccb68aaac7c65adce70e0f1b4}{%
+           family={Wolf},
+           familyi={W\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{365797af241946b5812b077c4692e1d4}
+      \strng{fullhash}{365797af241946b5812b077c4692e1d4}
+      \strng{bibnamehash}{365797af241946b5812b077c4692e1d4}
+      \strng{authorbibnamehash}{365797af241946b5812b077c4692e1d4}
+      \strng{authornamehash}{365797af241946b5812b077c4692e1d4}
+      \strng{authorfullhash}{365797af241946b5812b077c4692e1d4}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Econometrica}
+      \field{number}{4}
+      \field{title}{{Stepwise multiple testing as formalized data snooping}}
+      \field{volume}{73}
+      \field{year}{2005}
+      \field{pages}{1237\bibrangedash 1282}
+      \range{pages}{46}
+      \verb{urlraw}
+      \verb https://doi.org/10.1111/j.1468-0262.2005.00615.x
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1111/j.1468-0262.2005.00615.x
+      \endverb
+    \endentry
+    \entry{roodman2019}{article}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=9b358dcf6da134a2324718839a10ff66}{%
+           family={Roodman},
+           familyi={R\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a64685a3535bd2fa7fcacb7ca89134b9}{%
+           family={Nielsen},
+           familyi={N\bibinitperiod},
+           given={M.\bibnamedelimi {Ø}.},
+           giveni={M\bibinitperiod\bibinitdelim Ø\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5e10da9371c288560f43d6d565324ea8}{%
+           family={MacKinnon},
+           familyi={M\bibinitperiod},
+           given={J.\bibnamedelimi G.},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0ed6fedd0278b97b735d435ce32edc47}{%
+           family={Webb},
+           familyi={W\bibinitperiod},
+           given={M.\bibnamedelimi D.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ebd2e0eef8b8d4c43c85ee13c8ecf8fc}
+      \strng{fullhash}{daa94ddd65f7a3492b03d5229650632e}
+      \strng{bibnamehash}{daa94ddd65f7a3492b03d5229650632e}
+      \strng{authorbibnamehash}{daa94ddd65f7a3492b03d5229650632e}
+      \strng{authornamehash}{ebd2e0eef8b8d4c43c85ee13c8ecf8fc}
+      \strng{authorfullhash}{daa94ddd65f7a3492b03d5229650632e}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Stata Journal}
+      \field{number}{1}
+      \field{title}{{Fast and wild: Bootstrap inference in Stata using boottest}}
+      \field{volume}{19}
+      \field{year}{2019}
+      \field{pages}{4\bibrangedash 60}
+      \range{pages}{57}
+      \verb{urlraw}
+      \verb https://doi.org/10.1177/1536867X19830877
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1177/1536867X19830877
+      \endverb
+    \endentry
+    \entry{simonsohn2020}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5d78a53bf397162656346dfbf5bbbe9a}{%
+           family={Simonsohn},
+           familyi={S\bibinitperiod},
+           given={U.},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d426face6f547af8d4e49b327b2690a0}{%
+           family={Simmons},
+           familyi={S\bibinitperiod},
+           given={J.\bibnamedelimi P.},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=31abfe685fd793159bab7310a1af0c1d}{%
+           family={Nelson},
+           familyi={N\bibinitperiod},
+           given={L.\bibnamedelimi D.},
+           giveni={L\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{54a8f6324ea9352ba59b3e123a7ea53f}
+      \strng{fullhash}{e52aab6d84680f14a6312d7904504d79}
+      \strng{bibnamehash}{e52aab6d84680f14a6312d7904504d79}
+      \strng{authorbibnamehash}{e52aab6d84680f14a6312d7904504d79}
+      \strng{authornamehash}{54a8f6324ea9352ba59b3e123a7ea53f}
+      \strng{authorfullhash}{e52aab6d84680f14a6312d7904504d79}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Human Behaviour}
+      \field{number}{11}
+      \field{title}{{Specification curve analysis}}
+      \field{volume}{4}
+      \field{year}{2020}
+      \field{pages}{1208\bibrangedash 1214}
+      \range{pages}{7}
+      \verb{urlraw}
+      \verb https://doi.org/10.1038/s41562-020-0912-z
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1038/s41562-020-0912-z
+      \endverb
+    \endentry
+    \entry{svanberg2024}{online}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=e437896feace5a075ca1eac402aba133}{%
+           family={Svanberg},
+           familyi={S\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e5b0e6cca2615e3baa1c9fd08a1f208}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cd3e5580efcd7c1733a4c91c55cb60f6}{%
+           family={Fleming},
+           familyi={F\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a10dbecde0238d5e1cf1c1f340cdcd4}{%
+           family={Goehring},
+           familyi={G\bibinitperiod},
+           given={B.},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a6dadd1d6474012be0e31d4bccaffae7}{%
+           family={Thompson},
+           familyi={T\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {SSRN}%
+      }
+      \strng{namehash}{e5c6d45fa97290c0f11e02a3d3586b8e}
+      \strng{fullhash}{d718bf8228eb3e0af46febcecd3d0238}
+      \strng{bibnamehash}{d718bf8228eb3e0af46febcecd3d0238}
+      \strng{authorbibnamehash}{d718bf8228eb3e0af46febcecd3d0238}
+      \strng{authornamehash}{e5c6d45fa97290c0f11e02a3d3586b8e}
+      \strng{authorfullhash}{d718bf8228eb3e0af46febcecd3d0238}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Working paper}
+      \field{howpublished}{[Working paper]. SSRN}
+      \field{title}{{Beyond AI exposure: Which tasks are cost-effective to automate with computer vision?}}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://doi.org/10.2139/ssrn.4700751
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.2139/ssrn.4700751
+      \endverb
+    \endentry
+    \entry{tomlinson2025}{online}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=27a924cba5ab1e9846f584416878e7ed}{%
+           family={Tomlinson},
+           familyi={T\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c196aabbc3b1870acd7bf5fce53efc9a}{%
+           family={Jaffe},
+           familyi={J\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8c0d8d495d30364a6fdc14d3ee19f5b7}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={W.},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f49ff0e0b1330fd87896b00156d1af81}{%
+           family={Counts},
+           familyi={C\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=45a208a0f0654af58c7a2d98d693e99d}{%
+           family={Suri},
+           familyi={S\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{94067e01df237400b4f00f1914af0cc0}
+      \strng{fullhash}{efecd4ca49004fa1f5a634cd7f9b34d8}
+      \strng{bibnamehash}{efecd4ca49004fa1f5a634cd7f9b34d8}
+      \strng{authorbibnamehash}{efecd4ca49004fa1f5a634cd7f9b34d8}
+      \strng{authornamehash}{94067e01df237400b4f00f1914af0cc0}
+      \strng{authorfullhash}{efecd4ca49004fa1f5a634cd7f9b34d8}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Preprint}
+      \field{howpublished}{[Preprint]. arXiv}
+      \field{title}{{Working with AI: Measuring the applicability of generative AI to occupations}}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2507.07935
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2507.07935
+      \endverb
+    \endentry
+    \entry{blscrosswalk}{dataset}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1dd47a822521d43ebc6c17a6a2917cc6}{%
+           family={{U.S. Bureau of Labor Statistics}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \strng{fullhash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \strng{bibnamehash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \strng{authorbibnamehash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \strng{authornamehash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \strng{authorfullhash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \field{extraname}{1}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{labeldatesource}{nodate}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Data set}
+      \field{howpublished}{[Data set]. Retrieved December 14, 2026}
+      \field{title}{{ISCO-08 x SOC 2010 crosswalk}}
+      \field{urlday}{14}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.bls.gov/soc/soccrosswalks.htm
+      \endverb
+      \verb{url}
+      \verb https://www.bls.gov/soc/soccrosswalks.htm
+      \endverb
+    \endentry
+    \entry{oews2026}{dataset}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1dd47a822521d43ebc6c17a6a2917cc6}{%
+           family={{U.S. Bureau of Labor Statistics}},
+           familyi={U\bibinitperiod}}}%
+      }
+      \strng{namehash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \strng{fullhash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \strng{bibnamehash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \strng{authorbibnamehash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \strng{authornamehash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \strng{authorfullhash}{1dd47a822521d43ebc6c17a6a2917cc6}
+      \field{extraname}{2}
+      \field{sortinit}{U}
+      \field{sortinithash}{6901a00e45705986ee5e7ca9fd39adca}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Data set}
+      \field{howpublished}{[Data set]. Retrieved December 14, 2026}
+      \field{title}{{Occupational Employment and Wage Statistics: May 2025 estimates}}
+      \field{urlday}{14}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.bls.gov/oes/tables.htm
+      \endverb
+      \verb{url}
+      \verb https://www.bls.gov/oes/tables.htm
+      \endverb
+    \endentry
+    \entry{webb2019}{online}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5c747af33cd331c681d94f4501b8f38c}{%
+           family={Webb},
+           familyi={W\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{organization}{1}{%
+        {SSRN}%
+      }
+      \strng{namehash}{5c747af33cd331c681d94f4501b8f38c}
+      \strng{fullhash}{5c747af33cd331c681d94f4501b8f38c}
+      \strng{bibnamehash}{5c747af33cd331c681d94f4501b8f38c}
+      \strng{authorbibnamehash}{5c747af33cd331c681d94f4501b8f38c}
+      \strng{authornamehash}{5c747af33cd331c681d94f4501b8f38c}
+      \strng{authorfullhash}{5c747af33cd331c681d94f4501b8f38c}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Working paper}
+      \field{howpublished}{[Working paper]. SSRN}
+      \field{title}{{The impact of artificial intelligence on the labor market}}
+      \field{year}{2019}
+      \verb{urlraw}
+      \verb https://doi.org/10.2139/ssrn.3482150
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.2139/ssrn.3482150
+      \endverb
+    \endentry
+    \entry{wdi2026}{dataset}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=32730e15a7ca0bf0686ea8d4a3a46ab9}{%
+           family={{World Bank}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \strng{namehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{fullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{bibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorbibnamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authornamehash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \strng{authorfullhash}{32730e15a7ca0bf0686ea8d4a3a46ab9}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{year}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{entrysubtype}{Data set}
+      \field{howpublished}{[Data set]. Retrieved December 14, 2026}
+      \field{note}{last updated November 11, 2026, CC BY 4.0}
+      \field{title}{{World Development Indicators}}
+      \field{urlday}{14}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators
+      \endverb
+      \verb{url}
+      \verb https://datacatalog.worldbank.org/search/dataset/0037712/World-Development-Indicators
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

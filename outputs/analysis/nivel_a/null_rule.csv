@@ -1,0 +1,5 @@
+grupo,M,ic_lo,ic_hi,criterio,cumple,frac_extracciones_M_indefinida,la_puerta_no_muerde
+bajo,0.7862851864997843,0.5549635044549216,1.0,puntual,False,0.0,False
+medio_bajo,0.980722483866981,0.9578704445879633,1.0,puntual,True,0.0,False
+medio_alto,0.9723285665490009,0.9085270719141125,1.0,puntual,True,0.0,False
+alto,0.9999703916310704,0.9997333763048522,1.0,puntual,True,0.0,False

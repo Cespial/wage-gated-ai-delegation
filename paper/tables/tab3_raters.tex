@@ -1,0 +1,24 @@
+\begin{tabular}{@{}L{2.2cm}L{1.45cm}L{2.3cm}L{1.75cm}cccc@{}}
+\toprule
+ & & & & \multicolumn{2}{c}{Pilot (50 tasks)} & \multicolumn{2}{c@{}}{Full run (18,796 tasks)}\\
+\cmidrule(lr){5-6}\cmidrule(l){7-8}
+Rater & Developer & Access & Role & \shortstack{$\kappa_w$ vs\\ADI Sonnet} & \shortstack{Mean level\\difference} & \shortstack{Valid\\JSON (\%)} & \shortstack{Test--retest $\kappa_w$\\(gap, days)}\\
+\midrule
+Claude Sonnet 5.5 & Anthropic & ADI release; CLI re-test & Panel & 0.889 & $-$0.02 & 100.0 & 0.9140 (57.6)\\
+\gpt{} & OpenAI & Codex CLI 0.172.0 & Panel & 0.843 & +0.24 & 100.0 & 0.9437 (2.1)\\
+Gemma 3 27B & Google & Ollama, open weights & Panel & 0.605 & +0.36 & 100.0 & 0.9849 (1.9)\\
+Qwen3 14B & Alibaba & Ollama, open weights & Excluded after pilot & 0.484 & +0.28 & -- & --\\
+\bottomrule
+\end{tabular}
+
+\medskip
+\begin{tabular}{@{}L{3.9cm}L{3.1cm}L{4.2cm}L{4.2cm}@{}}
+\toprule
+Quality gate & Criterion & Full-run value & Outcome\\
+\midrule
+Valid JSON (final) & $\geq 99\%$ & 100\% for each rater & Met\\
+Test--retest $\kappa_w$ & $\geq 0.80$ per rater, gap $\geq 7$ days & 0.9140--0.9849 & $\kappa_w \geq 0.80$ for all; registered gap met by one rater (deviation)\\
+Ordinal Krippendorff's $\alpha$ & $\geq 0.67$ (target 0.80) & 0.6547 [0.6468, 0.6621]; pilot 0.696 & Not met; S0 unchanged, as pre-specified\\
+Rank correlation of $D_o$, leave-one-out panels & $\geq 0.90$ & minimum 0.9816 & Met\\
+\bottomrule
+\end{tabular}

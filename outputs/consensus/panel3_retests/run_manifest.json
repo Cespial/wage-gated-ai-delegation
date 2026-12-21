@@ -1,0 +1,82 @@
+{
+ "script": "scripts/04a_consensus.py",
+ "sha256_script": "d1c19c44fe403774836ca7e5695c249c1022f2d3b8fe93cbcf407bca3b772420",
+ "etiqueta": "",
+ "modo_prueba": false,
+ "argumentos": {
+  "out_dir": "outputs/consensus/panel3_retests",
+  "ids": "outputs/runs/all_18796_task_ids.txt",
+  "sonnet": "data/raw/adi/release_v2026.1/ratings_sonnet.jsonl.gz",
+  "openai_dir": "outputs/api_raw/ratings/openai",
+  "gemma_dir": "outputs/api_raw/ratings/gemma_ollama04022",
+  "retest": [
+   [
+    "sonnet",
+    "outputs/api_raw/ratings/sonnet_retest"
+   ],
+   [
+    "openai",
+    "outputs/api_raw/ratings/openai_retest"
+   ],
+   [
+    "gemma",
+    "outputs/api_raw/ratings/gemma_ollama04022_retest"
+   ]
+  ],
+  "retest_ids": "outputs/runs/retest_1880_task_ids.txt",
+  "gemma_piloto_dir": "outputs/api_raw/ratings/gemma",
+  "piloto_ids": "outputs/pilot/pilot50_task_ids.txt",
+  "pares": "data/processed/adi_pairs_isco_task.parquet",
+  "pesos_isco4": "data/processed/isco4_weights.parquet",
+  "etiqueta": "",
+  "modo_prueba": false,
+  "solo_validar": false,
+  "permitir_sobrantes": false,
+  "regla_par": "min",
+  "regla_par_continuas": "mediana",
+  "faltantes": "detener",
+  "B": 1000,
+  "semilla": 20261214
+ },
+ "n_tareas": 18796,
+ "n_con_3": 18796,
+ "n_sin_consenso": 0,
+ "entradas_sha256": {
+  "ids": "59ee1aacf8e2cc809da2ad1f7e899b567c25c812185191a0b41fb664efae8ace",
+  "pares": "3762cd056b04317b4b7cf3be9bdb4251e701e42e3c1036fe8c1b6317dbf571b2",
+  "pesos_isco4": "db9a028d21892d50dc70a500ac3a37fb51a1e1c5a338c78050ab73358926efc8",
+  "rubrica": "bcd076fb705f0f363f4a7eb2c2a403f16653f22f898eeb7d83bada74a0ea0e46",
+  "sonnet": "727fd29f4c547bfcb2ddc6810fa6d56fd8bbfb78ec2279f44470c0551fbe93fc",
+  "openai": "caf09e28a4ad6d750fefe38366419c71ae27c1d6284741b115e513119d766b9a",
+  "gemma": "740fd06ed756152425ad3d4300cf009da023f4a20e4ea35211fbbc1e978f2acc",
+  "sonnet_retest": "51056952349a9f131efc871073593a7e9ce2f353359268172efc4857831f54fc",
+  "openai_retest": "f24eaf092d0e409717b4d3f352fec0aabc170700bfb5f69b3768c57e31811716",
+  "gemma_retest": "429f656d15f85c3138a764faa02347a559d45ac172cf7eefaa9d99c54f882aa9"
+ },
+ "salidas_sha256": {
+  "consensus_3raters.parquet": "3d442642b34b31db2bd86439481919257eb6c18f841e17effdd71c26a3082ca7",
+  "ratings_long.parquet": "f2408a869dba04b5f13ce78b1548b2a042f63b2cb3065197471bde27dd3c9fbf",
+  "agreement.csv": "12f0d6e3dd618624fcce62f13780f9c37f33a3b13f5903ede59d13f1326127d4",
+  "Do_by_panel.csv": "4230a83b23328fba30eded9a67e2369a2112ab99af173f39a8fb019c144e87ab"
+ },
+ "pendientes": [
+  "PENDIENTE P04-1: corrida con --regla-par min --regla-par-continuas mediana; requiere ratificación",
+  "PENDIENTE P04-2: variante de D_o que sirve de criterio",
+  "PENDIENTE P04-3: calificación inválida; corrida con --faltantes detener",
+  "PENDIENTE P04-4: no aplica a 04a; se fija en 04b con --columnas (minutos y share de la muestra de agentes)",
+  "PENDIENTE P04-5: G2b-8: kappa entre versiones calculado; piloto ['0.40.19'], corrida ['0.40.22']; kappa_w = 1.0000, n = 50",
+  "PENDIENTE P04-6: Sonnet del ADI sin ID exacto del modelo (modelo='sonnet'); falta ratificar que se acepta y se declara",
+  "PENDIENTE P04-7: test-retest de sonnet: brecha mínima 57.57 días (cumple >= 7)",
+  "PENDIENTE P04-7: test-retest de openai: brecha mínima 2.13 días (NO cumple >= 7)",
+  "PENDIENTE P04-7: test-retest de gemma: brecha mínima 1.89 días (NO cumple >= 7)"
+ ],
+ "commit": "368431c88254fad1dbbc8e1b2b2c4154291fb24d",
+ "semilla": 20261214,
+ "B": 1000,
+ "fecha": "2026-12-21T10:32:03",
+ "versiones": {
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2"
+ }
+}

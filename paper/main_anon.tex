@@ -1,0 +1,781 @@
+% main_anon.tex: anonymised submission copy, GENERATED from main.tex by paper/make_anon.py.
+% Do not edit by hand.
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,longtable,array}
+\usepackage{graphicx}
+\usepackage[american]{babel}
+\usepackage{csquotes}
+\usepackage[style=apa,backend=biber,natbib=true]{biblatex}
+\addbibresource{refs.bib}
+\DeclareSourcemap{\maps[datatype=bibtex]{\map{
+  \step[fieldsource=year, match=\regexp{\An\.d\.\Z}, final]
+  \step[fieldset=year, null]}}}
+\usepackage{xcolor}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\usepackage{enumitem}
+\usepackage{fancyhdr,lastpage}
+\usepackage{xurl}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{groupplots}
+\usepackage[pdftitle={Technically delegable, economically viable? Wage-gated exposure to AI-agent delegation, informality and gender in 88 economies},pdfauthor={},pdfsubject={},pdfkeywords={AI agents; task delegation; informal employment; gender gap; wages; developing countries},pdfcreator={LaTeX},bookmarksnumbered]{hyperref}
+
+\definecolor{linkblue}{HTML}{2A5F9E}
+\definecolor{pend}{HTML}{8A3B12}
+\hypersetup{colorlinks=true,linkcolor=linkblue,citecolor=linkblue,urlcolor=linkblue}
+
+\setlength{\headheight}{14pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize Technically delegable, economically viable?}
+\fancyfoot[C]{\footnotesize Page \thepage{} of \pageref*{LastPage}}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\footnotesize Page \thepage{} of \pageref*{LastPage}}\renewcommand{\headrulewidth}{0pt}}
+
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\setlength{\emergencystretch}{2em}
+
+\newcommand{\pendtag}[1]{{\setlength{\fboxsep}{1.5pt}\colorbox{pend!12}{\textcolor{pend}{\sffamily\bfseries\scriptsize #1}}}}
+\newcommand{\postreg}[1]{\pendtag{Post-registration result}~{\color{pend}\itshape #1}}
+\newcommand{\postregtag}{\pendtag{Post-registration result}}
+\newcommand{\postregbox}[1]{\par\medskip\noindent{\setlength{\fboxsep}{6pt}\fcolorbox{pend!45}{pend!4}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}\small\raggedright\postreg{#1}\end{minipage}}}\par\medskip}
+\newcommand{\postregboxempty}{\par\medskip\noindent{\setlength{\fboxsep}{6pt}\fcolorbox{pend!45}{pend!4}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}\small\postregtag\end{minipage}}}\par\medskip}
+\newcommand{\reftoadd}[1]{\pendtag{Reference to be added}~{\color{pend}\itshape #1}}
+\newcommand{\admin}[2]{\pendtag{#1}~{\color{pend}\itshape #2}}
+
+\newcommand{\gpt}{\mbox{\texttt{gpt-6.2-sol}}}
+\newcommand{\onet}{O*NET}
+\newcommand{\1}{\mathbf{1}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+
+\title{\vspace{-1cm}\textbf{Technically delegable, economically viable? Wage-gated exposure to AI-agent delegation, informality and gender in 88 economies}\thanks{The title registered on OSF read ``90 economies''. The final strict panel has 88: the Marshall Islands and the West Bank and Gaza are excluded under the registered reference-year rule, because no year has both a consumer price index and an official exchange rate; the United States and Myanmar remain because the earnings year is chosen among years with a consumer price index (Sections~3.3 and~3.5). The analyses cover 87 of the 88: Madagascar is excluded by a rule declared after the first official analysis run (Section~\ref{sec:wagecorr}).}}
+\author{}
+\date{21 December 2026}
+
+\begin{document}
+\maketitle
+\thispagestyle{plain}
+
+
+\begin{abstract}
+\noindent AI exposure measures describe what is technically feasible, not what is worth delegating at local wages. We ask what share of technically delegable work time is economically viable to delegate to AI agents, and how that share differs by country income, informality and sex. We combine delegability ratings from three AI raters from different developers, measured agent costs per achieved human hour, and harmonised labour statistics for 88 economies. A task is viable where the agent's cost per achieved human hour falls below the local wage net of a supervision share; the viable share decomposes into agent capability and wages. Estimands, six confirmatory hypotheses and decision rules were registered before any viability estimate was computed. In low and lower-middle income countries, 0.90 of delegable time is viable at measured costs (95\% interval 0.63--0.99), refuting the pre-specified expectation of less than half; the gap with high-income countries is indeterminate. In the main specification the wage component is at least 0.9 in every income group, meeting the pre-specified null that the wage gate does not bite; this is not robust to several pre-specified alternatives and depends on excluding, by a rule declared after a first run, one country with an implausible wage record. Informal workers hold less exposed occupations; women are more exposed than men in richer countries, but their viable share does not differ detectably. A viability curve gives each country's agent price at which delegable time stops being viable. Viability is a ceiling, not adoption or displacement.
+\end{abstract}
+
+\noindent\textbf{Keywords:} AI agents; task delegation; informal employment; gender gap; wages; developing countries
+
+\section{Introduction}
+
+\subsection{From feasibility to viability}
+
+A large literature now measures how exposed occupations are to artificial intelligence, with a variety of occupation- and task-level indices \citep{webb2019,felten2021,eloundou2024}. International organisations have extended these measures across countries and income groups \citep{gmyrek2023,gmyrek2025,cazzaniga2024}. These measures answer an engineering question: could a machine perform this task? They do not answer the economic question that governs whether a task is actually handed to a machine: is it worth doing so at the wage the worker is paid? The distinction matters most where wages are low. The same task can be delegable everywhere and worth delegating only where labour is expensive.
+
+This paper treats technical exposure as an input, not an outcome. We take task-level ratings of how much of each occupational task an AI agent could carry out, attach to each task a measured cost of having an agent perform it, and ask in which countries that cost falls below the local wage. We call this comparison the \emph{wage gate}. Its output is the share of technically delegable work time that is economically viable to delegate, which we label the viability ratio $R$, and a curve that traces how $R$ would change as agent prices fall.
+
+The idea that technical feasibility and economic attractiveness diverge is not new: work on computer vision has asked which tasks are cost-effective to automate rather than merely exposed \citep{svanberg2024}, and occupation-level feasibility measures have been built for other questions \citep{dingel2020}. We extend this question to AI agents by setting a measured cost per unit of human work achieved against wages observed in a broad set of developing and developed economies, and by examining how the resulting gate is distributed across informal and formal workers and between women and men.
+
+\subsection{Questions}
+
+We address three questions, each tied to pre-specified hypotheses whose exact formulation appears in Table~\ref{tab:hyp}. First, what share of technically delegable time is viable to delegate in low and lower-middle income countries, and how large is the gap relative to high-income countries (H1a, H1b)? Because wages enter the viability rule directly, a positive association between $R$ and wages follows mechanically; we therefore report that slope as a declared descriptive quantity (H1c) and focus the tests on the level and the gap. Second, are informal workers concentrated in occupations with lower technical delegability (H2a)? Third, are women more exposed than men to technically delegable tasks in high and upper-middle income countries (H3a), is that sex gap larger there than in low and lower-middle income countries (H3b), and is the viable share of delegable time lower for women than for men once wages by sex are used (H3c)?
+
+\subsection{Contribution}
+
+The paper makes three contributions. It formalises the wage gate and estimates, for each country, the agent cost per achieved human hour at which a given share of delegable time becomes viable. It describes how technical and economically viable exposure are distributed by informality and by sex across a large set of countries. And it sets out an exploratory validation with household microdata, in which informal and formal workers can be compared within occupations.
+
+The design also addresses the measurement of delegability. Ratings produced by language models are increasingly used as data, with recognised consequences for downstream inference \citep{egami2023,angelopoulos2023}. The ratings we build on came from a single developer; we re-rate the task universe with three models from three developers, propagate rater disagreement into every Level A interval, and state that agreement between models is not validation against a human standard.
+
+The Level A results (Section~6) come from an analysis rerun after correcting euro-denominated earnings series (seven countries in the main series, two in an alternative series) and excluding Madagascar, whose recorded wage is implausible; both changes followed a first official run and are declared deviations (Section~\ref{sec:wagecorr}), so the main specification covers 87 of the 88 countries. At measured agent costs, the viability ratio $R$ is 0.860 in low-income, 0.916 in lower-middle, 0.927 in upper-middle and 0.902 in high-income countries (W0). In the low and lower-middle income group $R$ is 0.901 (95\% interval 0.629 to 0.990), so H1a, which expected a value below 0.5, is refuted, and the gap with high-income countries (H1b: 0.001, interval $-0.038$ to 0.049) is indeterminate. The capability share $E$ lies between 0.90 and 0.94 in every income group, and the wage share $M$ is at least 0.917 in every group, so the pre-specified null that ``the gate does not bite'' ($M \geq 0.9$ in every group) is met in the main specification. It is not robust to several pre-specified alternatives, among them all employed persons as the population and higher agent costs, and it depends on the treatment of Madagascar: with its published wage the null is not met. H2a (informal workers in less exposed occupations), H3a (women more exposed than men in richer countries) and H3b (a larger sex gap there than in poorer countries) are supported and pass the Holm correction; H3c (a lower viable share for women) is indeterminate. Measured class costs, US\$0.02 to US\$0.31 per achieved human hour, lie below the cost at which half of delegable time stops being viable in the median country of every income group; the low and lower-middle income curves begin to fall at about US\$0.20, so the gate would bind there first if costs rose.
+
+\subsection{What this paper does not claim}
+
+Viability is not adoption. A task can be viable and never delegated, because connectivity, equipment, digitalisation of the workflow, language and integration costs are omitted from the rule; for that reason we interpret viability as a ceiling. Nor is viability displacement: a delegated task may free time for other tasks, and nothing in our design identifies employment effects. None of the hypotheses identifies a causal parameter. Finally, we pre-specified that the wage gate may not bind at all (the wage component of viability at least 0.9 in every income group), and we regard that as a substantive finding rather than a failure of the design.
+
+\subsection{Pre-specification}
+
+Estimands, samples, the cost model, inference and decision rules were set out in an analysis plan frozen on 15 December 2026 (registered on 17 December 2026; anonymous view-only link: \url{https://osf.io/t7grs/overview?view_only=b49a50a646f04e17beb1cc0ed5026eab}). At that point no measure of economic viability and no gap by sex or informality combined with wages had been computed. Section~4.7 lists what had already been seen; deviations adopted after registration are summarised in Section~5.8, with the full log in Appendix~E.
+
+\section{Conceptual Framework and Related Literature}
+
+\subsection{Tasks, exposure and viability}
+
+The task-based approach describes jobs as bundles of tasks that technology may substitute or complement \citep{autor2003,acemoglu2019}. Early applications to computerisation and automation risk scored occupations or task bundles by their susceptibility to machines \citep{frey2017,arntz2016}. More recent work focuses specifically on AI and constructs occupational exposure indices \citep{webb2019,felten2021,eloundou2024}. Other work studies which tasks are performed with AI systems and how applicable generative AI is to each occupation \citep{handa2025,tomlinson2025}, and macroeconomic assessments raise the same questions in aggregate \citep{acemoglu2025}.
+
+A smaller set of studies has moved from what is possible to what pays. The cost-effectiveness question has been posed for computer vision \citep{svanberg2024}, and benchmark work has begun to measure the length and economic value of tasks that AI systems complete \citep{kwa2025,patwardhan2025}. Our framework places these two lines side by side: delegability ratings determine which work time is technically delegable; measured agent costs and local wages determine which of that time is worth delegating.
+
+The delegability measure we build on is the AI Delegation Index (ADI), released in version 2026.1 \citep{adi2026a,adi2026b}. It rates \onet{} task statements on a four-level scale of delegation to AI agents and aggregates them to ISCO-08 occupations and to countries. We use its rubric unchanged and its occupational structure, and we re-rate its tasks with a broader rater panel (Section~3.2).
+
+\subsection{The wage gate}
+
+Let $t$ index tasks, $o$ occupations and $c$ countries. For each task the rater panel provides a delegation level, a share $a_t$ of the task's working time an agent could take over, and the human hours $h_t$ required. The technically delegable content of a task is $d_t = \1[\text{level} \ge 2]\cdot a_t$, so that only partial (L2) or full (L3) delegation counts. An agent can perform the task at a cost $\kappa_t$ per achieved human hour (Section~4.1). The task is viable in country $c$ if
+\[
+\kappa_t < (1 - s)\cdot W_{c,o},
+\]
+where $W_{c,o}$ is the hourly wage in occupation $o$ and $s$ is the share of the human's time still needed to supervise, review or correct the agent's work. We set $s = 0.10$ for full delegation and $s = 0.30$ for partial delegation. These values follow the rubric's distinction between assigning and accepting work (L3) and reviewing and correcting it (L2); they are a design assumption without an empirical source, and we vary $s$ uniformly over $\{0.10, 0.20, 0.30, 0.50\}$.
+
+Aggregating with task weights $w_{ot}$, occupational exposure is $D_o = \sum_t w_{ot}\, d_t$ and viable exposure is $V_{o,c} = \sum_t w_{ot}\, d_t\, \1[\text{viable}]$. Country values $D_c$ and $V_c$ are employment-weighted means across occupations, and the viability ratio is $R = V/D$: the share of technically delegable time that is viable at local wages. That $R$ rises with wages follows from the definition; its level, and how far prices must fall to raise it, do not.
+
+The second object is the viability curve. Instead of the measured cost, impose the same absolute cost $\kappa$ on every task and compute $R_c(\kappa)$ over a grid of costs. The curve summarises, for each country, how the viable share responds to agent prices, and $\kappa^*_c(q)$ --- the largest cost on the grid at which $R_c \ge q$ --- gives the price at which a fraction $q$ of delegable time becomes viable. Because the curve does not depend on measured agent costs, it remains interpretable after current prices change; the measured class costs locate today's range on its cost axis (US\$0.019 to US\$0.311 per achieved human hour).
+
+\subsection{Capability versus wages}
+
+A low $R$ can arise for two different reasons. Agents may be unable to perform a class of tasks reliably at any price, or they may perform them at a cost that local wages do not cover. The framework separates these channels. Let $E = \sum w\, d\, \1[\kappa \text{ finite}]/D$ be the share of exposure in task classes where some agent configuration meets the success threshold, and $M = R/E$ the share of that capability-feasible exposure that is viable at local wages. By construction $R = E \cdot M$. $E$ measures agent capability; $M$ measures the wage gate proper. Figure~\ref{fig:framework} sketches the chain from technical exposure to viability.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\small, minimum height=1.25cm, text width=3.05cm, fill=#1},
+  box/.default=white,
+  arr/.style={-{Stealth[length=2.2mm]}, thick},
+  lab/.style={font=\footnotesize, align=center, text width=3.1cm}]
+\node[box=blue!6] (D) {\textbf{Technical exposure}\\$D = \sum_t w_{ot}\, d_t$\\[1pt]{\footnotesize $d_t = \1[\text{level} \ge 2]\, a_t$}};
+\node[box=blue!6, right=0.75cm of D] (E) {\textbf{Capability share}\\$E$: exposure with finite $\kappa_t$\\{\footnotesize (some agent succeeds $\geq 50\%$)}};
+\node[box=orange!10, right=0.75cm of E] (M) {\textbf{Wage share}\\$M = R/E$: viable at\\local wages};
+\node[box=green!8, right=0.75cm of M] (R) {\textbf{Viability ratio}\\$R = V/D = E \cdot M$};
+\draw[arr] (D) -- (E);
+\draw[arr] (E) -- (M);
+\draw[arr] (M) -- (R);
+\node[lab, below=0.35cm of D] {Rater panel (3 developers), \onet{} task weights, ISCO employment};
+\node[lab, below=0.35cm of E] {Agent runs: success and cost per achieved human hour $\kappa_k$};
+\node[draw, dashed, rounded corners=2pt, font=\footnotesize, align=center, text width=3.1cm, below=0.35cm of M] (rule) {Wage gate: viable if\\$\kappa_t < (1 - s)\cdot W_{c,o}$\\{\scriptsize $s = 0.10$ (L3), $0.30$ (L2)}};
+\node[lab, below=0.35cm of R] {Curve $R_c(\kappa)$: same $\kappa$ imposed on every task};
+\end{tikzpicture}
+\caption{From technical exposure to viable exposure. Technical exposure $D$ comes from task ratings; the capability share $E$ keeps the exposure in task classes where some agent configuration reaches the success threshold; the wage share $M$ keeps the part whose agent cost per achieved human hour $\kappa$ is below the local wage $W_{c,o}$ net of the supervision share $s$. The viability curve replaces measured costs with a common cost $\kappa$ (Section~2.2).}
+\label{fig:framework}
+\end{figure}
+
+\subsection{Informality}
+
+Informal employment is defined by the standards of the International Conference of Labour Statisticians \citep{ilo2003,ilo2023} and has long been central to the study of labour markets in developing economies \citep{maloney2004}. Because delegability is a property of tasks and hence of occupations, the technical gap between informal and formal workers is zero within an occupation, and any difference in a country is a composition effect: informal workers may be concentrated in occupations with lower or higher delegability. H2a tests that composition gap. The economic part of the question --- whether informal workers face a lower viable share because they earn less within the same occupation --- requires wages by formality status within occupations, which aggregate statistics do not provide; it (H2b, H2c) is confined to the exploratory microdata analysis.
+
+\subsection{Sex and gender}
+
+The sex dimension has the same structure. H3a and H3b compare technical exposure $D$ between women and men, which differs only through occupational composition that existing exposure indices already capture; we label H3a a replication (Section~4.7). The question specific to this paper is H3c: once wages by sex are used in the viability rule, is the viable share lower for women than for men? If women are concentrated in more exposed occupations but earn less within them, the wage gate could narrow the exposure gap; if the reverse holds, it could widen it. Following the SAGER guidelines \citep{heidari2016}, we use ``sex'' for the binary variable recorded in each survey and ``women'' and ``men'' in estimates; ``gender'' is reserved for the social interpretation of results.
+
+\subsection{Development context}
+
+A body of work measures the skill and task content of jobs across countries at different levels of development, often with survey data \citep{lobello2019,lewandowski2022,caunedo2023}. Employment exposure to generative AI in Latin America has been examined in relation to the digital divide \citep{gmyrek2024}, and cross-country differences in exposure and their distributional implications have been studied by international organisations \citep{pizzinelli2023,cazzaniga2024}.
+
+\section{Data, Task Universe, and Measurement across 88 Economies}
+
+\subsection{Task universe and delegability}
+
+The task universe consists of the \onet{} task statements rated in the ADI v2026.1 release, drawn from the \onet{} 30.2 database \citep{onet2026}. Each task is rated with a frozen rubric (version 1; SHA-256 \nolinkurl{bcd076fb705f0f363f4a7eb2c2a403f16653f22f898eeb7d83bada74a0ea0e46}). The rubric fixes the reference technology as publicly available AI agents as of October 2026 --- with tool use, code execution, web browsing, computer use and file handling, but no physical body --- and asks what is technically feasible, not current practice. Raters assign one of four levels: L0, no meaningful role; L1, augmentation, with a human in the loop at each step; L2, partial delegation, in which a human performs at least one essential step or reviews and corrects the work; and L3, full delegation, in which the human only assigns the task and accepts the result. They also report the share of working time an agent could take over ($a_t$), the typical minutes a competent human needs for one instance ($h_t$, in hours) and four barrier indicators. Technical delegability is $d_t = \1[\text{level} \ge 2]\cdot a_t$ (Section~2.2); as sensitivities we use $\1[\text{level} \ge 2]$, $\1[\text{level} = 3]$ and $a_t$ without a threshold.
+
+\subsection{Rater panel}
+
+The ratings in the ADI release were produced by models from a single developer. To reduce that source of bias, we re-rate the task universe with a panel of three raters from three different developers: Anthropic's Claude Sonnet 5.5 \citep{anthropic2026sonnet}, whose ratings in the ADI release are reused; OpenAI's \gpt{} \citep{openai_gptsol}, accessed through the Codex command-line interface (version 0.172.0; \citealp{codex2026}); and Google's Gemma 3 27B \citep{gemma2025}, an open-weights model run with Ollama \citep{ollama2026} (quantisation Q4\_K\_M, official library copy with a recorded digest), at temperature 0, with seed 20261214 and no system prompt; the pilot ran on a local machine and the full re-rating mostly on a rented cloud GPU, with the same model digest. Reuse of the Sonnet ratings was conditional on agreement with fresh Sonnet ratings obtained through the command-line interface: on 50 tasks the quadratic-weighted $\kappa$ was 0.889, above the 0.80 requirement.
+
+The panel consensus is the median level --- with three raters there are no ties --- together with the median share and the median minutes. The plan fixed no rule for two raters, which the leave-one-out panels need; after registration we set it to the lower of the two levels and the median of the two shares and minutes. All raters receive rubric version 1 verbatim. Instructions added by the command-line interfaces are accepted if identical for all tasks of a rater and are stored with hash and version. Responses must be valid JSON, with at most two retries, and every raw response is stored. A single version of each interface and of Ollama is used per run; if a version changes, the 50 pilot tasks are re-rated and $\kappa$ between versions is reported. A random 10\% of tasks (1,880) is re-rated by each rater at least seven days later to measure test--retest reliability.
+
+A fourth open-weights model, Qwen3 14B, was piloted and excluded after the pilot: it never used level 0 and agreed least with the other three raters (weighted $\kappa$ between 0.42 and 0.52); its 50 pilot ratings are reported. A second Anthropic model, Claude Haiku 5.5, is used only as a sensitivity rater, to avoid double weight for one developer.
+
+The full re-rating covers all 18,796 tasks for the three raters. Codex 0.172.0 was used throughout, and Gemma ran under Ollama 0.40.22 instead of the pilot's 0.40.19; on the 50 pilot tasks the quadratic-weighted $\kappa$ between the two versions was 1.0000. Table~\ref{tab:raters} summarises the panel, the pilot and the quality gates, which Section~5.4 discusses. The consensus assigns 3,594 tasks to L0, 2,384 to L1, 12,271 to L2 and 547 to L3, so 12,818 of the 18,796 task statements (68.2\%) are rated as at least partially delegable; these are unweighted counts, not shares of work time.
+
+\begin{table}[t]
+\centering
+\caption{Rater panel, pilot agreement and quality gates of the full rating run}
+\label{tab:raters}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/tab3_raters.tex}
+\par\smallskip\parbox{\linewidth}{\footnotesize\textit{Notes:} $\kappa_w$ = quadratic-weighted Cohen's $\kappa$. Pilot: 50 tasks; the Sonnet pilot ratings are fresh ratings through the command-line interface, compared with the ADI release; mean level difference relative to the ADI Sonnet ratings. Test--retest on 1,880 tasks; the gap is the minimum task-level gap between rating and re-rating, below the planned seven days for \gpt{} and Gemma 3 27B (Section~5.4, Appendix~E). Krippendorff's $\alpha$ is ordinal, three raters, with 95\% interval; the pilot value uses the three retained raters. Rank correlation: lowest Spearman correlation of $D_o$ among the three pairs of leave-one-out panels, 433 four-digit occupations including imputed values.}
+\end{table}
+
+\subsection{Country sample (Level A)}
+
+The confirmatory analysis (Level A) uses aggregate labour statistics. A country enters if (i) the ADI provides two-digit ISCO resolution for it; (ii) employment by sex at the two-digit level is available for some year between 2019 and 2025, with at most 5\% of employment unclassified; and (iii) earnings are available at the one-digit level for at least eight of the nine major groups within two years of the employment data. ``Most recent year'' is read strictly, and the unclassified share is the maximum across total, men and women. In the analysis plan these rules, written before any result was seen, yielded 90 countries (37 high income, 28 upper-middle, 18 lower-middle and 7 low income), covering 81.5\% of employment in the ADI countries. The final panel has 88 countries: 37 high income, 27 upper-middle, 17 lower-middle and 7 low income. The Marshall Islands and the West Bank and Gaza drop out under the registered rule that excludes countries with no year having both a consumer price index and an official exchange rate (Section~3.5). One further country, Madagascar, is in the panel but excluded from every analysis, because its recorded wage is implausible; the rule was declared after the first official analysis run (Section~\ref{sec:wagecorr}). The main specification therefore analyses 87 countries: 37 high income, 27 upper-middle, 17 lower-middle and 6 low income. The plan also set two sensitivity samples: a looser reading that allows stepping back a year (98 countries in the plan, 94 analysed) and the ADI countries available only at one digit. The sample is not global. China and South Africa are absent because they are not in the ADI, and Japan, Korea, Kenya, Egypt and Russia do not pass the inclusion rules. Table~\ref{tab:samples} gives the samples by income group and Appendix Table~\ref{tab:A1} lists the countries.
+
+\begin{table}[t]
+\centering
+\caption{Country samples by income group: registered plan, final panel and countries analysed}
+\label{tab:samples}
+\small
+\input{tables/tab2_samples.tex}
+\par\smallskip\parbox{\linewidth}{\footnotesize\textit{Notes:} Plan: counts in the registered analysis plan. Panel: strict Level A panel after the reference-year rule (Section~3.5). Analysed: panel without Madagascar, excluded from all specifications (Section~\ref{sec:wagecorr}). H3a uses the 64 high and upper-middle income countries and H3b compares them with the 23 low and lower-middle income countries. Earnings origin refers to the analysed countries; ``monthly / hours'' means monthly earnings converted with weekly hours.}
+\end{table}
+
+Labour statistics come from ILOSTAT, with dated snapshots \citep{ilostat2026}; exchange rates, consumer prices, purchasing power parities and income groups come from the World Development Indicators \citep{wdi2026}.
+
+\subsection{Informality and sex samples}
+
+H2a requires employment by formality status at the two-digit level. Applying the same 5\% unclassified threshold, it is estimated in 45 countries (4 high income, 21 upper-middle, 15 lower-middle and 5 low income; 48 in the plan) and stated for middle- and low-income countries. Because the two-digit informality data refer to employed persons, H2a uses all employed persons rather than employees. Informality follows the ILO definition as primary, with national definitions as a contrast. H3a and H3b use the 87 analysed countries; H3b compares high and upper-middle income countries with the 23 low and lower-middle income countries, and the comparison with low-income countries alone (6 countries, all in sub-Saharan Africa) is descriptive. H3c requires earnings by sex in at least eight major groups, available for 84 analysed countries (86 in the plan).
+
+Sex is the binary variable recorded by each survey, whether self-reported or reported by another household member. No data on gender identity are available; this limitation is declared in line with the SAGER guidelines \citep{heidari2016}.
+
+\subsection{Wages}
+
+The wage anchor is the hourly earnings of employees by one-digit major group. Where hourly earnings are not published, monthly earnings are divided by weekly hours times 52/12, and the origin is flagged. Of the 87 analysed countries, 65 have hourly earnings and 22 have monthly earnings converted with hours; 20 of those 22 are high-income countries, so earnings origin is confounded with income group. We therefore estimate H1b also on the hourly-origin countries only and compare both origins where both exist.
+
+Wages are needed at two digits but are observed at one. The primary rule, W0, assigns the major-group wage to all sub-major groups within it. The alternative rule, W2, scales it by a relative-wage factor $r_{o2}$ for each sub-major group from the US Occupational Employment and Wage Statistics (OEWS; \citealp{oews2026}), renormalised to reproduce the one-digit value; the factors range from 0.6905 to 1.2914. Major group 6 always uses W0, because the US structure lacks subsistence agriculture, and in major group 2 a sensitivity sets $r = 1$, because the factor for sub-major group 23 (0.69) relies mostly on annual salaries divided by 2,080 hours. Rules drawing relative wages from household microdata (W1) or Latin American structures (W3) are exploratory only, because the required microdata were not available; W0 is primary and results are reported with W0 and W2.
+
+Wages are converted to US dollars at market exchange rates, because agent services are priced in dollars; purchasing power parity is used only as sensitivity. ILOSTAT publishes earnings in local currency and in US dollars. For every earnings series used, we compare the exchange rate implied by the two (the median ratio) with the official rate in the World Development Indicators. If the implied rate differs from the national rate by more than 20\% and matches the euro rate within 1\%, the series is published in euros and is first converted to national currency; if it matches neither, panel construction stops. Of the 368 series checked, 341 are in national currency; the euro series belong to Serbia, Czechia, Romania, Norway, Bulgaria, Denmark and Poland in the main earnings series and to Hungary and Sweden in the alternative monthly series. The purchasing-power-parity sensitivity applies the same factor except for Bulgaria, whose parity factor is already published in euros. This currency rule was adopted after the first official analysis run (Section~\ref{sec:wagecorr}). All wages are brought to a common reference year, $T^* = 2024$, the last year with consumer prices and exchange rates in the World Development Indicators for at least 90\% of the sample. Countries without both series in 2024 use their last year with both and are updated with US consumer prices, with a flag, or are excluded if no such year exists: Guinea and Myanmar are kept with the flag, and the Marshall Islands and the West Bank and Gaza are excluded; a sensitivity drops Guinea, Myanmar and Lebanon. The earnings year is chosen only among years with a national consumer price index, within two years of the employment data; this rule, added after registration, moves the United States to 2024 earnings and Myanmar to 2019. A further sensitivity excludes countries with annual inflation above 50\% between the data year and $T^*$.
+
+The Level A population is employees, except in H2a. Because employees earn more than informal and own-account workers, employee wages raise $R$ in poorer countries, a bias that works against H1a and H1b; extending the analysis to all employed persons is reported as a scenario.
+
+Employee weights by two-digit occupation come from the year of the employment data; in the final panel no country needs another year. When ILOSTAT publishes no employee count for a sub-major group, the count is set to zero. The share of each country's published employees not assigned to any sub-major group (net of the armed forces and unclassified employees) exceeds 1\% in no country of the 88-country panel for both sexes combined (maximum 0.67\%, Tonga), in 4 countries for men (maximum 1.83\%, Tonga) and in 14 countries for women, with a maximum of 16.30\% in Guinea. The omission therefore matters mainly for H3. A sensitivity for H3 fills a missing count as the total minus the other sex, with a floor of zero, when exactly one sex is missing.
+
+\subsection{Crosswalk and weights}
+
+ADI tasks, defined on the US Standard Occupational Classification, are mapped to ISCO-08 with the public-domain crosswalk of the US Bureau of Labor Statistics between ISCO-08 and SOC 2010 \citep{blscrosswalk}: 1,132 pairs, of which 34.36\% are many-to-many links. Mapping uncertainty is propagated by drawing Dirichlet weights over the links of each SOC code in the bootstrap (Section~4.6). Task weights within occupations are the ADI weights, the product of \onet{} importance and frequency ratings, an approximation to time use; equal weights and OEWS employment weights enter the specification curve. Country aggregates weight occupations by employment in persons, with hours as sensitivity.
+
+\subsection{Household surveys (Level B)}
+
+Aggregate statistics cannot separate wages by formality status within occupations. Level B is designed to do so with household microdata and is exploratory: when the plan was frozen, no country had verified the four required conditions --- terms that allow publishing derived tables; occupation convertible to ISCO-08 at two or more digits; hourly earnings of employees and own-account workers; and variables for the ILO definition of informality. Colombia's labour force survey (GEIH) enters, together with any country that meets the conditions, searched in a fixed order: Mexico; a lower-middle income country outside Latin America (Pakistan, India or Ghana); and Brazil. Microdata are never redistributed.
+
+\section{Empirical Strategy, Cost Model, and Pre-Specified Analysis}
+
+H1--H3 are descriptive estimands; no causal parameter is identified. What was fixed in advance is a definition of each estimand, a measurement protocol for its inputs, an account of every source of uncertainty and decision rules that map intervals into conclusions.
+
+\subsection{Agent cost per achieved human hour}
+
+The cost side of the viability rule is the cost of having an AI agent produce work that a human would otherwise do, expressed per hour of human work actually achieved. Tasks are grouped into 14 cost classes fixed before execution: twelve classes for partially delegable tasks, formed by the tercile of human minutes crossed with the \onet{} activity type (the most frequent first-level generalised work activity among the task's detailed work activities), and two classes for fully delegable tasks, one for the first tercile and one for the second and third. The plan required at least 12 tasks per class in the agent sample; the smallest class has 13.
+
+For each class $k$ and agent configuration $g$, the cost per achieved human hour is
+\[
+\kappa_{k,g} = \frac{\sum_i \text{cost}_i}{\sum_i \text{success}_i \times h^{\text{inst}}_i},
+\]
+summing over the runs $i$ of the class with that configuration, in US dollars. The numerator includes the cost of failed runs, so failures raise the cost of each achieved hour. A configuration is eligible in a class if its success rate is at least 50\%. The class cost $\kappa_k$ is that of the eligible configuration with the lowest $\kappa$, re-selected in every bootstrap draw; if no configuration reaches 50\%, the class is not viable today and $\kappa_k = \infty$. All tasks in the class receive $\kappa_k$. The formula assumes that cost per human hour is constant with the scale of the instance; this is declared. Sensitivities use the earlier per-task formula ($\kappa_t = c_t/(a_t h_t)$, with $c_t$ the mean cost divided by the success rate), $\kappa_k/a_t$, and $\kappa_k$ multiplied by 3 and by 10.
+
+In the agent sample, one of the 14 classes has no eligible configuration, so $\kappa_k = \infty$: partially delegable tasks in the third tercile of human minutes whose main activity is mental processes, where Sonnet 5.5 succeeds in 48.4\% of runs and Haiku 5.5 in 19.4\%. In the other 13 classes the selected configuration is Haiku 5.5 in three and Sonnet 5.5 in ten, and the selected $\kappa_k$ ranges from US\$0.019 to US\$0.311 per achieved human hour. Appendix Table~\ref{tab:A2} reports $\kappa_{k,g}$ by class and configuration.
+
+\subsection{Instances, human hours and judging}
+
+\onet{} task statements are descriptions, not executable assignments, so each task in the agent sample receives two self-contained synthetic instances --- input files, instructions and a checklist for the deliverable --- one generated by Claude Sonnet 5.5 and one by \gpt{}. The agent sample comprises 300 tasks with new-panel consensus of L2 or higher, drawn from the 12,818 eligible tasks with proportional allocation across the 14 classes and seed 20261214. It contains 271 L2 and 29 L3 tasks, with between 13 and 34 tasks per class. Each instance is run once with each of two agent configurations (Claude Haiku 5.5 and Claude Sonnet 5.5), for a total of $300 \times 2 \times 2 = 1{,}200$ runs. The design does not separate the variance of the instance from that of the agent; generator differences are paired and reported.
+
+The human-hours denominator $h^{\text{inst}}$ refers to the executed instance. It is the geometric mean of two blind estimates, by \gpt{} and by Gemma 3 27B, each of which sees the files, instructions and checklist but never the deliverable, of how long a competent worker would need with ordinary desk tools and \emph{without any AI assistant}.
+
+Success requires that the deliverable pass all essential checklist items and that a judge (\gpt{}, from a developer different from the agent's) return \texttt{accept}. A missing deliverable or one that exhausts the 30-minute limit counts as failure; infrastructure errors are retried and do not count as failure. Sensitivities use \texttt{accept} alone and drop the 50\% eligibility threshold.
+
+The agent scaffold is Claude Code in headless mode (version recorded in the run) with file tools but without a shell, without web access and without connectors. The rubric's reference technology includes code execution and browsing, so the scaffold understates what agents can do; it is a conservative bound on capability, and $E$ may be underestimated as a result.
+
+\subsection{Cost valuation}
+
+Cost is valued as measured tokens multiplied by official list prices from a snapshot taken on 14 December 2026 (one OpenAI long-context tier read on 15 December). The primary measure is gross cost; a sensitivity subtracts the scaffold's fixed cost, measured with an empty task that asks the agent to reply with one line, run three times per configuration (median: US\$0.00071804 for Haiku and US\$0.0106774 for Sonnet). With a single model call, it is a lower bound on the fixed cost of a run with several calls. Prompt caching is valued as measured (one-hour cache), with sensitivities for a five-minute cache and no cache. Runs are executed under flat-rate subscriptions; list-price cost is the economic datum that a buyer of agent services would face, not the project's expenditure.
+
+Haiku has two list-price tiers, with higher prices for prompts above 100,000 tokens. The plan did not fix the tier of a run with several model calls; on 19 December 2026, before any run cost was tabulated, we set it by the mean prompt per actual model call, with fallback rules and a brake described in Appendix~\ref{app:cost}. All 600 Haiku runs fall in the lower tier.
+
+\subsection{Estimands}
+
+The estimands are the viability ratio $R$, the capability share $E$ and the wage share $M = R/E$ (Section~2.3), reported by income group, and the viability curve $R_c(\kappa)$. The curve is computed over 81 log-equispaced points on $\kappa \in [0.01, 100]$ US dollars per hour, and the price thresholds $\kappa^*_c(q)$ are reported for $q = 0.25$, $0.5$ and $0.75$. The curve requires no agent runs; the measured class costs locate today's range on its cost axis. If $E = 0$, $M$ is undefined, and the share of bootstrap draws in which this occurs is reported. The value of $R$, $D$ or the sex gap $G$ for an income group is the simple mean across the countries in the group; the employment-weighted mean is a sensitivity.
+
+\subsection{Hypotheses and decision rules}
+
+Table~\ref{tab:hyp} states the hypotheses exactly as pre-specified; only the country counts are updated to the analysed sample. The confirmatory family is \{H1a, H1b, H2a, H3a, H3b, H3c\}. H1c is descriptive and declared mechanical; H2b and H2c are exploratory and confined to Level B; H4 is pre-specified as a descriptive figure (Appendix~D), with no test, coefficients, controls or event date, and is declared neither supported nor refuted.
+
+%TC:ignore
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.15}
+\begin{longtable}{@{}L{1.95cm}L{4.35cm}L{2.75cm}L{2.0cm}L{4.15cm}@{}}
+\caption{Pre-specified hypotheses, estimands and decision rules, with final samples}\label{tab:hyp}\\
+\toprule
+Hypothesis & Statement (as pre-specified) & Sample & Status & Decision rule\\
+\midrule
+\endfirsthead
+\multicolumn{5}{@{}l}{\small\itshape Table~\ref{tab:hyp} (continued)}\\
+\toprule
+Hypothesis & Statement (as pre-specified) & Sample & Status & Decision rule\\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r@{}}{\small\itshape Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+H1a (level) & $R$ of the low + lower-middle income group, with 95\% CI, against the reference 0.5 & Level A, 23 countries & Confirmatory & Supported if upper CI bound $< 0.5$; refuted if lower bound $> 0.5$; indeterminate otherwise. Attributed to wages only if the upper CI bound of $M$ is also $< 0.5$\\
+\addlinespace
+H1b (gap) & $R_{\text{high}} - R_{\text{low+lower-middle}} > 0$ & Level A, 87 countries & Confirmatory & CI excludes zero in declared direction (supported), in opposite direction (refuted), or contains it (indeterminate); same difference reported in $E$ and $M$\\
+\addlinespace
+H1c (descriptive, not tested) & Slope of $R_c$ on log mean hourly wage; declared mechanical & Level A & Descriptive & None\\
+\addlinespace
+Null result & $M \geq 0.9$ in all groups = ``the gate does not bite'' & Level A & Pre-specified null & Reported as a valid result\\
+\addlinespace
+H2a (composition) & $D^{I} - D^{F} < 0$, mean of country gaps & Level A, 45 countries, all employed; stated for middle and low income & Confirmatory (replication) & Three-outcome CI rule\\
+\addlinespace
+H2b (wage gate) & $R^{I} < R^{F}$, with decomposition of $V^{F} - V^{I}$ into occupational composition and within-occupation wage component & Level B & Exploratory & CI reported without confirmatory language\\
+\addlinespace
+H2c (price sensitivity) & $[R^{I}(0.5p) - R^{I}(p)] - {}$ $[R^{F}(0.5p) - R^{F}(p)] > 0$; repeated with $0.1p$ & Level B & Exploratory & CI reported without confirmatory language\\
+\addlinespace
+H3a & $G = D^{\text{women}} - D^{\text{men}} > 0$ in high and upper-middle income & Level A, high (37) and upper-middle (27) income countries & Confirmatory (replication) & Three-outcome CI rule\\
+\addlinespace
+H3b & $G_{\text{high+upper-middle}} - {}$ $G_{\text{low+lower-middle}} > 0$ & Level A, vs 23 low + lower-middle; low only (6) descriptive & Confirmatory & Three-outcome CI rule\\
+\addlinespace
+H3c & $R^{\text{women}} - R^{\text{men}} < 0$, wages by sex at 1 digit; sensitivity with a common wage & Level A, 84 countries & Confirmatory & Three-outcome CI rule; same difference reported in $E$ and $M$\\
+\addlinespace
+H4 & Descriptive figure of employment of young formal and informal workers in high- and low-delegability occupations over time & Level B, appendix & Descriptive & Not declared supported or refuted\\
+\end{longtable}
+\vspace{-0.8\baselineskip}
+\noindent\textit{Notes:} Country counts are those analysed in the main specification, without Madagascar (Section~\ref{sec:wagecorr}); the plan had 25 (H1a), 90 (H1b), 48 (H2a), 28 upper-middle (H3a), 25 (H3b) and 86 (H3c). H2a uses all employed persons because the two-digit informality data refer to them. $I$ = informal, $F$ = formal. CI = 95\% percentile bootstrap interval in the main specification S0. In Level A a hypothesis is declared supported only if the sign holds with both wage rules W0 and W2. Confirmatory language additionally requires passing the Holm correction over the six confirmatory hypotheses.\par}
+\medskip
+%TC:endignore
+
+Each confirmatory hypothesis has three possible outcomes (Table~\ref{tab:hyp}): supported, refuted or indeterminate, according to where the 95\% interval of the main specification lies relative to the null value; confirmatory language additionally requires the Holm-adjusted test to reject, and support requires the same sign with W0 and W2. Two further rules guard against misattribution. If H1a is supported but the upper bound of the interval for $M$ is not below 0.5, the low level of $R$ is reported as a capability limit of the agents rather than a wage gate. For H1b and H3c, the same difference is also reported in $E$ and in $M$, so that a gap can be traced to capability or to wages.
+
+\subsection{Inference}
+
+Uncertainty is quantified by a nested bootstrap with $B = 1{,}000$ draws (200 in tests) and seed 20261214. Each draw resamples four layers: (1) tasks within occupation, and raters with replacement --- each task's cost class is re-assigned with its drawn level and minutes, using the fixed tercile cut-offs of the base consensus; (2) the SOC--ISCO crosswalk, with Dirichlet$(1, \dots, 1)$ weights over the links of each code; (3) agent costs by class, resampling whole tasks (with their two instances and their runs) within the class and re-selecting the eligible configuration; and (4) countries within income group. Wage rules are not a bootstrap layer: W0 and W2 are reported separately. We report 95\% percentile intervals and a decomposition of variance by layer. The sampling error of ILOSTAT aggregates is not observed. No hypothesis is a country-by-occupation regression and we estimate none; any such regression would be exploratory, with standard errors clustered two-way by country and occupation \citep{cameron2011} and a wild bootstrap as contrast \citep{roodman2019}.
+
+Each hypothesis receives a two-sided p-value computed from the bootstrap draws, $p = 2\min(p_-, p_+)$, with $p_- = (1 + \#\{\text{draws} \le \text{null}\})/(B + 1)$ and $p_+ = (1 + \#\{\text{draws} \ge \text{null}\})/(B + 1)$, truncated at 1; the null value is 0.5 for H1a and 0 for the other hypotheses. The \citet{holm1979} step-down procedure over the six confirmatory hypotheses is the main multiplicity correction; the \citet{romano2005} procedure over the same draws is a sensitivity. H2b, H2c and H4 receive neither correction nor confirmatory language.
+
+\subsection{Prior knowledge}
+
+The study uses existing data, some of it seen before the plan was frozen. The authors had worked with the ADI v2026.1 release, including its country-level relationship with income, and with household microdata from Colombia, Mexico and Brazil; a full statement will be provided to the editors at submission, to preserve anonymity. For this study, they had seen the rating pilot (agreement only), the cost and success figures of two agent-pipeline tests on five tasks, not compared with wages, and the timings of a concurrency test of the OpenAI rater. The authors saw, or cannot rule out having seen, ADI delegability gaps by sex or informality. H2a and H3a are therefore labelled ``replication''; they remain in the Holm family. Economic viability, gaps by sex or informality combined with wages, and any employment event study had not been computed. A third pipeline test took place after the freeze and before registration; it is described in Section~5.3.
+
+\subsection{Specification curve}
+
+The main specification S0 combines the primary $d_t$, $s$ by delegation level, W0, market exchange rates, employees, person weights, the three-rater consensus, $\kappa_k$ from the eligible configuration with the lowest cost, snapshot prices with one-hour caching, and simple-mean aggregation across countries. A specification curve \citep{simonsohn2020} varies these choices along the pre-specified axes listed in Appendix Table~\ref{tab:B1}.
+
+\subsection{Execution plan and fallback}
+
+The primary plan (option A) is a full re-rating of the task universe by the two new raters, with a fallback (option B) to a stratified subsample of 3,000 tasks if it did not finish by 28 February 2027. Calls to the Anthropic and OpenAI models are made through flat-rate subscriptions, in small resumable batches, within call budgets reported in Appendix~A.
+
+Option A was executed: both new raters completed all 18,796 tasks by 19 December 2026, so the fallback was not used. The test--retest ratings were completed on 17 December (Sonnet), 20 December (\gpt{}) and 21 December 2026 (Gemma 3 27B), and the 1,200 agent runs on 19 December 2026. Realised calls stayed within the approved budgets (Appendix~\ref{app:cost}).
+
+\section{Pre-Analysis Validation and Expected Contributions}
+
+\subsection{Reproduction and code checks}
+
+Before any new rating, the pipeline was checked against the published index. All 433 ISCO occupational groups in the ADI release were reproduced from its task-level files, and the 146 country values were reproduced with a maximum difference of $5.4 \times 10^{-5}$. The cost model and the estimators of $R$, $E$ and $M$ were tested on synthetic data with known answers, in 38 tests, and the handling of model and infrastructure errors in the rating and agent pipeline was tested without model calls, in 17 tests; all passed at the freeze.
+
+\subsection{Rater pilot}
+
+A pilot of 50 tasks rated by four candidate raters measured agreement only; no estimator of H1--H4 was computed. Against the original ADI Sonnet ratings, fresh Sonnet ratings reached a quadratic-weighted $\kappa$ of 0.889, \gpt{} 0.843 and Gemma 3 27B 0.605, and the two new raters assigned higher levels on average (Table~\ref{tab:raters}). Ordinal Krippendorff's $\alpha$ \citep{hayes2007} among the three retained raters was 0.696, above the minimum of 0.67 but below the target of 0.80; with all four piloted raters it was 0.607, so the post-pilot exclusion of Qwen3 14B moved the panel across that threshold. With a binary L2+ coding, $\alpha$ fell from 0.696 to 0.533, which is why binarisation was not adopted as a contingency.
+
+\subsection{Agent pipeline tests}
+
+Three tests of the agent pipeline were run on the same five tasks. The first two preceded the freeze (14 and 15 December 2026); the third followed the freeze and preceded registration (15 December 2026) and used the final design --- two instances per task, hours-estimator version 2 and both estimators --- with 10 instances, 20 hours estimates, 20 agent runs and 20 judgements. Haiku succeeded in 3 of 5, 1 of 5 and 1 of 10 runs in the three tests, and Sonnet in 5 of 5, 1 of 5 and 2 of 10; in the third test, two of the three cost classes covered had no eligible configuration. We therefore knew before registration that low agent success could reduce $R$ through capability; the decomposition into $E$ and $M$ had been frozen before that test. None of the three tests compared costs with wages or computed any estimator of H1--H4. The third test ran Gemma under Ollama 0.40.22 rather than the pilot's 0.40.19, which triggered the pre-specified version check reported in Section~3.2.
+
+\subsection{Quality gates}
+
+The full rating run must meet four pre-specified criteria: valid JSON in at least 99\% of responses; test--retest quadratic-weighted $\kappa$ of at least 0.80 for each rater \citep{cohen1968}, failing which the rater moves to sensitivity; ordinal $\alpha$ of at least 0.67, with 0.80 as target; and a rank correlation of at least 0.90 between occupational exposures $D_o$ computed with leave-one-out panels. If $\alpha$ falls below 0.67, the main specification does not change: rater uncertainty is already propagated through the first bootstrap layer, the leave-one-out panels are reported, and the shortfall is declared.
+
+Table~\ref{tab:raters} reports the outcomes. All responses are valid JSON after retries. The lowest rank correlation of $D_o$ among the three pairs of leave-one-out panels is 0.9816, above the 0.90 criterion; its bootstrap percentile range (2.5th to 97.5th) is 0.9650 to 0.9783. This range is not a confidence interval for the point estimate: resampling tasks leaves fewer distinct tasks per occupation in each replicate, which lowers the correlation between panels and biases the range downwards. Ordinal $\alpha$ is 0.6547 (95\% interval 0.6468 to 0.6621), below the 0.67 minimum; by pair it is 0.7003 for Sonnet and \gpt{}, 0.6785 for \gpt{} and Gemma, and 0.5655 for Sonnet and Gemma. We declare this shortfall and, as pre-specified, keep the main specification. The high rank correlation shows that the ordering of occupations is stable when a rater is dropped; it does not remove the disagreement on the level of individual tasks.
+
+Test--retest $\kappa$ exceeds 0.80 for all three raters: 0.9140 for Sonnet, 0.9437 for \gpt{} and 0.9849 for Gemma 3 27B. The registered criterion also requires a gap of at least seven days, which only the Sonnet retest meets; the retests of \gpt{} and Gemma 3 27B were brought forward and evaluated with minimum gaps of 2.13 and 1.89 days. We decided on 20 December 2026 to run them early and on 21 December 2026 not to repeat them, and declare both as deviations; with a shorter gap, measured stability may be overstated. The Sonnet retest is unaffected, with a minimum gap of 57.57 days.
+
+\subsection{Limits of AI-only validation}
+
+There is no human rating sample. Validation rests on agreement among three raters from different developers, blind to one another and using the same frozen rubric; the same logic applies to the two hours estimators and to the judge, which always comes from a developer different from the agent's. Agreement between models does not prove validity, and the models may share biases. Moreover, \gpt{} is rater, instance generator, hours estimator and judge, Claude Sonnet 5.5 is rater, instance generator and agent, and Gemma 3 27B is rater and hours estimator, so errors may be correlated across stages. We therefore report results by instance generator and treat the evidence as cross-provider AI agreement, not as validation against a human standard. We do not apply corrections for downstream inference with predicted labels \citep{egami2023,angelopoulos2023}, because no human-labelled subsample exists; the leave-one-out and open-weights-only panels are the main safeguards.
+
+\subsection{What each outcome would mean}
+
+The decomposition $R = E \cdot M$ allows four readings. If $M$ is low in poorer countries while $E$ is high, the binding constraint is the wage gate, and the viability curve shows how far prices must fall before this changes. If $E$ is low everywhere, the constraint is agent capability (Section~4.5). If $M$ is at least 0.9 in every income group, the gate does not bite: at current prices, local wages exclude at most a small part of the exposure that agents can handle, and cross-country differences in viable exposure mainly reflect $D$ and $E$. Finally, intervals may be too wide to distinguish these cases. For informality and sex, a composition gap without a wage-gate component would indicate that existing exposure measures already capture the distributional pattern, whereas a divergence between $G$ and the sex gap in $R$ (H3c) would show that the wage gate reshapes who is affected.
+
+\subsection{Expected contributions and scope}
+
+The most durable output is the viability curve, not the estimates at today's costs: agent prices change within months, and the curve lets readers locate any future price. For policy, the results are conditional statements, not forecasts of adoption or of employment change.
+
+\subsection{Deviations and clarifications after registration}
+\label{sec:deviations}
+
+The following changes to the registered plan were adopted after registration. Those listed first were adopted between 18 and 20 December 2026, before any estimator of H1--H4 was computed; the last was adopted on 21 December 2026, after the first official Level A run and after its results had been seen. Appendix~E reproduces the full log with dates and reasons.
+
+\begin{itemize}[leftmargin=1.5em,itemsep=2pt]
+  \item \textit{Two-rater consensus.} The lower of the two levels and the median of the two shares and minutes (Section~3.2). The three-rater consensus is unaffected.
+  \item \textit{Population of H2a.} All employed persons, the only population for which two-digit informality data exist (Section~3.4).
+  \item \textit{Regressions.} No country-by-occupation regression is estimated (Section~4.6).
+  \item \textit{Rater agreement.} Ordinal $\alpha$ of 0.6547 is below the 0.67 minimum. This is an observed result, handled by the pre-specified rule, not a change of method (Section~5.4).
+  \item \textit{Early retests.} The \gpt{} and Gemma 3 27B retests were run less than seven days after the full rating run and are not repeated (Section~5.4).
+  \item \textit{Earnings year.} Restricted to years with a consumer price index, within the two-year window; it affects the United States and Myanmar (Section~3.5).
+  \item \textit{Country counts.} The panel goes from 90 to 88 countries, H2a from 48 to 46, H3c from 86 to 85 and the hourly-origin sample from 68 to 66. The exclusion of the Marshall Islands and the West Bank and Gaza applies a registered rule and is not a design change (Section~3.3).
+  \item \textit{Wages and Madagascar (after the first official run).} Earnings series published in euros are converted to national currency (seven countries in the main series, two in an alternative series), and Madagascar is excluded from all specifications under a rule written after the results had been seen; the analysed sample goes from 88 to 87 countries, H2a from 46 to 45, H3c from 85 to 84 and the hourly-origin sample from 66 to 65 (Sections~3.5 and~\ref{sec:wagecorr}).
+\end{itemize}
+
+The plan also left some operational details open, which were settled in the same period: the treatment of missing employee counts and the related sensitivity for H3 (Section~3.5), the definition of the empty task and the price tier for long Haiku prompts (Section~4.3 and Appendix~\ref{app:cost}).
+
+\section{Results}
+\label{sec:results}
+
+All results in this section come from the official Level A analysis rerun on 21 December 2026 with corrected wages, after registration, with $B = 1{,}000$ bootstrap draws and seed 20261214. Unless stated otherwise, estimates use the main specification S0 and the primary wage rule W0, cover the 87 analysed countries, and intervals are 95\% percentile bootstrap intervals. Group values of $R$, $E$ and $M$ are simple means of country values, so $R \neq E \cdot M$ exactly at the group level. Level B was not run (Section~\ref{sec:levelb}).
+
+\subsection{Wage correction and the exclusion of Madagascar}
+\label{sec:wagecorr}
+
+A first official run on 21 December 2026 used a panel in which mean hourly wages were implausibly low for seven countries in the main earnings series and for Madagascar. A review after that run, and after its results had been seen, found two causes. For Serbia, Czechia, Romania, Norway, Bulgaria, Denmark and Poland, ILOSTAT publishes the earnings series labelled as local currency in euros, and the panel had converted it with the national exchange rate, understating wages by factors between 2.0 and 117.5. We corrected these series with the currency rule of Section~3.5, which also corrects Hungary and Sweden in the alternative monthly series. For Madagascar, the 2022 hourly earnings series used, which ILOSTAT flags as a break in series, gives 3.649 ariary per hour against 1,301.211 in 2015, about 357 times less. In 2024 US dollars this is US\$0.0008 per hour, about 463 times below the next-lowest country, Nigeria (US\$0.37).
+
+The cause and the size of the Madagascar error are unknown, so we exclude the country under a rule written after the results had been seen: a country is excluded if its earnings series gives a mean hourly wage, in 2024 US dollars, more than 100 times below that of the next-lowest country, the source flags a break in series, and the country's earlier series in national currency contradicts it. Applied to the 100 countries of the wider panel, the rule excludes only Madagascar. The exclusion applies to S0 and to every specification and sensitivity, including H2a, H3a and H3b, which do not use wages, so that all results describe the same 87 countries. The full analysis was then rerun with the same code, seed and number of draws; the first run is kept in the replication files. Its six confirmatory outcomes were the same as those reported here; only the verdict of the null rule differed (not met; Appendix~E). Both changes are deviations from the registered plan (Section~\ref{sec:deviations} and Appendix~E).
+
+Table~\ref{tab:mdg} reports two sensitivities. Including Madagascar with its published wage, which can be read as a lower bound, gives $R = 0.864$ in the low and lower-middle income group and $M = 0.786$ in the low-income group, and the pre-specified null that the gate does not bite is not met. Including it with its wage multiplied by 1,000 gives $R = 0.904$ and $M = 0.929$, and the null is met. The factor of 1,000 is inferred, not documented by the source: it is an illustrative case, not an estimated correction, and the two cases do not bracket the true value. In both cases every confirmatory hypothesis has the same interval-based outcome as in S0; only the verdict of the null rule depends on how Madagascar is treated.
+
+
+\begin{table}[t]
+\centering
+\caption{Technical exposure $D$, viability ratio $R$, capability share $E$ and wage share $M$ by income group (95\% intervals in brackets)}
+\label{tab:REM}
+\small
+\input{tables/tab4_REM_by_group.tex}
+\par\smallskip\parbox{\linewidth}{\footnotesize\textit{Notes:} 87 countries (Madagascar excluded). Simple means of country values; $M$ of a group is the mean of country values $M_c$. $D$ and $E$ do not depend on the wage rule. In no bootstrap draw is $E = 0$, so $M$ is always defined. Main specification S0.}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Confirmatory hypotheses: estimates, intervals, $p$-values and outcomes}
+\label{tab:tests}
+\footnotesize
+\setlength{\tabcolsep}{2.9pt}
+\input{tables/tab5_tests.tex}
+\par\smallskip\parbox{\linewidth}{\footnotesize\textit{Notes:} ``Declared direction'' is the direction stated in the analysis plan (for H1a, the level relative to 0.5); repl.\ = labelled a replication (Section~4.7). Two-sided bootstrap $p$-values; Holm correction over the six confirmatory hypotheses. ``Same sign'': sign of the estimate under W0 and W2. $^{\dagger}$Outcome stated in confirmatory language: the interval in S0 excludes the null value and the Holm-adjusted test rejects. H2a, H3a and H3b do not involve wages, so W0 and W2 coincide. Samples, without Madagascar: H1a 23 countries; H1b 37 high-income against 23 low and lower-middle income; H2a 45 (all employed persons); H3a 64; H3b 64 against 23; H3c 84. Values with Madagascar included are in the notes to Table~\ref{tab:mdg}. Romano--Wolf adjusted $p$-values over the same draws (sensitivity, Section~4.6): H1a 0.006, H1b 0.961, H2a 0.001, H3a 0.001, H3b 0.018, H3c 0.949; no outcome changes.}
+\end{table}
+
+\begin{table}[t]
+\centering
+\caption{Sensitivity to the treatment of Madagascar (W0, point estimates)}
+\label{tab:mdg}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tables/tab8_madagascar.tex}
+\par\smallskip\parbox{\linewidth}{\footnotesize\textit{Notes:} S0 excludes Madagascar from all specifications. The factor of 1,000 is inferred, not documented by ILOSTAT; it is an illustrative case, not an estimated correction. The published wage can be read as a lower bound; the two cases do not form a range. With Madagascar included (88 countries), H2a is $-0.142$ (95\% interval $-0.189$ to $-0.087$; 46 countries), H3a 0.048 (0.034 to 0.068) and H3b 0.041 (0.016 to 0.062); these three estimands do not use wages, so both inclusion cases give the same values. Null rule: $M \geq 0.9$ in all four income groups.}
+\end{table}
+
+\subsection{The viability curve}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.92\linewidth, height=0.5\linewidth,
+  xmode=log, log basis x=10, log ticks with fixed point, xmin=0.01, xmax=100, ymin=0, ymax=1.02,
+  xlabel={\footnotesize Agent cost per achieved human hour, $\kappa$ (US\$, log scale)},
+  ylabel={\footnotesize $R_c(\kappa)$},
+  tick label style={font=\scriptsize}, grid=major, grid style={gray!20},
+  legend style={font=\scriptsize, draw=none, fill=white, fill opacity=0.8, text opacity=1, at={(0.03,0.04)}, anchor=south west, legend cell align=left}]
+\addplot[fill=blue!70!black, fill opacity=0.15, draw=none, forget plot] table[x=kappa, y=v] {figures/data/fig2_L_band.dat} -- cycle;
+\addplot[fill=red!70!black, fill opacity=0.15, draw=none, forget plot] table[x=kappa, y=v] {figures/data/fig2_LM_band.dat} -- cycle;
+\addplot[fill=teal!70!black, fill opacity=0.15, draw=none, forget plot] table[x=kappa, y=v] {figures/data/fig2_UM_band.dat} -- cycle;
+\addplot[fill=orange!85!black, fill opacity=0.15, draw=none, forget plot] table[x=kappa, y=v] {figures/data/fig2_H_band.dat} -- cycle;
+\addplot[blue!70!black, thick] table[x=kappa, y=R] {figures/data/fig2_L.dat};
+\addplot[red!70!black, thick, dashed] table[x=kappa, y=R] {figures/data/fig2_LM.dat};
+\addplot[teal!70!black, thick, dotted] table[x=kappa, y=R] {figures/data/fig2_UM.dat};
+\addplot[orange!85!black, thick, dashdotted] table[x=kappa, y=R] {figures/data/fig2_H.dat};
+\legend{Low income, Lower-middle, Upper-middle, High income}
+\end{axis}
+\end{tikzpicture}
+\caption{Viability curve $R_c(\kappa)$ by income group. The same agent cost $\kappa$ per achieved human hour is imposed on every task, over 81 log-spaced points between US\$0.01 and US\$100; lines are the mean of country curves within each income group and bands are 95\% percentile bootstrap intervals (W0; 87 countries). ``Today'' points are not drawn: measured costs differ by task class (US\$0.019 to US\$0.311, and infinite in one class), so the value of $R$ at measured costs is not a point on a curve that imposes one cost on every task; those values are in Table~\ref{tab:REM}.}
+\label{fig:curve}
+\end{figure}
+
+Figure~\ref{fig:curve} shows the viability curve. It does not depend on measured agent costs or on agent capability, and the curves are ordered by income. $R_c(\kappa)$ stays at or above 0.99 up to US\$0.18 per achieved human hour in the low and lower-middle income groups, up to US\$0.50 in the upper-middle and up to US\$2.24 in the high-income group, and then falls.
+
+Table~\ref{tab:kstar} summarises the curves by the price threshold $\kappa^*_c(q)$, the largest cost on the grid at which a share $q$ of delegable time remains viable, taking the median across the countries of each group. Half of delegable time is viable up to a cost of US\$0.60 per achieved human hour in the median low-income country, US\$0.79 in the median lower-middle income country, US\$2.24 in the median upper-middle income country and US\$12.59 in the median high-income country; the median high-income thresholds are between 14 and 32 times those of the median low-income country, depending on $q$. As pre-specified, the relation between $\kappa^*_c(q)$ and wages is mechanical: a higher wage raises the threshold by construction. Figure~\ref{fig:kstar} plots the country thresholds against the log mean hourly wage and is labelled accordingly.
+
+\begin{table}[t]
+\centering
+\caption{Price thresholds $\kappa^*_c(q)$: median across countries of the largest agent cost (US\$ per achieved human hour) at which a share $q$ of delegable time is viable (W0; 95\% interval in brackets)}
+\label{tab:kstar}
+\small
+\input{tables/tab6_kappa_star.tex}
+\par\smallskip\parbox{\linewidth}{\footnotesize\textit{Notes:} 87 countries (Madagascar excluded). Grid of 81 log-spaced points on [0.01, 100]; country values are grid points, and the median of a group with an even number of countries is the midpoint of two grid points. Group medians with W2 differ from those shown by at most one grid step (a factor of 1.12) and are in the replication files. Declared mechanical (H1c).}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[
+  group style={group size=3 by 1, horizontal sep=0.55cm, y descriptions at=edge left},
+  width=0.37\linewidth, height=0.36\linewidth,
+  xmode=log, ymode=log, xmin=0.25, xmax=80, ymin=0.1, ymax=100,
+  log basis x=10, log basis y=10, log ticks with fixed point,
+  xlabel={\footnotesize Mean hourly wage (US\$, log)},
+  tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  title style={font=\footnotesize},
+  grid=major, grid style={gray!20},
+  legend style={font=\scriptsize, draw=none, legend columns=4, /tikz/every even column/.append style={column sep=6pt}},
+  scatter/classes={L={mark=*,blue!70!black,mark size=1.4pt}, LM={mark=square*,red!70!black,mark size=1.3pt}, UM={mark=triangle*,teal!70!black,mark size=1.6pt}, H={mark=diamond*,orange!85!black,mark size=1.6pt}}]
+\nextgroupplot[title={$q = 0.25$}, legend to name=fig3legend, ylabel={\footnotesize $\kappa^*_c(q)$ (US\$ per achieved hour, log)}]
+\addplot[scatter, only marks, scatter src=explicit symbolic] table[x=salario_medio, y=kappa_estrella, meta=g] {figures/data/fig3_q25.dat};
+\legend{Low income, Lower-middle, Upper-middle, High income}
+\nextgroupplot[title={$q = 0.5$}]
+\addplot[scatter, only marks, scatter src=explicit symbolic] table[x=salario_medio, y=kappa_estrella, meta=g] {figures/data/fig3_q50.dat};
+\nextgroupplot[title={$q = 0.75$}]
+\addplot[scatter, only marks, scatter src=explicit symbolic] table[x=salario_medio, y=kappa_estrella, meta=g] {figures/data/fig3_q75.dat};
+\end{groupplot}
+\end{tikzpicture}
+
+\smallskip\pgfplotslegendfromname{fig3legend}
+\caption{Price thresholds $\kappa^*_c(q)$ against the employment-weighted mean hourly wage of employees, by country (W0, 87 countries, US\$ of 2024). \textit{Declared mechanical:} a higher wage raises the threshold by construction (H1c); the figure is descriptive and carries no test. Thresholds are grid points of the viability curve.}
+\label{fig:kstar}
+\end{figure}
+
+Measured class costs $\kappa_k$ range from US\$0.019 to US\$0.311 per achieved human hour (Section~4.1 and Appendix Table~\ref{tab:A2}), below the median threshold for $q = 0.5$ in every income group. Twelve of the 13 finite class costs are below US\$0.20, the first grid point at which any group curve falls below 0.99; only one, US\$0.311 for partially delegable short tasks of interacting with others, lies where the low and lower-middle income curves have begun to fall (at US\$0.32 the low-income curve is 0.77 and the lower-middle curve 0.93). At current list prices, therefore, the wage gate excludes little of the time that agents can handle, and the curve is most informative about the cost at which that would change: in the median low-income country, at about US\$1.12 per achieved hour only a quarter of delegable time would remain viable.
+
+\subsection{Level and gap of viable exposure (H1)}
+
+Table~\ref{tab:REM} reports $D$, $R$, $E$ and $M$ by income group. Technical exposure rises with income, from 0.251 in low-income to 0.364 in high-income countries. The viability ratio is high everywhere: 0.860 in low-income, 0.916 in lower-middle, 0.927 in upper-middle and 0.902 in high-income countries, and with W2 every group value changes by less than 0.01. The capability share $E$ lies between 0.902 (high income) and 0.938 (low income): at the measured success rates, between 6\% and 10\% of delegable time falls in the one task class for which no agent configuration reaches the 50\% success threshold. Its intervals are wide (lower bounds between 0.62 and 0.63), because in some bootstrap draws further classes lose their eligible configuration (Appendix Table~\ref{tab:A2}).
+
+\textit{H1a.} In the low and lower-middle income group, $R = 0.901$ (95\% interval 0.629 to 0.990; W2: 0.898, 0.628 to 0.989). The lower bound exceeds 0.5, so H1a, which stated that less than half of delegable time would be viable in this group, is refuted, with the same sign under W0 and W2 and a Holm-adjusted $p$ of 0.012 (Table~\ref{tab:tests}). Since H1a is not supported, the attribution rule for $M$ does not apply. For this group $E = 0.935$ and $M = 0.964$ (0.944 to 1.000).
+
+\textit{H1b.} The gap in $R$ between high-income countries and the low and lower-middle income group is 0.001 (95\% interval $-0.038$ to 0.049; Holm-adjusted $p$ = 0.987; W2: 0.004, $-0.038$ to 0.050). The interval contains zero, and H1b is indeterminate. The same difference decomposes into offsetting movements, which are reported, not tested: in $E$ it is $-0.032$ ($-0.052$ to 0.037), because capability-feasible time is a slightly smaller share of exposure in high-income countries, and in $M$ it is 0.036 (0.000 to 0.056).
+
+\textit{H1c (descriptive, declared mechanical).} The slope of $R_c$ on the log of the employment-weighted mean hourly wage is $-0.002$ (95\% interval $-0.015$ to 0.017; W2 $-0.001$, $-0.015$ to 0.017). At measured costs, $M_c$ equals 1 in most countries, so $R_c$ barely varies with wages; the slope carries no test.
+
+\textit{Pre-specified null.} The rule that ``the gate does not bite'' requires $M \geq 0.9$ in all four income groups, evaluated on the point estimate with its interval reported alongside. $M$ is 0.917 (0.876 to 1.000) in low-income, 0.981 (0.960 to 1.000) in lower-middle, and 1.000 (1.000 to 1.000) in upper-middle and high-income countries, so the null is met in the main specification: at measured costs, local wages exclude little of the exposure that agents can handle. It is not robust to several pre-specified alternatives (Section~6.6). At the country level, $M_c$ is below 0.9 in four countries, all among those with the lowest wages: Rwanda (0.776), Nigeria (0.833), Angola (0.850) and Ethiopia (0.874). The verdict also depends on the exclusion of Madagascar, a rule set after the first run had been seen: with its published wage the null is not met (Section~\ref{sec:wagecorr}).
+
+\subsection{Informality (H2a)}
+
+Across the 45 countries with two-digit informality data, technical exposure is lower for informal than for formal workers: $D^{I} - D^{F} = -0.141$ (95\% interval $-0.188$ to $-0.085$; Holm-adjusted $p$ = 0.012). H2a, labelled a replication, is supported.\footnote{With Madagascar included (46 countries), H2a is $-0.142$ ($-0.189$ to $-0.087$); H3a is 0.048 (0.034 to 0.068) and H3b 0.041 (0.016 to 0.062) with the 88 countries of the panel (Table~\ref{tab:mdg}).} Because delegability is a property of occupations, this is a composition gap: informal workers are concentrated in occupations with less delegable task content.
+
+\subsection{Sex (H3a--H3c)}
+
+In high and upper-middle income countries, women's technical exposure exceeds men's by $G = 0.048$ (95\% interval 0.035 to 0.068; Holm-adjusted $p$ = 0.012): H3a, labelled a replication, is supported. In the low and lower-middle income group the gap is 0.007 ($-0.009$ to 0.032), and the difference between the two groups is 0.041 (0.014 to 0.063; Holm-adjusted $p$ = 0.012), so H3b is supported. The descriptive comparison with the six low-income countries alone gives a difference of 0.053 (0.019 to 0.081), with a gap of $-0.005$ ($-0.023$ to 0.024) in those countries. These gaps are composition effects, like H2a. Filling a missing employee count by sex as the total minus the other sex (Section~3.5), which changes 72 countries, moves H3a and H3b by less than 0.001.
+
+The viable share does not differ detectably between women and men: $R^{\text{women}} - R^{\text{men}} = 0.007$ (95\% interval $-0.053$ to 0.018; Holm-adjusted $p$ = 0.987; W2: 0.007, $-0.053$ to 0.018), so H3c is indeterminate; the point estimate has the sign opposite to the one declared. With a common wage for both sexes the difference is 0.012 ($-0.050$ to 0.023). Its two components move in opposite directions: in $E$ the difference is 0.015 ($-0.049$ to 0.025), while in $M$ it is $-0.008$ ($-0.018$ to $-0.0004$). Taken at face value, the wage component slightly lowers the viable share of women relative to men, but it is small, it is reported rather than tested, and it does not produce a detectable difference in $R$.
+
+\subsection{Robustness}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_spec_curve.pdf}
+\caption{Specification curve for $R$ in the low and lower-middle income group (H1a): 1,242 specifications sorted by value, with the main specification S0 marked; the dashed line is the H1a reference value of 0.5. Specifications vary one axis at a time from S0 and cross $d_t$, $s$, the wage rule, the cost formula and the rater panel (Appendix~B). 87 countries.}
+\label{fig:spec}
+\end{figure}
+
+Figure~\ref{fig:spec} shows the specification curve for the H1a estimand. Across 1,242 specifications, $R$ in the low and lower-middle income group ranges from 0.170 to 1.000, with a median of 0.754, and 82.6\% of specifications lie on the same side of 0.5 as S0. The share of specifications on the same side of zero as S0 is 100\% for H2a and H3b, 91.9\% for H3a, 83.5\% for H1b and 65.2\% for H3c. The null rule ($M \geq 0.9$ in all four income groups) is met in S0, in 33 of the 41 one-axis variants and in 456 of the 1,242 specifications. With Madagascar excluded throughout, it fails with all employed persons as the population ($M$ in low-income countries 0.874), employment-weighted aggregation (0.895), $s = 0.50$ (0.850), no prompt caching (0.844) and every alternative cost formula: per-task (0.700), $\kappa_k/a_t$ (0.749), $\kappa_k \times 3$ (0.630) and $\kappa_k \times 10$ (0.353).
+
+Table~\ref{tab:sens} reports selected sensitivities. The level of $R$ in poorer countries depends mainly on the level of agent costs. Multiplying class costs by 3 lowers $R$ in the low and lower-middle income group to 0.678 and multiplying them by 10 lowers it to 0.380, while the gap with high-income countries widens to 0.225 and 0.509; the earlier per-task cost formula gives 0.706. Removing prompt caching or raising the supervision share to 0.50 lowers $R$ to 0.851 and 0.853. Capability is sensitive to the agent and to the instance generator: with Haiku 5.5 as the only agent, $E$ and $R$ in this group fall to 0.242, and with instances generated only by Sonnet 5.5, $E$ is 0.698; with instances generated only by \gpt{}, $E$ is 1.000. The rater panel matters little: leaving out any rater, or using only the open-weights rater or the original ADI ratings, keeps $R$ between 0.875 and 0.920. Sample choices and the wage rule change $R$ by less than 0.01, and purchasing power parity raises it to 0.935. In the 62 countries with both hourly and monthly earnings, $R$ differs between the two origins in eight, all low or lower-middle income, by at most 0.115 (Nigeria).
+
+\begin{table}[t]
+\centering
+\caption{Selected sensitivities (point estimates)}
+\label{tab:sens}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\input{tables/tab7_sensitivities.tex}
+\par\smallskip\parbox{\linewidth}{\footnotesize\textit{Notes:} One axis changed at a time from S0; Madagascar is excluded in every row. The full set of specifications and the country counts of each sample are in the replication files; the axes are listed in Appendix Table~\ref{tab:B1}.}
+\end{table}
+
+The decomposition of bootstrap variance (Appendix Table~\ref{tab:B2} and Figure~\ref{fig:B1}) is consistent with this picture. For H1a, for $R$ in low-income countries and for $E$, the agent-cost layer accounts for nearly all the variance. For H1b and for $M$ in low-income countries, agent costs dominate, followed by the resampling of countries. For H2a and H3a, which do not involve costs or wages, the resampling of tasks and raters dominates, and for H3b it is shared with the resampling of countries; for H3c the agent-cost layer accounts for most of the variance. The crosswalk layer contributes little to any estimand.
+
+\subsection{Level B (exploratory)}
+\label{sec:levelb}
+
+Level B was not run for this version. It requires household microdata and an access decision that is still open, so no estimate of $R^{I}$, $R^{F}$, H2b, H2c or H4 is reported; these analyses are left for later work (Appendices~C and~D).
+
+\section{Discussion, Limitations and Policy}
+
+\subsection{Interpretation}
+
+The question that motivated the paper was whether technical exposure overstates what is worth delegating to AI agents in poorer countries, because local wages are too low to justify the cost. At the agent costs measured here, the answer is no. Measured costs per achieved human hour are a few cents to about thirty cents of a US dollar, below the mean hourly wage of employees in every country analysed (the lowest, Nigeria's, is US\$0.37). The wage share $M$ is at least 0.917 in every income group, and the pre-specified null that the gate does not bite is met in the main specification; it is not robust to several pre-specified alternatives, and it depends on the exclusion of one country whose recorded wage is implausible. Differences in viable exposure across countries mainly reflect differences in technical exposure: viable exposure $V$ is 0.217 in low-income and 0.328 in high-income countries, and almost all of that difference comes from $D$ rather than from $R$. H1a is refuted and H1b is indeterminate, so we find no evidence that a large share of technically delegable time in poorer countries is out of reach because labour is cheap.
+
+This conclusion is conditional on the cost level, the most fragile input in the design: costs were measured on short synthetic instances, and the human-hours denominator is estimated by AI models. If real tasks cost several times more per achieved hour, the picture changes: with costs multiplied by 10, $R$ in the low and lower-middle income group falls to 0.38 and the gap with high-income countries becomes large. This is why the viability curve, rather than the estimates at measured costs, is the main output. The wage gate starts to bind in low and lower-middle income countries at costs of about US\$0.20 per achieved hour (the median low-income threshold for half of delegable time is US\$0.60), and in high-income countries only at costs of a few dollars.
+
+Capability is a second, independent constraint. In roughly 6\% to 10\% of delegable time, depending on the income group, no tested agent configuration reached the 50\% success threshold, and with the smaller agent alone the capability share in the low and lower-middle income group falls to about a quarter. The capability share is also sensitive to the generator of the test instances. These results describe the two configurations and the scaffold used here, not AI agents in general.
+
+The distributional results replicate known patterns. Informal workers are concentrated in less exposed occupations, and women are more exposed than men in richer countries, more so than in poorer ones. These are composition gaps, which existing exposure indices already capture, and the paper labels two of them as replications. The question specific to this paper, whether the wage gate reshapes who is affected by sex (H3c), receives an indeterminate answer. The wage component of the sex difference is negative and small, which is consistent with women earning less within occupations, but it does not produce a detectable gap in viable exposure. Whether the wage gate reshapes exposure by formality status cannot be assessed with aggregate data and awaits Level B.
+
+\subsection{Limitations}
+
+Task content is measured for the United States and applied to all countries. Wages are observed only for employees and only at the level of major occupational groups; because employees earn more than informal and own-account workers, this raises $R$ in poorer countries and works against H1a and H1b. The wage panel needed a correction after the first official run: euro-denominated series were converted to national currency, and Madagascar was excluded under a rule written after the results had been seen, on which the verdict of the null rule depends. The ADI task weights approximate time use but do not measure it. Validation relies on agreement among AI raters from three developers, without a human standard; agreement on individual tasks is below the pre-specified minimum (ordinal $\alpha$ of 0.6547), although the ordering of occupations is stable; and the retests of two raters were taken less than seven days after the full run, which may overstate their stability. Costs are measured on synthetic instances with AI-estimated human hours, by two agent configurations from one developer, in a scaffold without shell or web access. Viability omits adoption costs, so it is a ceiling. Sex is a binary survey variable, and no data on gender identity are available. The sampling error of ILOSTAT aggregates is not observed. One specification axis, the ESCO task taxonomy, and the contrast with national definitions of informality could not be computed. Finally, Level B and H4 have not been run.
+
+\subsection{Policy implications}
+
+The results support conditional statements only. If agent costs per achieved human hour stay at the levels measured here, local wages are not the main barrier to delegating technically feasible work to AI agents in the countries studied, including low and lower-middle income countries; the binding constraints are technical exposure, agent capability and the adoption costs that the viability rule omits. Policies concerned with the reach of AI agents in developing economies would then do better to focus on those constraints, such as connectivity, digitalised workflows and language. If, instead, the cost of real tasks is several times higher than measured here, the wage gate would bind first in low and lower-middle income countries, and the viability curve shows at what price that would happen. Because informal workers and women differ in technical exposure mainly through occupational composition, the distributional consequences of delegation will depend more on which occupations adopt agents than on wage differences within occupations, at least as far as aggregate data can show.
+
+\section*{Data availability}
+
+\admin{Pending}{anonymous data repository link} Code and Level A derived tables will be deposited with attribution (WDI, \onet{} and ADI under CC BY 4.0; ILOSTAT under its terms of use; BLS materials in the public domain). For the World Development Indicators, the converted wages and the script will be deposited, not the underlying IMF series. Level B was not run for this version, so no household microdata are used and none are deposited.
+
+\section*{Declaration of generative AI and AI-assisted technologies in the manuscript preparation process}
+
+During the preparation of this work the authors used Claude (Anthropic), through Claude Code, to draft and edit text, write analysis code and review the analysis plan. After using this tool, the authors reviewed and edited the content as needed and take full responsibility for the content of the published article. Separately from manuscript preparation, AI models (Claude Sonnet 5.5, Claude Haiku 5.5, \gpt{} and Gemma 3 27B) are part of the study's measurement instrument as raters, instance generators, hours estimators, judges and agents (Sections~3.2 and~4.1--4.3); their versions and settings are reported there.
+
+\appendix
+\counterwithin{table}{section}
+\counterwithin{figure}{section}
+
+\section{Agent Cost Protocol and Country Sample}
+\label{app:cost}
+
+\subsection{Country sample}
+
+Table~\ref{tab:A1} lists the 88 countries of the strict Level A panel: 7 low income, 17 lower-middle, 27 upper-middle and 37 high income. Madagascar (low income) is flagged ``excl.'': it is excluded from every specification (Section~\ref{sec:wagecorr}), so the analyses use 87 countries. For each country the table gives the year of the two-digit employment data, the year of the one-digit earnings data and whether earnings are published per hour or converted from monthly earnings with hours worked (66 and 22 countries in the panel; 65 and 22 analysed). The H2a column marks the 46 countries of the panel with two-digit informality data (45 analysed) and the H3c column the 85 with earnings by sex in at least eight major groups (84 analysed). Guinea and Myanmar are flagged because their reference-year wages are updated to $T^*$ with US consumer prices, and Lebanon because its annual inflation between the data year and $T^*$ exceeds 50\%.
+
+\input{tables/tabA1_countries.tex}
+
+\subsection{Agent runs, cost protocol and call budgets}
+
+The agent sample comprises 300 tasks in 14 cost classes, each with two synthetic instances (one generated by Claude Sonnet 5.5 and one by \gpt{}), each run once with Claude Haiku 5.5 and once with Claude Sonnet 5.5, for 1,200 runs. The runs were executed in six batches of 50 tasks, in separate output folders and ledgers, and consolidated before tabulation. All 1,200 runs are valid: none is pending, none was excluded after three attempts, no cost had to be imputed, and every instance has both human-hours estimates. The scaffold, the judging rule, the hours estimator and the valuation of costs are described in Sections~4.1--4.4.
+
+All 600 Haiku runs are valued at the lower price tier: their mean prompt per actual model call is at most 100,000 tokens. In three of them at least one individual call exceeded 100,000 tokens. No Haiku run was assigned a tier for lack of a valid measure, so the 5\% brake was not triggered. Valued at list prices with one-hour caching, the 600 Haiku runs amount to US\$7.81 gross and US\$7.38 net of the scaffold's fixed cost; valued at the higher tier they would amount to US\$39.07 and US\$36.92. These are list-price values of the measured tokens, the economic datum used in the cost model, not the project's expenditure: all runs used flat-rate subscriptions and no paid API.
+
+The approved call budgets, the caps approved for the original execution plan with a 10\% allowance for retries, were 3,600 calls through Claude Code and 24,600 through the Codex command-line interface, with no expenditure on paid APIs. The planned use under the final design, with two instances per task, was 3,380 Claude Code calls (1,880 Sonnet retests, 1,200 agent runs and 300 instances) and 22,776 Codex calls (20,676 ratings including the retest, 300 instances, 600 human-hours estimates and 1,200 judgements); Gemma 3 27B ran locally or on a rented GPU (20,676 ratings and 600 human-hours estimates). The rented GPU for the full Gemma re-rating was funded with US\$30, which replaced an initial cap of US\$10.
+
+The call ledgers kept by the batch scripts record the realised calls from the start of the full rating run on 17 December 2026: 3,393 calls through Claude Code and 22,752 through the Codex command-line interface, within the approved budgets of 3,600 and 24,600. The Claude Code calls comprise the 1,880 Sonnet retests (17 December), six empty-task runs for the fixed cost, and the instance generation and agent runs of the six batches (19 December), including retries. The Codex calls comprise the full \gpt{} rating run (18,746 tasks, the 50 pilot ratings being reused, plus one retry; 17--18 December), the 1,880 retests (20 December) and the instance generation, human-hours estimates and judgements of the six batches (19 December), including retries. The 1,200 agent runs were completed on 19 December 2026. Calls made in the pilot and in the pipeline tests before registration are logged separately and are not included in these counts.
+
+The Haiku price tier of each run follows a rule set on 19 December 2026, before any run cost was tabulated. A Haiku run is valued at the lower tier if its mean prompt per actual model call is at most 100,000 tokens, and otherwise entirely at the higher tier; prompt size is averaged over model calls, not over the turn count of the command-line interface, which counts tool uses. A run without a valid per-call measure is valued at the lower tier if its total prompt is at most 100,000 tokens and at the higher tier otherwise; the same rule applies to auxiliary Haiku calls within Sonnet runs, and the fixed cost is subtracted at the tier of the run. If more than 5\% of Haiku runs with measured tokens fell in the higher tier for lack of a valid measure, the cost table would not be used until the measure had been reviewed.
+
+Table~\ref{tab:A2} reports, for each class, the success rate and the cost per achieved human hour $\kappa_{k,g}$ of each configuration, the configuration selected in the main estimate and the bootstrap interval of the selected class cost. One class has no eligible configuration. In several others the upper bound of the interval is infinite, because in some bootstrap draws neither configuration reaches 50\% success; the last column gives the share of such draws. Results by instance generator are in the replication files.
+
+\begin{table}[ht]
+\centering
+\caption{Agent cost per achieved human hour by class and configuration (US\$, both instance generators)}
+\label{tab:A2}
+\input{tables/tabA2_kappa_by_class.tex}
+\par\smallskip\parbox{\linewidth}{\footnotesize\textit{Notes:} Tasks: tasks in the class; each has two instances and each instance is run once per configuration. Success: share of runs that pass all essential checklist items and are accepted by the judge. A configuration is eligible if its success rate is at least 0.5; the selected configuration is the eligible one with the lowest $\kappa_{k,g}$. Activity is the most frequent first-level \onet{} generalised work activity of the task. Interval: 95\% percentile bootstrap interval of the selected class cost, re-selecting the configuration in each draw.}
+\end{table}
+
+\section{Specification Axes and Variance Decomposition}
+\label{app:spec}
+
+Table~\ref{tab:B1} lists the pre-specified axes of the specification curve with their value in the main specification S0 and the alternatives computed. The curve varies one axis at a time from S0 and adds a core grid that crosses the definition of $d_t$ (4 values), the supervision share (5), the wage rule (2), the cost formula (5) and the rater panel (6), for 1,200 combinations; with S0 and the one-axis variants, 1,242 specifications were computed. One axis, the \onet{}--ESCO taxonomy, could not be computed; nor could the contrast with national definitions of informality, a further sensitivity of the plan that is not an axis of the curve. Both are reported as not available (Appendix~E).
+
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{longtable}{@{}L{3.4cm}L{3.6cm}L{8.2cm}@{}}
+\caption{Specification axes, value in S0 and alternatives}\label{tab:B1}\\
+\toprule
+Axis & S0 & Alternatives\\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\itshape Table~\ref{tab:B1} (continued)}\\
+\toprule
+Axis & S0 & Alternatives\\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r@{}}{\itshape Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+Definition of $d_t$ & $\1[\text{level} \ge 2]\cdot a_t$ & $\1[\text{level} \ge 2]$; $\1[\text{level} = 3]$; $a_t$ without threshold (tasks below L2 not viable)\\
+Supervision share $s$ & 0.10 (L3), 0.30 (L2) & Uniform 0.10, 0.20, 0.30, 0.50\\
+Wage rule & W0 & W2; W2 with $r = 1$ in major group 2\\
+Currency conversion & Market exchange rates & Purchasing power parity\\
+Population & Employees & All employed persons\\
+Occupation weights & Persons & Hours (83 countries; no hours for the Bahamas, Ghana, Guinea and Nigeria)\\
+Task weights at four digits & ADI v2026.1 rule & Equal weights; OEWS employment weights\\
+Rater panel & Three-rater consensus & Leave one out (three panels); open weights only (Gemma 3 27B); original ADI v2026.1 ratings; Claude Haiku 5.5 ratings of the ADI release (sensitivity rater)\\
+Cost formula & $\kappa_k$ by class & Per-task formula (v0); $\kappa_k/a_t$; $\kappa_k \times 3$; $\kappa_k \times 10$\\
+Agent configuration & Eligible configuration with lowest $\kappa$ & Haiku 5.5 only; Sonnet 5.5 only\\
+Price multiplier & 1 & 0.5; 0.1\\
+Prompt caching & One hour, as measured & Five minutes; no caching\\
+Scaffold cost & Gross & Net of the fixed cost of an empty task\\
+Occupational taxonomy & \onet{} & ESCO: \textit{not available} (manual download pending)\\
+Countries at one digit & Excluded (87) & Included (92)\\
+High-inflation countries & Included & Excluded (86)\\
+Aggregation across countries & Simple mean & Employment-weighted mean\\
+Success criterion & Essential items and judge \texttt{accept} & \texttt{accept} only; no 50\% threshold\\
+Instance generator & Both & Sonnet 5.5 only; \gpt{} only\\
+\addlinespace
+\multicolumn{3}{@{}l}{\textit{Further sensitivities set out in the plan}}\\
+Year rule & Strict & Looser rule allowing a step back (94 countries; 98 in the plan)\\
+Reference year & All countries & Without Guinea, Myanmar and Lebanon (84)\\
+Earnings origin & All countries & Hourly origin only (65)\\
+Informality definition (H2a) & ILO & National definition: \textit{not available} (no two-digit series)\\
+\end{longtable}
+\vspace{-0.8\baselineskip}
+\noindent\textit{Notes:} Country counts exclude Madagascar, which is excluded from every specification (Section~\ref{sec:wagecorr}); its two sensitivities are in Table~\ref{tab:mdg}. Values of every specification for every estimand are in the replication files. The core grid crosses the first two rows, the wage rule, the cost formula and the rater panel (without the Haiku ratings).\par}
+\medskip
+
+Table~\ref{tab:B2} decomposes the bootstrap variance by layer. As fixed before the analysis, each layer is activated one at a time with the other layers held at their base values, and its variance is expressed as a fraction of the variance with all layers active. Because the layers interact, these fractions need not add up to one: the non-additive remainder is the total minus the sum of the four fractions, and it can be negative. For the same reason a single layer's fraction can exceed one, which happens when the variance with that layer alone is larger than the variance with all layers active.
+
+\begin{table}[ht]
+\centering
+\caption{Decomposition of bootstrap variance by layer (fractions of total variance, W0)}
+\label{tab:B2}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\input{tables/tabB2_variance.tex}
+\par\smallskip\parbox{\linewidth}{\footnotesize\textit{Notes:} Layers: (1) tasks within occupations and raters; (2) SOC--ISCO crosswalk weights; (3) agent costs by class; (4) countries within income group. One layer active at a time; the remainder is non-additive and can be negative. Decompositions for every estimand and for W2 are in the replication files.}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, bar width=2.1pt, width=0.86\linewidth, height=0.62\linewidth,
+  ytick={0,...,8}, yticklabels={{$E$, low + l.-mid.}, {$M$, low}, {$R$, low}, H3c, H3b, H3a, H2a, H1b, H1a},
+  xmin=-0.8, xmax=1.25, xlabel={\footnotesize Fraction of total bootstrap variance (one layer active at a time)},
+  tick label style={font=\scriptsize}, label style={font=\footnotesize},
+  enlarge y limits=0.07, xmajorgrids, grid style={gray!20},
+  legend style={font=\scriptsize, at={(0.5,1.02)}, anchor=south, legend columns=5, draw=none, legend cell align=left, /tikz/every even column/.append style={column sep=4pt}},
+  reverse legend, area legend, extra x ticks={0}, extra x tick style={grid=major, grid style={black!60}}]
+\addplot[fill=red!45, draw=none] table[x=c4, y=y] {figures/data/figB1_variance.dat};
+\addplot[fill=teal!60, draw=none] table[x=c3, y=y] {figures/data/figB1_variance.dat};
+\addplot[fill=orange!75, draw=none] table[x=c2, y=y] {figures/data/figB1_variance.dat};
+\addplot[fill=gray!60, draw=none] table[x=c1, y=y] {figures/data/figB1_variance.dat};
+\addplot[fill=blue!55, draw=none] table[x=c0, y=y] {figures/data/figB1_variance.dat};
+\legend{Remainder, (4) Countries, (3) Agent costs, (2) Crosswalk, {(1) Tasks, raters}}
+\end{axis}
+\end{tikzpicture}
+\caption{Decomposition of bootstrap variance by layer (W0, 87 countries). Each layer is activated alone, with the others at their base values, and its variance is expressed as a fraction of the variance with all layers active; fractions can exceed 1 and the non-additive remainder (``Remainder'') can be negative. Within each estimand, bars follow the order of the legend from top to bottom. Values are in Table~\ref{tab:B2}.}
+\label{fig:B1}
+\end{figure}
+
+\clearpage
+\section{Level B (Exploratory)}
+\label{app:levelb}
+
+Level B has not been run. It requires household microdata for Colombia (GEIH) and for any other country that meets the four conditions of Section~3.7, and the authors have not yet settled how the GEIH microdata will be accessed for this analysis. No Level B estimate has been computed, and this appendix reports none. The planned exploratory outputs --- $R^{I}$ and $R^{F}$, the decomposition of $V^{F} - V^{I}$ (H2b) and the price-sensitivity contrast (H2c) --- are left for later work.
+
+\section{Descriptive Evidence on Young Workers (H4)}
+\label{app:h4}
+
+The H4 figure depends on the same household microdata as Level B and has not been produced; it is left for later work. As pre-specified, it would be a descriptive figure, with no test, coefficients, controls or event date, and H4 would be declared neither supported nor refuted.
+
+\section{Deviations from the Analysis Plan}
+\label{app:deviations}
+
+Table~\ref{tab:E1} reproduces the full log of deviations from the registered plan, with dates and reasons, including the decision not to repeat the early retests. The entries up to the decision on the retests were adopted before any official Level A run. The two entries on specification axes record what the official analysis could not compute for lack of input data. The last entry, on wages and Madagascar, was adopted after the first official run on 21 December 2026 and after its results had been seen; it changes the inputs and the sample of S0, but not its definition or the confirmatory family.
+
+{\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.1}
+\begin{longtable}{@{}L{1.5cm}L{2.3cm}L{4.4cm}L{3.9cm}L{3.2cm}@{}}
+\caption{Deviations from the analysis plan}\label{tab:E1}\\
+\toprule
+Date (2026) & Section & Change & Reason & Effect\\
+\midrule
+\endfirsthead
+\multicolumn{5}{@{}l}{\itshape Table~\ref{tab:E1} (continued)}\\
+\toprule
+Date (2026) & Section & Change & Reason & Effect\\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r@{}}{\itshape Continued on next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+18 Dec & Raters, consensus & With two raters, the consensus level is the lower of the two levels, and the share and minutes are the median of the two. & The plan fixed the median for three raters but no rule for two, which the leave-one-out panels need and which would apply if a rater failed the test--retest criterion. & The primary three-rater consensus is unchanged.\\
+\addlinespace
+18 Dec & Population, H2a & H2a uses all employed persons. & The main specification refers to employees, but ILOSTAT two-digit informality data refer to employed persons, and the planned H2a countries were counted on that basis; it is the only possible reading. & Clarifies the population of H2a; the hypothesis is unchanged.\\
+\addlinespace
+18 Dec & Inference & No country-by-occupation regression is estimated. & No hypothesis is such a regression; the plan only fixes how standard errors would be computed if one were run. Any such regression would be exploratory. & No confirmatory hypothesis changes.\\
+\addlinespace
+19 Dec & Rater quality criteria & Ordinal Krippendorff's $\alpha$ of the three-rater consensus is 0.6547 (95\% interval 0.6468 to 0.6621), below the 0.67 minimum; by pair 0.7003 (Sonnet--\gpt{}), 0.6785 (\gpt{}--Gemma) and 0.5655 (Sonnet--Gemma). & An observed result, not a change of method. Under the plan, S0 is unchanged if $\alpha < 0.67$: rater uncertainty is propagated, leave-one-out panels are reported and the shortfall is declared. The leave-one-out rank correlation of $D_o$ is 0.9816. & S0 unchanged; declared in Section~5.4.\\
+\addlinespace
+19 Dec & Wages, earnings year & The earnings year is chosen only among years with a consumer price index for the country in the World Development Indicators, within the two-year window. & Without this rule the United States (2025 earnings, no 2025 price index) and Myanmar (2020 earnings, price index to 2019) would have been dropped. & Strict panel from 90 to 88 countries (37/27/17/7); H2a 46 (4/21/15/6); H3c 85; hourly origin 66.\\
+\addlinespace
+19 Dec & Reference year $T^*$ & The Marshall Islands (no consumer price index in any year) and the West Bank and Gaza (no exchange rate in any year) are excluded; the West Bank and Gaza is also excluded from the purchasing-power-parity sensitivity. & Application of the registered rule that excludes a country with no year having both series; not a design change. & Included in the counts of the previous row.\\
+\addlinespace
+19 Dec & Agent costs, Haiku price tier & A Haiku run is valued at the higher tier only if its mean prompt per actual model call exceeds 100,000 tokens; fallback rules for runs without a valid measure and for auxiliary Haiku calls; the fixed cost is subtracted at the run's tier; the cost table is not used if more than 5\% of Haiku runs fall in the higher tier for lack of a valid measure. & The plan values tokens at list prices but does not fix the tier of a run with several calls; the turn count of the command-line interface counts tool uses, not model calls. & No hypothesis changes. All 600 Haiku runs fall in the lower tier; the other tier is reported as sensitivity (Appendix~A).\\
+\addlinespace
+20 Dec & Raters, test--retest & The 10\% retests (1,880 tasks) of \gpt{} and Gemma 3 27B were run less than seven days after each full rating run. Both started on 20 December 2026 (10:22 UTC$-$5), about 2.05 days after the end of the \gpt{} full run and 1.32 days after the end of the Gemma run; the minimum task-level gaps are 2.13 and 1.89 days. The Gemma retest was interrupted by a restart of the host machine and resumed on 21 December 2026 with the same Ollama version (0.40.22) and model digest. & Decision of the authors on 20 December 2026. & With a shorter gap, measured stability may be overstated. The actual gap is reported next to each $\kappa$ (Section~5.4). The Sonnet retest is unaffected.\\
+\addlinespace
+21 Dec & Raters, test--retest & The retests of \gpt{} and Gemma 3 27B are not repeated with a gap of at least seven days, and the official Level A analysis uses the early retests instead of waiting for later ones. & Decision of the authors on 21 December 2026, before the official analysis was run. & The deviation of 20 December is permanent; $\kappa$ of 0.9437 and 0.9849 are reported with their gaps.\\
+\addlinespace
+21 Dec & Specification curve, occupational taxonomy & The \onet{}--ESCO axis is not computed. & ESCO requires a manual download, which had not been completed when the official analysis was run. & Reported as not available; S0 unchanged.\\
+\addlinespace
+21 Dec & Informality, national definition & The contrast with national definitions of informality is not computed. & No two-digit series under national definitions is available in the data inventory. & Reported as not available; S0 unchanged.\\
+\addlinespace
+21 Dec & Level B (exploratory) and H4 & Level B is not run, and the H4 descriptive figure is not produced, for this version. & Level B requires household microdata (Colombia's GEIH and any other country meeting the registered conditions), and how the GEIH microdata will be accessed is not yet settled. & No estimate of $R^{I}$, $R^{F}$, H2b, H2c or H4 is reported; these analyses are left for later work (Section~6.7, Appendices~C and~D). The confirmatory family is unchanged.\\
+\addlinespace
+21 Dec, after the first official run & Wages and country sample & (1) Earnings series that ILOSTAT publishes in euros as ``local currency'' are converted to national currency before conversion to US dollars: Serbia, Czechia, Romania, Norway, Bulgaria, Denmark and Poland (main series), Hungary and Sweden (alternative monthly series). (2) Madagascar is excluded from S0 and from all specifications and sensitivities, including H2a, H3a and H3b. Rule: a country is excluded if its earnings series gives a mean hourly wage in 2024 US dollars more than 100 times below that of the next-lowest country, the source flags a break in series, and the country's earlier series in national currency contradicts it. (3) Added sensitivity: Madagascar included with its wage multiplied by 1,000 (inferred factor) and with its published wage. & (1) The implied exchange rate of those series is the euro rate; the first run understated their wages by factors of 2.0 to 117.5. (2) The 2022 series (break flagged) gives 3.649 ariary per hour against 1,301.211 in 2015; in 2024 US dollars, US\$0.0008 per hour against US\$0.37 in Nigeria, the next-lowest country (about 463 times). Checked on the 100 countries of the wider panel, only Madagascar meets the rule, which was written after the results had been seen. (3) The factor of the error is unknown. Decisions of the authors on 21 December 2026, after a review of the first run. & S0 from 88 to 87 countries (low income 6), H2a from 46 to 45, H3c from 85 to 84, hourly origin from 66 to 65; the full analysis was rerun. The exclusion removes the country that made the null rule fail in the low-income group, so the verdict is reported with and without Madagascar (Table~\ref{tab:mdg}); values of H2a, H3a and H3b with 88 countries are reported. The first run is kept in the replication files.\\
+\end{longtable}
+\par}
+
+Besides these deviations, several operational details left open by the plan were fixed on 18 and 19 December 2026, before the official analysis. Those that affect the results reported here are: the value of $E$ and $M$ for an income group is the mean of country values, with the ratio of group means reported as information; composite groups are means over the countries of the union; the null rule is evaluated on the point estimate in each of the four income groups, with the interval reported alongside; in H1c the country wage is the employment-weighted mean hourly wage; the variance decomposition activates one layer at a time and reports the non-additive remainder; and the specification curve varies one axis at a time and adds the core grid described in Appendix~B.
+
+Two points of presentation complete this log. First, the plan describes the measured costs as placing a ``today'' point on the viability curve. Because measured costs differ by task class (US\$0.019 to US\$0.311 per achieved human hour, and infinite in one class), $R$ at measured costs is not a point on a curve that imposes one cost on every task; it is reported in Table~\ref{tab:REM}, and the measured class costs locate today's range on the cost axis of Figure~\ref{fig:curve}. No estimand changes. Second, the first official run, before the wage correction, gave the same outcome for each of the six confirmatory hypotheses as the corrected run (for example, H1a 0.864, 95\% interval 0.594 to 0.977, refuted; H1b 0.039, indeterminate); only the verdict of the null rule differed, which was not met ($M = 0.786$ in low-income countries).
+
+\printbibliography
+
+\end{document}

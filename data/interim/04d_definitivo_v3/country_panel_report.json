@@ -1,0 +1,3620 @@
+{
+ "excluidos": {
+  "MHL": "sin IPC en ningún año",
+  "PSE": "sin tipo de cambio en ningún año",
+  "SWZ": "sin IPC en el año del ingreso ni en otro año de la ventana",
+  "PRI": "sin IPC en ningún año"
+ },
+ "avisos": [
+  "MLI: ingreso de mujeres y hombres de distinto año u origen",
+  "THA 63: informal > empleo"
+ ],
+ "estrictos_sin_asalariados": {},
+ "asalariados_de_otro_anio": {},
+ "cobertura_asalariados": {
+  "AGO": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 35,
+    "subgrupos_con_asalariados": 34,
+    "frac_empleo_sin_dato": 0.0006725058089135224,
+    "subgrupos_sin_dato": [
+     "62"
+    ]
+   }
+  },
+  "ALB": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.12950617516863588,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.10212136552029615,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.16320150158194355,
+    "subgrupos_sin_dato": [
+     "12",
+     "63",
+     "72",
+     "95"
+    ]
+   }
+  },
+  "AUT": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "BEL": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.004651770306031552,
+    "subgrupos_sin_dato": [
+     "61"
+    ]
+   }
+  },
+  "BFA": {
+   "grupo": "bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0024007513880643233,
+    "subgrupos_sin_dato": [
+     "25",
+     "62",
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.003798358296244987,
+    "subgrupos_sin_dato": [
+     "25",
+     "53",
+     "62",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 33,
+    "subgrupos_con_asalariados": 27,
+    "frac_empleo_sin_dato": 0.006746235018284302,
+    "subgrupos_sin_dato": [
+     "53",
+     "62",
+     "71",
+     "72",
+     "92",
+     "95"
+    ]
+   }
+  },
+  "BGD": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.0005266072674460974,
+    "subgrupos_sin_dato": [
+     "14",
+     "94",
+     "95"
+    ]
+   }
+  },
+  "BGR": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "BHS": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0026315188601698787,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 34,
+    "subgrupos_con_asalariados": 33,
+    "frac_empleo_sin_dato": 0.004399639714543061,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 30,
+    "subgrupos_con_asalariados": 27,
+    "frac_empleo_sin_dato": 0.009497123301829374,
+    "subgrupos_sin_dato": [
+     "25",
+     "61",
+     "73"
+    ]
+   }
+  },
+  "BIH": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.06813787280329447,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.03853020992544995,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.1130852127625388,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "BOL": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.003122674141674542,
+    "subgrupos_sin_dato": [
+     "74",
+     "83",
+     "95"
+    ]
+   }
+  },
+  "BRA": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "BWA": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.1719646876348412,
+    "subgrupos_sin_dato": [
+     "61",
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 35,
+    "subgrupos_con_asalariados": 33,
+    "frac_empleo_sin_dato": 0.21799442491598722,
+    "subgrupos_sin_dato": [
+     "61",
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 34,
+    "subgrupos_con_asalariados": 32,
+    "frac_empleo_sin_dato": 0.12454845751154209,
+    "subgrupos_sin_dato": [
+     "61",
+     "63"
+    ]
+   }
+  },
+  "CHE": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "CHL": {
+   "grupo": "alto",
+   "anio_empleo": 2022,
+   "anio_asal": 2022,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0005099389711813549,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0007359646676665437,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.00019308359251702026,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "COL": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "CRI": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 34,
+    "frac_empleo_sin_dato": 0.0029435992286712437,
+    "subgrupos_sin_dato": [
+     "62",
+     "72",
+     "74",
+     "96"
+    ]
+   }
+  },
+  "CYP": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.0007334036178467103,
+    "subgrupos_sin_dato": [
+     "62"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.0014264063475082464,
+    "subgrupos_sin_dato": [
+     "62"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 33,
+    "subgrupos_con_asalariados": 32,
+    "frac_empleo_sin_dato": 0.0005448796330857778,
+    "subgrupos_sin_dato": [
+     "71"
+    ]
+   }
+  },
+  "CZE": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0008213676648696558,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0011598682761246606,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "DEU": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 4.471687298929338e-05,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "DNK": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "DOM": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.0039670997647353375,
+    "subgrupos_sin_dato": [
+     "35",
+     "95"
+    ]
+   }
+  },
+  "ECU": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.03530197836065946,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.03213369003992987,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.03983896862063093,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "ESP": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0006468903887368952,
+    "subgrupos_sin_dato": [
+     "62"
+    ]
+   }
+  },
+  "EST": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "ETH": {
+   "grupo": "bajo",
+   "anio_empleo": 2021,
+   "anio_asal": 2021,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.00021692124352888878,
+    "subgrupos_sin_dato": [
+     "74"
+    ]
+   }
+  },
+  "FIN": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 34,
+    "frac_empleo_sin_dato": 0.004226939322146856,
+    "subgrupos_sin_dato": [
+     "14",
+     "74",
+     "92",
+     "95"
+    ]
+   }
+  },
+  "FJI": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 31,
+    "subgrupos_con_asalariados": 28,
+    "frac_empleo_sin_dato": 0.07179037111334001,
+    "subgrupos_sin_dato": [
+     "34",
+     "62",
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 29,
+    "subgrupos_con_asalariados": 26,
+    "frac_empleo_sin_dato": 0.08469161130037077,
+    "subgrupos_sin_dato": [
+     "43",
+     "62",
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 28,
+    "subgrupos_con_asalariados": 26,
+    "frac_empleo_sin_dato": 0.048146369483130405,
+    "subgrupos_sin_dato": [
+     "63",
+     "81"
+    ]
+   }
+  },
+  "FRA": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "GBR": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "GHA": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.012794349523095614,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.015090957259346807,
+    "subgrupos_sin_dato": [
+     "63",
+     "82"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 33,
+    "frac_empleo_sin_dato": 0.015164445484098598,
+    "subgrupos_sin_dato": [
+     "34",
+     "62",
+     "63",
+     "72"
+    ]
+   }
+  },
+  "GIN": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2019,
+   "anio_asal": 2019,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.004775073571105008,
+    "subgrupos_sin_dato": [
+     "14",
+     "35",
+     "53",
+     "94"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 35,
+    "subgrupos_con_asalariados": 32,
+    "frac_empleo_sin_dato": 0.020172564040734874,
+    "subgrupos_sin_dato": [
+     "35",
+     "73",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 24,
+    "subgrupos_con_asalariados": 14,
+    "frac_empleo_sin_dato": 0.10334813220451122,
+    "subgrupos_sin_dato": [
+     "26",
+     "53",
+     "61",
+     "72",
+     "83",
+     "92",
+     "93",
+     "94",
+     "95",
+     "96"
+    ]
+   }
+  },
+  "GNQ": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2023,
+   "anio_asal": 2023,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.30522116813776407,
+    "subgrupos_sin_dato": [
+     "61",
+     "63",
+     "73",
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 34,
+    "frac_empleo_sin_dato": 0.19385793009960514,
+    "subgrupos_sin_dato": [
+     "61",
+     "63",
+     "73",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 32,
+    "subgrupos_con_asalariados": 28,
+    "frac_empleo_sin_dato": 0.421437243891334,
+    "subgrupos_sin_dato": [
+     "61",
+     "63",
+     "94",
+     "95"
+    ]
+   }
+  },
+  "GRC": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.00020171166757917183,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0007469027227079723,
+    "subgrupos_sin_dato": [
+     "71"
+    ]
+   }
+  },
+  "GTM": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.03350574927547403,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.047088175570815814,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.01206464830412019,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "GUY": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.005778943808703052,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.010091628413738903,
+    "subgrupos_sin_dato": [
+     "63",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 34,
+    "subgrupos_con_asalariados": 31,
+    "frac_empleo_sin_dato": 0.015199841932934402,
+    "subgrupos_sin_dato": [
+     "63",
+     "73",
+     "95"
+    ]
+   }
+  },
+  "HND": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 31,
+    "frac_empleo_sin_dato": 0.03808443253315083,
+    "subgrupos_sin_dato": [
+     "61",
+     "71",
+     "73",
+     "74",
+     "83"
+    ]
+   }
+  },
+  "HRV": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "HUN": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.00016701481590852428,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "IDN": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "IND": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.035824205614317955,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.018637779205776785,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0736785645206476,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "IRL": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.0010755396101556354,
+    "subgrupos_sin_dato": [
+     "83"
+    ]
+   }
+  },
+  "IRQ": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2021,
+   "anio_asal": 2021,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0011195147455978181,
+    "subgrupos_sin_dato": [
+     "14"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0012745894034742712,
+    "subgrupos_sin_dato": [
+     "14"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 27,
+    "subgrupos_con_asalariados": 27,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "ISL": {
+   "grupo": "alto",
+   "anio_empleo": 2023,
+   "anio_asal": 2023,
+   "T": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 34,
+    "subgrupos_con_asalariados": 32,
+    "frac_empleo_sin_dato": 0.0047467560488524485,
+    "subgrupos_sin_dato": [
+     "73",
+     "83"
+    ]
+   }
+  },
+  "ITA": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0015059377847697528,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   }
+  },
+  "JOR": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2023,
+   "anio_asal": 2023,
+   "T": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 6.754531255503944e-05,
+    "subgrupos_sin_dato": [
+     "62"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 8.148634599891089e-05,
+    "subgrupos_sin_dato": [
+     "62"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 28,
+    "subgrupos_con_asalariados": 27,
+    "frac_empleo_sin_dato": 0.00047762892266020205,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   }
+  },
+  "KHM": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0008090477507973115,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.09736180867876909,
+    "subgrupos_sin_dato": [
+     "63",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 34,
+    "frac_empleo_sin_dato": 0.12760327828786375,
+    "subgrupos_sin_dato": [
+     "14",
+     "35",
+     "62",
+     "63",
+     "95"
+    ]
+   }
+  },
+  "KIR": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2023,
+   "anio_asal": 2023,
+   "T": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.04616432358807219,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 34,
+    "subgrupos_con_asalariados": 30,
+    "frac_empleo_sin_dato": 0.094468939625442,
+    "subgrupos_sin_dato": [
+     "63",
+     "73",
+     "81",
+     "94"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 29,
+    "subgrupos_con_asalariados": 22,
+    "frac_empleo_sin_dato": 0.12986869078619315,
+    "subgrupos_sin_dato": [
+     "61",
+     "62",
+     "63",
+     "73",
+     "81",
+     "93",
+     "96"
+    ]
+   }
+  },
+  "LBN": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2019,
+   "anio_asal": 2019,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 33,
+    "subgrupos_con_asalariados": 33,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "LKA": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.0077344768878026505,
+    "subgrupos_sin_dato": [
+     "62",
+     "74",
+     "95"
+    ]
+   }
+  },
+  "LSO": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.3290672760319917,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.37139213137310084,
+    "subgrupos_sin_dato": [
+     "63",
+     "94"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 33,
+    "subgrupos_con_asalariados": 30,
+    "frac_empleo_sin_dato": 0.28754762724548766,
+    "subgrupos_sin_dato": [
+     "61",
+     "63",
+     "83"
+    ]
+   }
+  },
+  "LTU": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.00027772463294061016,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.00036691881616554946,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "LUX": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 29,
+    "subgrupos_con_asalariados": 28,
+    "frac_empleo_sin_dato": 0.0028614813565041334,
+    "subgrupos_sin_dato": [
+     "11"
+    ]
+   }
+  },
+  "LVA": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.003857538191347651,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.004768847293420496,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 35,
+    "subgrupos_con_asalariados": 33,
+    "frac_empleo_sin_dato": 0.005959312127683488,
+    "subgrupos_sin_dato": [
+     "63",
+     "74"
+    ]
+   }
+  },
+  "MDG": {
+   "grupo": "bajo",
+   "anio_empleo": 2022,
+   "anio_asal": 2022,
+   "T": {
+    "subgrupos_con_empleo": 28,
+    "subgrupos_con_asalariados": 27,
+    "frac_empleo_sin_dato": 0.2421524512057176,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 28,
+    "subgrupos_con_asalariados": 27,
+    "frac_empleo_sin_dato": 0.20648696305518285,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 25,
+    "subgrupos_con_asalariados": 24,
+    "frac_empleo_sin_dato": 0.2819118043498106,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "MDV": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 34,
+    "frac_empleo_sin_dato": 0.002449586952110575,
+    "subgrupos_sin_dato": [
+     "62",
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 34,
+    "subgrupos_con_asalariados": 33,
+    "frac_empleo_sin_dato": 0.0012995566366969561,
+    "subgrupos_sin_dato": [
+     "62"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 27,
+    "subgrupos_con_asalariados": 26,
+    "frac_empleo_sin_dato": 0.003847417069394266,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "MEX": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "MLI": {
+   "grupo": "bajo",
+   "anio_empleo": 2022,
+   "anio_asal": 2022,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0011175466703403588,
+    "subgrupos_sin_dato": [
+     "53",
+     "94"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 23,
+    "subgrupos_con_asalariados": 19,
+    "frac_empleo_sin_dato": 0.00687342469800565,
+    "subgrupos_sin_dato": [
+     "53",
+     "62",
+     "94",
+     "95"
+    ]
+   }
+  },
+  "MMR": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2020,
+   "anio_asal": 2020,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.00019589389154243283,
+    "subgrupos_sin_dato": [
+     "35"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.0017025975276382646,
+    "subgrupos_sin_dato": [
+     "13",
+     "35",
+     "53"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 34,
+    "frac_empleo_sin_dato": 0.03623936805547266,
+    "subgrupos_sin_dato": [
+     "26",
+     "63"
+    ]
+   }
+  },
+  "MNG": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.012823493576113235,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.013933843740362824,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 35,
+    "subgrupos_con_asalariados": 34,
+    "frac_empleo_sin_dato": 0.011484496908522292,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "MOZ": {
+   "grupo": "bajo",
+   "anio_empleo": 2022,
+   "anio_asal": 2022,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.7101996668045059,
+    "subgrupos_sin_dato": [
+     "63",
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.5960709142058785,
+    "subgrupos_sin_dato": [
+     "63",
+     "94",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 35,
+    "subgrupos_con_asalariados": 29,
+    "frac_empleo_sin_dato": 0.8186632123074823,
+    "subgrupos_sin_dato": [
+     "14",
+     "62",
+     "63",
+     "71",
+     "72",
+     "95"
+    ]
+   }
+  },
+  "MUS": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0015312450833677878,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.002112687192624571,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.002540187061980564,
+    "subgrupos_sin_dato": [
+     "62",
+     "95"
+    ]
+   }
+  },
+  "NGA": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.09602651826469615,
+    "subgrupos_sin_dato": [
+     "62",
+     "63",
+     "82",
+     "94",
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 34,
+    "frac_empleo_sin_dato": 0.08276964284983045,
+    "subgrupos_sin_dato": [
+     "62",
+     "63",
+     "82",
+     "94",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 35,
+    "subgrupos_con_asalariados": 28,
+    "frac_empleo_sin_dato": 0.1339605629192302,
+    "subgrupos_sin_dato": [
+     "14",
+     "31",
+     "62",
+     "63",
+     "73",
+     "94",
+     "95"
+    ]
+   }
+  },
+  "NLD": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 8.692069333363436e-05,
+    "subgrupos_sin_dato": [
+     "62"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.00016500030000054546,
+    "subgrupos_sin_dato": [
+     "62"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "NOR": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.0006318473468759779,
+    "subgrupos_sin_dato": [
+     "73"
+    ]
+   }
+  },
+  "PAK": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.02851835603654857,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.013561651064745403,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 31,
+    "frac_empleo_sin_dato": 0.5789367116619312,
+    "subgrupos_sin_dato": [
+     "14",
+     "61",
+     "62",
+     "63",
+     "94",
+     "95"
+    ]
+   }
+  },
+  "PAN": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.07987280409297386,
+    "subgrupos_sin_dato": [
+     "62",
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.1024922447047225,
+    "subgrupos_sin_dato": [
+     "62",
+     "63",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 32,
+    "frac_empleo_sin_dato": 0.09031037029877123,
+    "subgrupos_sin_dato": [
+     "61",
+     "62",
+     "63",
+     "71",
+     "73",
+     "81"
+    ]
+   }
+  },
+  "PER": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.11267167058888602,
+    "subgrupos_sin_dato": [
+     "61"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.13677881418661347,
+    "subgrupos_sin_dato": [
+     "61"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.08335190873859613,
+    "subgrupos_sin_dato": [
+     "61"
+    ]
+   }
+  },
+  "PHL": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0007073126471138196,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0009106441645368659,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.00041368769889052725,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "POL": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.005395361199536279,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.00464689288524805,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.006328834763662376,
+    "subgrupos_sin_dato": [
+     "62",
+     "63"
+    ]
+   }
+  },
+  "PRT": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0007674739944985417,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   }
+  },
+  "ROU": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "RWA": {
+   "grupo": "bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.24966734024617288,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.1864364661844302,
+    "subgrupos_sin_dato": [
+     "53",
+     "63",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 32,
+    "frac_empleo_sin_dato": 0.3170000322835045,
+    "subgrupos_sin_dato": [
+     "44",
+     "63",
+     "72",
+     "83",
+     "95"
+    ]
+   }
+  },
+  "SLV": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 9.309469276230774e-05,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.00016465210555567116,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0014066677132253832,
+    "subgrupos_sin_dato": [
+     "62",
+     "71"
+    ]
+   }
+  },
+  "SRB": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.07423844823624733,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "SVK": {
+   "grupo": "alto",
+   "anio_empleo": 2023,
+   "anio_asal": 2023,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "SVN": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 37,
+    "subgrupos_con_asalariados": 37,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "SWE": {
+   "grupo": "alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "THA": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.008562604508192458,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0074085106364386285,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "TON": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.1543050536339127,
+    "subgrupos_sin_dato": [
+     "14",
+     "62",
+     "63",
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 35,
+    "subgrupos_con_asalariados": 31,
+    "frac_empleo_sin_dato": 0.2017932598165516,
+    "subgrupos_sin_dato": [
+     "62",
+     "63",
+     "73",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 33,
+    "subgrupos_con_asalariados": 29,
+    "frac_empleo_sin_dato": 0.1038806758183738,
+    "subgrupos_sin_dato": [
+     "14",
+     "62",
+     "63",
+     "95"
+    ]
+   }
+  },
+  "TUN": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2021,
+   "anio_asal": 2021,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0005808346951924595,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   }
+  },
+  "TUR": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "TZA": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 28,
+    "subgrupos_con_asalariados": 28,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 28,
+    "subgrupos_con_asalariados": 28,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 26,
+    "subgrupos_con_asalariados": 22,
+    "frac_empleo_sin_dato": 0.015797521845753604,
+    "subgrupos_sin_dato": [
+     "13",
+     "62",
+     "72",
+     "73"
+    ]
+   }
+  },
+  "UGA": {
+   "grupo": "bajo",
+   "anio_empleo": 2021,
+   "anio_asal": 2021,
+   "T": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0012989316435129711,
+    "subgrupos_sin_dato": [
+     "95"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.002784852713707318,
+    "subgrupos_sin_dato": [
+     "94",
+     "95"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 31,
+    "subgrupos_con_asalariados": 25,
+    "frac_empleo_sin_dato": 0.014496920149366111,
+    "subgrupos_sin_dato": [
+     "14",
+     "53",
+     "62",
+     "71",
+     "73",
+     "95"
+    ]
+   }
+  },
+  "URY": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "USA": {
+   "grupo": "alto",
+   "anio_empleo": 2025,
+   "anio_asal": 2025,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   }
+  },
+  "VNM": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 40,
+    "subgrupos_con_asalariados": 40,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 39,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "F": {
+    "subgrupos_con_empleo": 39,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.05781458417545168,
+    "subgrupos_sin_dato": [
+     "63"
+    ]
+   }
+  },
+  "WSM": {
+   "grupo": "medio_alto",
+   "anio_empleo": 2022,
+   "anio_asal": 2022,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 38,
+    "frac_empleo_sin_dato": 0.0,
+    "subgrupos_sin_dato": []
+   },
+   "M": {
+    "subgrupos_con_empleo": 34,
+    "subgrupos_con_asalariados": 32,
+    "frac_empleo_sin_dato": 0.23234327341644706,
+    "subgrupos_sin_dato": [
+     "63",
+     "94"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 31,
+    "subgrupos_con_asalariados": 25,
+    "frac_empleo_sin_dato": 0.23381393563949343,
+    "subgrupos_sin_dato": [
+     "61",
+     "63",
+     "73",
+     "81",
+     "83",
+     "94"
+    ]
+   }
+  },
+  "ZMB": {
+   "grupo": "medio_bajo",
+   "anio_empleo": 2024,
+   "anio_asal": 2024,
+   "T": {
+    "subgrupos_con_empleo": 38,
+    "subgrupos_con_asalariados": 36,
+    "frac_empleo_sin_dato": 0.0008252624323308662,
+    "subgrupos_sin_dato": [
+     "11",
+     "82"
+    ]
+   },
+   "M": {
+    "subgrupos_con_empleo": 36,
+    "subgrupos_con_asalariados": 35,
+    "frac_empleo_sin_dato": 0.00081772131085664,
+    "subgrupos_sin_dato": [
+     "11"
+    ]
+   },
+   "F": {
+    "subgrupos_con_empleo": 29,
+    "subgrupos_con_asalariados": 26,
+    "frac_empleo_sin_dato": 0.004255353247946831,
+    "subgrupos_sin_dato": [
+     "71",
+     "73",
+     "81"
+    ]
+   }
+  }
+ },
+ "residuo_asalariados": {
+  "AGO": {
+   "T": 2.6398068064814595e-07,
+   "M": -3.9451248912136805e-07,
+   "F": 0.0023839499849206414
+  },
+  "ALB": {
+   "T": 6.145194178830415e-05,
+   "M": 0.0003499758516662954,
+   "F": 0.0032673885963760974
+  },
+  "AUT": {
+   "T": 1.65625765690125e-05,
+   "M": 3.150195105539044e-05,
+   "F": 5.515781829956712e-05
+  },
+  "BEL": {
+   "T": -4.6428725619662714e-07,
+   "M": 0.0,
+   "F": 0.00141055532456269
+  },
+  "BFA": {
+   "T": 0.00219618146161471,
+   "M": 0.005557074107101934,
+   "F": 0.030855119089459038
+  },
+  "BGD": {
+   "T": -3.8478572550459944e-08,
+   "M": -9.167353587358207e-08,
+   "F": 0.0015605988594297182
+  },
+  "BGR": {
+   "T": 0.0,
+   "M": 2.220446049250313e-16,
+   "F": 0.0012248294383441216
+  },
+  "BHS": {
+   "T": 0.0006311411696710012,
+   "M": 0.008318561837899585,
+   "F": 0.01567056317671245
+  },
+  "BIH": {
+   "T": 1.8396573088219625e-06,
+   "M": 0.0004535637797784542,
+   "F": 0.0009493948794389029
+  },
+  "BOL": {
+   "T": 9.907684028187536e-05,
+   "M": 8.649813780459148e-05,
+   "F": 0.0009408302145353931
+  },
+  "BRA": {
+   "T": 2.220446049250313e-16,
+   "M": 2.647553176693407e-08,
+   "F": 0.0
+  },
+  "BWA": {
+   "T": 0.0016143229287310934,
+   "M": 0.008863982531617798,
+   "F": 0.007110707161163687
+  },
+  "CHE": {
+   "T": -2.453996161833061e-07,
+   "M": 0.0,
+   "F": 0.0001938586002492304
+  },
+  "CHL": {
+   "T": 2.1935519059379516e-05,
+   "M": 3.8451236168191016e-05,
+   "F": 0.00016735581606319716
+  },
+  "COL": {
+   "T": 2.028776380169628e-05,
+   "M": 3.121110264547866e-05,
+   "F": 6.116244290588213e-06
+  },
+  "CRI": {
+   "T": 6.167680737245718e-07,
+   "M": 0.0,
+   "F": 0.0022409741003623918
+  },
+  "CYP": {
+   "T": 0.0005767722638653217,
+   "M": 0.0011430364426915363,
+   "F": 0.0011273068037374046
+  },
+  "CZE": {
+   "T": 0.00015274286286182104,
+   "M": 0.000886132417836305,
+   "F": 0.0005370698392731521
+  },
+  "DEU": {
+   "T": 4.0454453524407796e-05,
+   "M": 1.5133255934163259e-05,
+   "F": 0.0001305257776429425
+  },
+  "DNK": {
+   "T": 3.531815477852973e-07,
+   "M": 0.0,
+   "F": 0.0005640294439503979
+  },
+  "DOM": {
+   "T": -3.290160937030606e-07,
+   "M": 0.0,
+   "F": 0.000418260463137865
+  },
+  "ECU": {
+   "T": 4.818040671650259e-06,
+   "M": 7.673621160164679e-06,
+   "F": 0.00010392974631945329
+  },
+  "ESP": {
+   "T": 2.220446049250313e-16,
+   "M": -3.141191862177095e-07,
+   "F": 0.0004332900080743496
+  },
+  "EST": {
+   "T": 0.0005297568286947163,
+   "M": 0.0011190773600723292,
+   "F": 0.0003976167463939362
+  },
+  "ETH": {
+   "T": 1.8937428469811834e-07,
+   "M": -2.935742757781412e-07,
+   "F": 0.00047325470653680757
+  },
+  "FIN": {
+   "T": 0.00044153705405980403,
+   "M": 0.0009014436367723588,
+   "F": 0.003719190405054751
+  },
+  "FJI": {
+   "T": 0.0007386839899414799,
+   "M": 0.0026925915984430393,
+   "F": 0.0032233757535163887
+  },
+  "FRA": {
+   "T": 3.935362136164855e-08,
+   "M": 2.3701615625704164e-07,
+   "F": 7.841134241903802e-08
+  },
+  "GBR": {
+   "T": 0.0,
+   "M": 2.0450861049070568e-07,
+   "F": 0.0
+  },
+  "GHA": {
+   "T": 0.0006057249246536056,
+   "M": 0.0014369272217999995,
+   "F": 0.005001881686542919
+  },
+  "GIN": {
+   "T": 0.005738434563683059,
+   "M": 0.015555474990634588,
+   "F": 0.16304363099838415
+  },
+  "GNQ": {
+   "T": 0.0015051232078420185,
+   "M": 0.0026128236896015844,
+   "F": 0.012053208984740937
+  },
+  "GRC": {
+   "T": 3.2128803095776703e-07,
+   "M": 0.00020442759662719912,
+   "F": 0.0004064458650071545
+  },
+  "GTM": {
+   "T": -2.220446049250313e-16,
+   "M": 3.1529399757701526e-07,
+   "F": 1.6632665659765955e-05
+  },
+  "GUY": {
+   "T": 0.002105369273240565,
+   "M": 0.003554121710262148,
+   "F": 0.012340103955468695
+  },
+  "HND": {
+   "T": 0.00020335198855736536,
+   "M": 0.0009740268901399229,
+   "F": 0.007443648518454915
+  },
+  "HRV": {
+   "T": 4.4404579000234534e-05,
+   "M": 8.530551561103383e-05,
+   "F": 0.00047842931792796417
+  },
+  "HUN": {
+   "T": 0.0,
+   "M": 8.548373987138369e-05,
+   "F": 0.0
+  },
+  "IDN": {
+   "T": -2.9725818251336023e-08,
+   "M": 1.1102230246251565e-16,
+   "F": 8.888968294762378e-08
+  },
+  "IND": {
+   "T": 9.705834409401426e-06,
+   "M": 6.1607595155388495e-06,
+   "F": 1.9354823100892204e-05
+  },
+  "IRL": {
+   "T": 0.0002835062371372432,
+   "M": 0.0005700783098695483,
+   "F": 0.002681786195118274
+  },
+  "IRQ": {
+   "T": 0.00037085025433003516,
+   "M": 0.0004254155694305428,
+   "F": 0.01075076455394719
+  },
+  "ISL": {
+   "T": 0.0008537473222191005,
+   "M": 0.0002911120480235674,
+   "F": 0.007042330650019468
+  },
+  "ITA": {
+   "T": 2.12231810681196e-07,
+   "M": -9.70723561533049e-08,
+   "F": 7.243391166156243e-05
+  },
+  "JOR": {
+   "T": 0.00012761126081139995,
+   "M": 0.00014580392449692336,
+   "F": 0.00031869882960600115
+  },
+  "KHM": {
+   "T": 0.0002997834044143888,
+   "M": 0.0010855078647044047,
+   "F": 0.002537187371167926
+  },
+  "KIR": {
+   "T": 0.006019317810648017,
+   "M": 0.015424365800188022,
+   "F": 0.04088231897447758
+  },
+  "LBN": {
+   "T": 0.0,
+   "M": -4.1949769344906684e-06,
+   "F": 0.00025975350120999163
+  },
+  "LKA": {
+   "T": 5.3585098761188554e-05,
+   "M": -6.414384641217907e-07,
+   "F": 0.0024302454632594284
+  },
+  "LSO": {
+   "T": 0.0005983631388278843,
+   "M": 0.0015556083406689236,
+   "F": 0.006063362134303474
+  },
+  "LTU": {
+   "T": 7.039192055446897e-05,
+   "M": 0.00013686820378577824,
+   "F": 0.001648115852044052
+  },
+  "LUX": {
+   "T": 0.0019673448464569976,
+   "M": 0.003747260103164285,
+   "F": 0.007276141297970051
+  },
+  "LVA": {
+   "T": 0.00018826587784137594,
+   "M": 0.0033983892274256355,
+   "F": 0.007746977079047146
+  },
+  "MDG": {
+   "T": 0.0006312171082651918,
+   "M": 0.0008624633587759334,
+   "F": 0.002308800324524407
+  },
+  "MDV": {
+   "T": 0.0004968889562936285,
+   "M": 0.0008289411154790427,
+   "F": 0.0066454582995579825
+  },
+  "MEX": {
+   "T": 2.4385478525346116e-08,
+   "M": -4.1334555778149706e-08,
+   "F": 1.4153878469036485e-05
+  },
+  "MLI": {
+   "T": 0.002474534746699786,
+   "M": 0.0011001991217990392,
+   "F": 0.0343676820539075
+  },
+  "MMR": {
+   "T": 0.000882874658648225,
+   "M": 0.001398622879440703,
+   "F": 0.0028969145069041025
+  },
+  "MNG": {
+   "T": 0.0006115305891197798,
+   "M": 0.0010369330483096517,
+   "F": 0.0013791253561684647
+  },
+  "MOZ": {
+   "T": 0.00157631534567082,
+   "M": 0.0025837283554103196,
+   "F": 0.015743903708399842
+  },
+  "MUS": {
+   "T": 5.755448683275599e-05,
+   "M": 0.0007373436874003048,
+   "F": 0.0018924223005447605
+  },
+  "NGA": {
+   "T": 0.0027818240723034293,
+   "M": 0.007152661282198491,
+   "F": 0.009038239459146724
+  },
+  "NLD": {
+   "T": 7.082253117018933e-05,
+   "M": 9.659112998838815e-05,
+   "F": 0.00022843431171959416
+  },
+  "NOR": {
+   "T": 7.061891138238074e-05,
+   "M": 0.0009392545797356489,
+   "F": 0.0022908045308536185
+  },
+  "PAK": {
+   "T": 2.220446049250313e-16,
+   "M": 9.498118574591263e-05,
+   "F": 0.002209458478513282
+  },
+  "PAN": {
+   "T": 0.00035695280738445856,
+   "M": 0.0006995915046171808,
+   "F": 0.0023701941267207927
+  },
+  "PER": {
+   "T": 2.807473857657783e-05,
+   "M": 4.1775383523345866e-05,
+   "F": 9.431598009035369e-06
+  },
+  "PHL": {
+   "T": 0.0,
+   "M": -1.0494551028195076e-07,
+   "F": -2.520631579017163e-07
+  },
+  "POL": {
+   "T": 3.620175496621414e-05,
+   "M": 7.0758934056947e-05,
+   "F": 7.352082459077813e-05
+  },
+  "PRT": {
+   "T": -4.4701627821552847e-07,
+   "M": 4.5675698867597703e-07,
+   "F": 4.726971442536865e-05
+  },
+  "ROU": {
+   "T": -1.492064973795948e-07,
+   "M": 5.1017695621879966e-05,
+   "F": 0.0003683775571091674
+  },
+  "RWA": {
+   "T": 0.00011187109372734483,
+   "M": 0.0006842951059167213,
+   "F": 0.0016422739636741124
+  },
+  "SLV": {
+   "T": 2.0174671269246325e-05,
+   "M": 3.396006635814075e-05,
+   "F": 0.0008050175898992595
+  },
+  "SRB": {
+   "T": 9.798661884097282e-05,
+   "M": 0.00019082214258880903,
+   "F": 0.00025823631919807966
+  },
+  "SVK": {
+   "T": 4.516397685838669e-07,
+   "M": -1.8349701269571028e-06,
+   "F": 0.00041006281699818015
+  },
+  "SVN": {
+   "T": 7.58021028670619e-05,
+   "M": 7.558881463420875e-05,
+   "F": 0.00033113070096701946
+  },
+  "SWE": {
+   "T": 2.220446049250313e-16,
+   "M": -8.343046031811241e-07,
+   "F": -2.220446049250313e-16
+  },
+  "THA": {
+   "T": -1.5279600629192203e-07,
+   "M": 2.0350410703473543e-05,
+   "F": 2.381471595669371e-05
+  },
+  "TON": {
+   "T": 0.006710370102720464,
+   "M": 0.018280467445742965,
+   "F": 0.025155531512036866
+  },
+  "TUN": {
+   "T": 1.1441857059590888e-06,
+   "M": -1.0741584686169148e-06,
+   "F": 0.00041216560687284964
+  },
+  "TUR": {
+   "T": -4.282104160147071e-08,
+   "M": -1.2950871641770334e-07,
+   "F": 5.05687147489553e-07
+  },
+  "TZA": {
+   "T": 0.0004886759253999173,
+   "M": 0.0007552095504753664,
+   "F": 0.011202872354329485
+  },
+  "UGA": {
+   "T": 0.0024837826931548568,
+   "M": 0.005519759258385326,
+   "F": 0.02962935654766241
+  },
+  "URY": {
+   "T": 8.851800737841309e-06,
+   "M": 1.66016686186099e-05,
+   "F": 5.688664560143941e-05
+  },
+  "USA": {
+   "T": -6.509984329383656e-09,
+   "M": -4.9551094782884775e-08,
+   "F": -1.3720159453001202e-08
+  },
+  "VNM": {
+   "T": 0.0,
+   "M": 2.803654165484115e-05,
+   "F": 4.1042736830920745e-05
+  },
+  "WSM": {
+   "T": 0.0007625649913345356,
+   "M": 0.01661264181523492,
+   "F": 0.04181786763435291
+  },
+  "ZMB": {
+   "T": 0.0039056059304362067,
+   "M": 0.009173231123403847,
+   "F": 0.023171115301526157
+  }
+ },
+ "ingreso_anio_sustituido": {
+  "MMR": {
+   "conjunto": "estricto",
+   "T": [
+    [
+     2020,
+     "horario"
+    ],
+    [
+     2019,
+     "horario"
+    ]
+   ],
+   "M": [
+    [
+     2020,
+     "horario"
+    ],
+    [
+     2019,
+     "horario"
+    ]
+   ],
+   "F": [
+    [
+     2020,
+     "horario"
+    ],
+    [
+     2019,
+     "horario"
+    ]
+   ]
+  },
+  "USA": {
+   "conjunto": "estricto",
+   "T": [
+    [
+     2025,
+     "horario"
+    ],
+    [
+     2024,
+     "horario"
+    ]
+   ],
+   "M": [
+    [
+     2025,
+     "horario"
+    ],
+    [
+     2024,
+     "horario"
+    ]
+   ],
+   "F": [
+    [
+     2025,
+     "horario"
+    ],
+    [
+     2024,
+     "horario"
+    ]
+   ]
+  }
+ },
+ "un_digito": {
+  "sin_asalariados": {},
+  "asalariados_de_otro_anio": {}
+ },
+ "conversion_moneda": {
+  "regla": "implícito = mediana(CUR_TYPE_LCU / CUR_TYPE_USD); si difiere de PA.NUS.FCRF nacional en más de 20% y coincide con EMU (± 1%), la serie está en euros y se multiplica por FCRF(país, año) / FCRF(EMU, año); en PPA solo si el factor PPA de WDI está en moneda nacional (comparado con el implícito de ILOSTAT, ± 20%)",
+  "decision": "autor principal, 21 dic 2026, 12:42 PM (UTC-5), docs/decisions.md",
+  "series_revisadas": 368,
+  "series_en_moneda_nacional": 341,
+  "max_diferencia_en_moneda_nacional": {
+   "iso3": "MDG",
+   "conjunto": "estricto",
+   "sexo": "T",
+   "anio": 2022,
+   "origen": "horario",
+   "uso": "principal",
+   "fuente": "BX:220",
+   "implicito": 3410.0,
+   "tipo_nacional": 4096.11618374534,
+   "tipo_emu": 0.94962375315694,
+   "factor": 1.0,
+   "factor_ppa": 1.0,
+   "estado": "nacional",
+   "diferencia": 0.16750408264005356
+  },
+  "paises_en_euros": {
+   "principal": [
+    "BGR",
+    "CZE",
+    "DNK",
+    "NOR",
+    "POL",
+    "ROU",
+    "SRB"
+   ],
+   "alternativa": [
+    "HUN",
+    "SWE"
+   ]
+  },
+  "ppa_wdi_ya_en_euros": [
+   "BGR"
+  ],
+  "series_en_euros": [
+   {
+    "iso3": "BGR",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:3058",
+    "implicito": 0.9238729452612162,
+    "tipo_nacional": 1.80784166666666,
+    "tipo_emu": 0.923889546117606,
+    "factor": 1.9567725105924423,
+    "factor_ppa": 1.0,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.3899853148972683,
+    "ppa_wdi": 0.387533240879461,
+    "ppa_wdi_en": "euros"
+   },
+   {
+    "iso3": "BGR",
+    "conjunto": "estricto",
+    "sexo": "M",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:3058",
+    "implicito": 0.9238729449639881,
+    "tipo_nacional": 1.80784166666666,
+    "tipo_emu": 0.923889546117606,
+    "factor": 1.9567725105924423,
+    "factor_ppa": 1.0,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.38998538173647573,
+    "ppa_wdi": 0.387533240879461,
+    "ppa_wdi_en": "euros"
+   },
+   {
+    "iso3": "BGR",
+    "conjunto": "estricto",
+    "sexo": "F",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:3058",
+    "implicito": 0.9238727932582887,
+    "tipo_nacional": 1.80784166666666,
+    "tipo_emu": 0.923889546117606,
+    "factor": 1.9567725105924423,
+    "factor_ppa": 1.0,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.38998540585121244,
+    "ppa_wdi": 0.387533240879461,
+    "ppa_wdi_en": "euros"
+   },
+   {
+    "iso3": "CZE",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:301",
+    "implicito": 0.9238729477386696,
+    "tipo_nacional": 23.2168333333333,
+    "tipo_emu": 0.923889546117606,
+    "factor": 25.129446946223947,
+    "factor_ppa": 25.129446946223947,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.5700926866271423,
+    "ppa_wdi": 12.823227,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "CZE",
+    "conjunto": "estricto",
+    "sexo": "M",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:301",
+    "implicito": 0.9238728836374267,
+    "tipo_nacional": 23.2168333333333,
+    "tipo_emu": 0.923889546117606,
+    "factor": 25.129446946223947,
+    "factor_ppa": 25.129446946223947,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.5700927292842005,
+    "ppa_wdi": 12.823227,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "CZE",
+    "conjunto": "estricto",
+    "sexo": "F",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:301",
+    "implicito": 0.9238727533858021,
+    "tipo_nacional": 23.2168333333333,
+    "tipo_emu": 0.923889546117606,
+    "factor": 25.129446946223947,
+    "factor_ppa": 25.129446946223947,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.5700926972500664,
+    "ppa_wdi": 12.823227,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "DNK",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:3070",
+    "implicito": 0.9238728575373104,
+    "tipo_nacional": 6.89448141666666,
+    "tipo_emu": 0.923889546117606,
+    "factor": 7.462452027559831,
+    "factor_ppa": 7.462452027559831,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.9064431729721181,
+    "ppa_wdi": 6.050211,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "DNK",
+    "conjunto": "estricto",
+    "sexo": "M",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:3070",
+    "implicito": 0.9238728693433379,
+    "tipo_nacional": 6.89448141666666,
+    "tipo_emu": 0.923889546117606,
+    "factor": 7.462452027559831,
+    "factor_ppa": 7.462452027559831,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.9064432228918605,
+    "ppa_wdi": 6.050211,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "DNK",
+    "conjunto": "estricto",
+    "sexo": "F",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:3070",
+    "implicito": 0.9238729112112569,
+    "tipo_nacional": 6.89448141666666,
+    "tipo_emu": 0.923889546117606,
+    "factor": 7.462452027559831,
+    "factor_ppa": 7.462452027559831,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.9064432390074205,
+    "ppa_wdi": 6.050211,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "HUN",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2022,
+    "origen": "mensual/horas",
+    "uso": "alternativa",
+    "fuente": "BB:3062",
+    "implicito": 0.9496676059540178,
+    "tipo_nacional": 372.595833333333,
+    "tipo_emu": 0.94962375315694,
+    "factor": 392.3615348654361,
+    "factor_ppa": 392.3615348654361,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.4483637080955369,
+    "ppa_wdi": 155.230128,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "NOR",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:3054",
+    "implicito": 0.9238728519257084,
+    "tipo_nacional": 10.7458333333333,
+    "tipo_emu": 0.923889546117606,
+    "factor": 11.631080120442682,
+    "factor_ppa": 11.631080120442682,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.8202080235261803,
+    "ppa_wdi": 9.142143,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "NOR",
+    "conjunto": "estricto",
+    "sexo": "M",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:3054",
+    "implicito": 0.9238728782140628,
+    "tipo_nacional": 10.7458333333333,
+    "tipo_emu": 0.923889546117606,
+    "factor": 11.631080120442682,
+    "factor_ppa": 11.631080120442682,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.8202079818139459,
+    "ppa_wdi": 9.142143,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "NOR",
+    "conjunto": "estricto",
+    "sexo": "F",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:3054",
+    "implicito": 0.9238729459576994,
+    "tipo_nacional": 10.7458333333333,
+    "tipo_emu": 0.923889546117606,
+    "factor": 11.631080120442682,
+    "factor_ppa": 11.631080120442682,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.8202079880176562,
+    "ppa_wdi": 9.142143,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "POL",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2025,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:13355",
+    "implicito": 0.884955754855051,
+    "tipo_nacional": 3.76054166666666,
+    "tipo_emu": 0.88496895841236,
+    "factor": 4.249348670277764,
+    "factor_ppa": 4.249348670277764,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.4855161025552711,
+    "ppa_wdi": 1.969559,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "POL",
+    "conjunto": "estricto",
+    "sexo": "M",
+    "anio": 2025,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:13355",
+    "implicito": 0.8849557075308557,
+    "tipo_nacional": 3.76054166666666,
+    "tipo_emu": 0.88496895841236,
+    "factor": 4.249348670277764,
+    "factor_ppa": 4.249348670277764,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.4855160925993073,
+    "ppa_wdi": 1.969559,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "POL",
+    "conjunto": "estricto",
+    "sexo": "F",
+    "anio": 2025,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:13355",
+    "implicito": 0.8849558025161074,
+    "tipo_nacional": 3.76054166666666,
+    "tipo_emu": 0.88496895841236,
+    "factor": 4.249348670277764,
+    "factor_ppa": 4.249348670277764,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.48551605995717345,
+    "ppa_wdi": 1.969559,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "ROU",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:439",
+    "implicito": 0.923872842473992,
+    "tipo_nacional": 4.598375,
+    "tipo_emu": 0.923889546117606,
+    "factor": 4.977191287988285,
+    "factor_ppa": 4.977191287988285,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.4131876047009355,
+    "ppa_wdi": 1.88147960473981,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "ROU",
+    "conjunto": "estricto",
+    "sexo": "M",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:439",
+    "implicito": 0.9238727989802968,
+    "tipo_nacional": 4.598375,
+    "tipo_emu": 0.923889546117606,
+    "factor": 4.977191287988285,
+    "factor_ppa": 4.977191287988285,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.4131876079591321,
+    "ppa_wdi": 1.88147960473981,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "ROU",
+    "conjunto": "estricto",
+    "sexo": "F",
+    "anio": 2024,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:439",
+    "implicito": 0.9238727919466129,
+    "tipo_nacional": 4.598375,
+    "tipo_emu": 0.923889546117606,
+    "factor": 4.977191287988285,
+    "factor_ppa": 4.977191287988285,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.41318762017912164,
+    "ppa_wdi": 1.88147960473981,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "SRB",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2025,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:6644",
+    "implicito": 0.8849558642416264,
+    "tipo_nacional": 103.9754,
+    "tipo_emu": 0.88496895841236,
+    "factor": 117.49044868933316,
+    "factor_ppa": 117.49044868933316,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.45049534862697727,
+    "ppa_wdi": 46.7970682889855,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "SRB",
+    "conjunto": "estricto",
+    "sexo": "M",
+    "anio": 2025,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:6644",
+    "implicito": 0.88495577228225,
+    "tipo_nacional": 103.9754,
+    "tipo_emu": 0.88496895841236,
+    "factor": 117.49044868933316,
+    "factor_ppa": 117.49044868933316,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.45049528027927055,
+    "ppa_wdi": 46.7970682889855,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "SRB",
+    "conjunto": "estricto",
+    "sexo": "F",
+    "anio": 2025,
+    "origen": "mensual/horas",
+    "uso": "principal",
+    "fuente": "BB:6644",
+    "implicito": 0.8849558163064729,
+    "tipo_nacional": 103.9754,
+    "tipo_emu": 0.88496895841236,
+    "factor": 117.49044868933316,
+    "factor_ppa": 117.49044868933316,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.45049536729781303,
+    "ppa_wdi": 46.7970682889855,
+    "ppa_wdi_en": "moneda nacional"
+   },
+   {
+    "iso3": "SWE",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2022,
+    "origen": "mensual/horas",
+    "uso": "alternativa",
+    "fuente": "BB:3063",
+    "implicito": 0.9496675578492453,
+    "tipo_nacional": 10.1142512775639,
+    "tipo_emu": 0.94962375315694,
+    "factor": 10.65079853356655,
+    "factor_ppa": 10.65079853356655,
+    "estado": "euros",
+    "ppa_implicita_ilostat": 0.812619879191694,
+    "ppa_wdi": 8.338151,
+    "ppa_wdi_en": "moneda nacional"
+   }
+  ],
+  "series_sin_comprobar": [
+   {
+    "iso3": "TZA",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2025,
+    "origen": "horario",
+    "uso": "principal",
+    "fuente": "BA:1743",
+    "implicito": null,
+    "tipo_nacional": null,
+    "tipo_emu": 0.88496895841236,
+    "factor": 1.0,
+    "factor_ppa": 1.0,
+    "estado": "sin_comprobar",
+    "motivo": "sin serie CUR_TYPE_USD; sin tipo de cambio nacional ese año"
+   },
+   {
+    "iso3": "TZA",
+    "conjunto": "estricto",
+    "sexo": "M",
+    "anio": 2025,
+    "origen": "horario",
+    "uso": "principal",
+    "fuente": "BA:1743",
+    "implicito": null,
+    "tipo_nacional": null,
+    "tipo_emu": 0.88496895841236,
+    "factor": 1.0,
+    "factor_ppa": 1.0,
+    "estado": "sin_comprobar",
+    "motivo": "sin serie CUR_TYPE_USD; sin tipo de cambio nacional ese año"
+   },
+   {
+    "iso3": "TZA",
+    "conjunto": "estricto",
+    "sexo": "F",
+    "anio": 2025,
+    "origen": "horario",
+    "uso": "principal",
+    "fuente": "BA:1743",
+    "implicito": null,
+    "tipo_nacional": null,
+    "tipo_emu": 0.88496895841236,
+    "factor": 1.0,
+    "factor_ppa": 1.0,
+    "estado": "sin_comprobar",
+    "motivo": "sin serie CUR_TYPE_USD; sin tipo de cambio nacional ese año"
+   },
+   {
+    "iso3": "TZA",
+    "conjunto": "estricto",
+    "sexo": "T",
+    "anio": 2025,
+    "origen": "mensual/horas",
+    "uso": "alternativa",
+    "fuente": "BA:1743",
+    "implicito": null,
+    "tipo_nacional": null,
+    "tipo_emu": 0.88496895841236,
+    "factor": 1.0,
+    "factor_ppa": 1.0,
+    "estado": "sin_comprobar",
+    "motivo": "sin serie CUR_TYPE_USD; sin tipo de cambio nacional ese año"
+   }
+  ]
+ },
+ "paises_por_conjunto": {
+  "estricto": 88,
+  "solo_anyyear": 7,
+  "un_digito": 5
+ },
+ "estrictos_por_grupo": {
+  "alto": 37,
+  "medio_alto": 27,
+  "medio_bajo": 17,
+  "bajo": 7
+ },
+ "estrictos_por_origen": {
+  "horario": 66,
+  "mensual/horas": 22
+ },
+ "banderas": {
+  "f_tstar": 2,
+  "f_lbn": 1,
+  "f_inflacion50": 1,
+  "f_h2a": 46,
+  "f_h3c": 85,
+  "f_ingreso_anio": 2
+ },
+ "residuo_asalariados_resumen": {
+  "T": {
+   "paises": 88,
+   "mas_de_1pct": 0,
+   "mas_de_2pct": 0,
+   "mas_de_5pct": 0,
+   "maximo": 0.006710370102720464,
+   "pais_maximo": "TON"
+  },
+  "M": {
+   "paises": 88,
+   "mas_de_1pct": 4,
+   "mas_de_2pct": 0,
+   "mas_de_5pct": 0,
+   "maximo": 0.018280467445742965,
+   "pais_maximo": "TON"
+  },
+  "F": {
+   "paises": 88,
+   "mas_de_1pct": 14,
+   "mas_de_2pct": 8,
+   "mas_de_5pct": 1,
+   "maximo": 0.16304363099838415,
+   "pais_maximo": "GIN"
+  }
+ },
+ "h2a_por_grupo": {
+  "medio_alto": 21,
+  "medio_bajo": 15,
+  "bajo": 6,
+  "alto": 4
+ },
+ "argumentos": {
+  "anio_asalariados": "empleo_cercano",
+  "out_dir": "data/interim/04d_definitivo_v3",
+  "autorizacion_pa1": "PA-1 autoriza 04c ahora; 04d solo después de aplicar las correcciones H3 y H6"
+ },
+ "entradas_sha256": {
+  "emp2": "785f1dfbfd8a0efbe618fb907e6b32f030551b448bd826121384349138ae3532",
+  "inf2": "c1eb18f3f5567986185186e721b3d812367aeb22ca18891807deb903dddaf47d",
+  "asal2": "26a00d70cbaf51d6845b6828d0b8c9c50a8357c1b857edc3bb2b9cc151fc8ab0",
+  "horas2": "2c18c4f1e20bf4008a5c1edbb148aa9578b84c8bcb439b6cead70d761d41f42a",
+  "emp1": "71da722ceae60ac9220606ffe53ec1549abdeaae81693702c17411215167e468",
+  "horas1": "a2cc85c6029958c18dcf49be04efc03e3941a88eb20a2e6c9916924d19a85ed8",
+  "ehra": "a416713a96fb7bf1c36348f4c84693ef7ea9077f0f815fee1f12baa01c8fa37a",
+  "emta": "bf82421d78e54460efea085ccd418e29b189c27ff4564bcd3da824507e7dde4b",
+  "asal1": "6e31f581da03a683e5b4984e39b2ee65e27f2df6bf3da47f35d372ed7a118177"
+ },
+ "sha256_script": "593731919101d036e960ed4607e5f16a0778d9158f702c7a5f0ef4480ab02fe0",
+ "salidas_sha256": {
+  "country_panel.parquet": "6e5f563e9c197c8e5c3f1963486661db573e097453545a731ccc86474cdf5c40"
+ },
+ "commit": "368431c88254fad1dbbc8e1b2b2c4154291fb24d"
+}

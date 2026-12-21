@@ -1,0 +1,613 @@
+salario,estimando,capa,varianza,fraccion_del_total,metodo
+W0,D[bajo],tareas y calificadores,0.0029802033053245684,0.9497095677776118,una_cada_vez
+W0,D[bajo],equivalencia SOC-ISCO,4.468490937894897e-06,0.0014239862729043438,una_cada_vez
+W0,D[bajo],κ por clase,1.2338289934012323e-32,3.93187672109824e-30,una_cada_vez
+W0,D[bajo],países,0.00019698688885863344,0.06277435258914815,una_cada_vez
+W0,D[bajo],resto no aditivo,-4.3643226038741004e-05,-0.013907906639664347,una_cada_vez
+W0,D[bajo],total,0.003138015459082356,1.0,una_cada_vez
+W0,R[bajo],tareas y calificadores,0.0009007776623773605,0.08428906257839323,una_cada_vez
+W0,R[bajo],equivalencia SOC-ISCO,2.504213090676777e-06,0.00023432838393505826,una_cada_vez
+W0,R[bajo],κ por clase,0.011608325050267584,1.086233459664137,una_cada_vez
+W0,R[bajo],países,0.0008339347142773216,0.0780343232896117,una_cada_vez
+W0,R[bajo],resto no aditivo,-0.002658773572808611,-0.24879117391607708,una_cada_vez
+W0,R[bajo],total,0.010686768067204332,1.0,una_cada_vez
+W0,E[bajo],tareas y calificadores,0.0007233643125938994,0.0492218774284382,una_cada_vez
+W0,E[bajo],equivalencia SOC-ISCO,1.2427888851098403e-06,8.45665193973212e-05,una_cada_vez
+W0,E[bajo],κ por clase,0.017247186920521466,1.173598013901287,una_cada_vez
+W0,E[bajo],países,2.4008209663314123e-05,0.0016336569730491008,una_cada_vez
+W0,E[bajo],resto no aditivo,-0.0032998103194176297,-0.22453811482217145,una_cada_vez
+W0,E[bajo],total,0.014695991912246157,1.0,una_cada_vez
+W0,M[bajo],tareas y calificadores,0.0003229827294897533,0.23278816113641262,una_cada_vez
+W0,M[bajo],equivalencia SOC-ISCO,1.937374370105107e-06,0.00139635273304572,una_cada_vez
+W0,M[bajo],κ por clase,0.0011727425049998703,0.8452482015267971,una_cada_vez
+W0,M[bajo],países,0.0009224178593689789,0.6648279851406201,una_cada_vez
+W0,M[bajo],resto no aditivo,-0.0010326270517274831,-0.7442607005368758,una_cada_vez
+W0,M[bajo],total,0.0013874534165012246,1.0,una_cada_vez
+W0,Dcub[bajo],tareas y calificadores,0.0029802033053245684,0.9497095677776118,una_cada_vez
+W0,Dcub[bajo],equivalencia SOC-ISCO,4.468490937894897e-06,0.0014239862729043438,una_cada_vez
+W0,Dcub[bajo],κ por clase,1.2338289934012323e-32,3.93187672109824e-30,una_cada_vez
+W0,Dcub[bajo],países,0.00019698688885863344,0.06277435258914815,una_cada_vez
+W0,Dcub[bajo],resto no aditivo,-4.3643226038741004e-05,-0.013907906639664347,una_cada_vez
+W0,Dcub[bajo],total,0.003138015459082356,1.0,una_cada_vez
+W0,V[bajo],tareas y calificadores,0.0028282132301717575,0.8971092587120606,una_cada_vez
+W0,V[bajo],equivalencia SOC-ISCO,3.677054747631809e-06,0.001166361794683813,una_cada_vez
+W0,V[bajo],κ por clase,0.0007246342309121951,0.22985398370813234,una_cada_vez
+W0,V[bajo],países,0.0002371373498129725,0.0752199692138272,una_cada_vez
+W0,V[bajo],resto no aditivo,-0.0006410768235147993,-0.20334957342870408,una_cada_vez
+W0,V[bajo],total,0.003152585042129758,1.0,una_cada_vez
+W0,D[medio_bajo],tareas y calificadores,0.002893577767601962,0.9499756035832839,una_cada_vez
+W0,D[medio_bajo],equivalencia SOC-ISCO,3.6336953897608123e-06,0.0011929598055996217,una_cada_vez
+W0,D[medio_bajo],κ por clase,3.084572483503081e-33,1.0126800943873278e-30,una_cada_vez
+W0,D[medio_bajo],países,9.571390928081047e-05,0.03142334025316623,una_cada_vez
+W0,D[medio_bajo],resto no aditivo,5.302418336601122e-05,0.017408096357950154,una_cada_vez
+W0,D[medio_bajo],total,0.0030459495556385448,1.0,una_cada_vez
+W0,R[medio_bajo],tareas y calificadores,0.0005613597341435198,0.04347622282546797,una_cada_vez
+W0,R[medio_bajo],equivalencia SOC-ISCO,9.54458855937241e-07,7.392098751397012e-05,una_cada_vez
+W0,R[medio_bajo],κ por clase,0.0147777338293759,1.144506828231366,una_cada_vez
+W0,R[medio_bajo],países,0.000143995934616733,0.011152205900393343,una_cada_vez
+W0,R[medio_bajo],resto no aditivo,-0.002572164827173099,-0.19920917794474113,una_cada_vez
+W0,R[medio_bajo],total,0.01291187912981899,1.0,una_cada_vez
+W0,E[medio_bajo],tareas y calificadores,0.0006455576844360244,0.04528260596569663,una_cada_vez
+W0,E[medio_bajo],equivalencia SOC-ISCO,1.0668448050515677e-06,7.483376636729992e-05,una_cada_vez
+W0,E[medio_bajo],κ por clase,0.01639801715384478,1.1502379528562092,una_cada_vez
+W0,E[medio_bajo],países,1.3354948201998884e-05,0.0009367820594556571,una_cada_vez
+W0,E[medio_bajo],resto no aditivo,-0.002801801108330103,-0.19653217464772887,una_cada_vez
+W0,E[medio_bajo],total,0.014256195522957755,1.0,una_cada_vez
+W0,M[medio_bajo],tareas y calificadores,6.430427267091622e-06,0.04420657506757247,una_cada_vez
+W0,M[medio_bajo],equivalencia SOC-ISCO,9.813531020300911e-08,0.0006746403896783273,una_cada_vez
+W0,M[medio_bajo],κ por clase,8.119639946190706e-05,0.5581922598516272,una_cada_vez
+W0,M[medio_bajo],países,0.00014292968996669912,0.9825835526097894,una_cada_vez
+W0,M[medio_bajo],resto no aditivo,-8.519151089482588e-05,-0.5856570279186675,una_cada_vez
+W0,M[medio_bajo],total,0.00014546314111107495,1.0,una_cada_vez
+W0,Dcub[medio_bajo],tareas y calificadores,0.002893577767601962,0.9499756035832839,una_cada_vez
+W0,Dcub[medio_bajo],equivalencia SOC-ISCO,3.6336953897608123e-06,0.0011929598055996217,una_cada_vez
+W0,Dcub[medio_bajo],κ por clase,3.084572483503081e-33,1.0126800943873278e-30,una_cada_vez
+W0,Dcub[medio_bajo],países,9.571390928081047e-05,0.03142334025316623,una_cada_vez
+W0,Dcub[medio_bajo],resto no aditivo,5.302418336601122e-05,0.017408096357950154,una_cada_vez
+W0,Dcub[medio_bajo],total,0.0030459495556385448,1.0,una_cada_vez
+W0,V[medio_bajo],tareas y calificadores,0.003006360277219559,0.8684546196045176,una_cada_vez
+W0,V[medio_bajo],equivalencia SOC-ISCO,3.3171899430671975e-06,0.000958244742651635,una_cada_vez
+W0,V[medio_bajo],κ por clase,0.0010697940037123624,0.30903400087778715,una_cada_vez
+W0,V[medio_bajo],países,6.252664083345897e-05,0.018062223111326783,una_cada_vez
+W0,V[medio_bajo],resto no aditivo,-0.0006802625076205624,-0.196509088336283,una_cada_vez
+W0,V[medio_bajo],total,0.003461735604087885,1.0,una_cada_vez
+W0,D[medio_alto],tareas y calificadores,0.0028863806476489115,0.996052789503787,una_cada_vez
+W0,D[medio_alto],equivalencia SOC-ISCO,3.2176552898256204e-06,0.0011103714022275637,una_cada_vez
+W0,D[medio_alto],κ por clase,0.0,0.0,una_cada_vez
+W0,D[medio_alto],países,3.3919076880959476e-05,0.011705036607764355,una_cada_vez
+W0,D[medio_alto],resto no aditivo,-2.5698430799085854e-05,-0.008868197513778764,una_cada_vez
+W0,D[medio_alto],total,0.0028978189490206107,1.0,una_cada_vez
+W0,R[medio_alto],tareas y calificadores,0.000680422254131358,0.047968085117800055,una_cada_vez
+W0,R[medio_alto],equivalencia SOC-ISCO,1.3442359365371249e-06,9.47653070291412e-05,una_cada_vez
+W0,R[medio_alto],κ por clase,0.016107203427199245,1.1355179821271024,una_cada_vez
+W0,R[medio_alto],países,1.0663695734925555e-05,0.0007517641605303524,una_cada_vez
+W0,R[medio_alto],resto no aditivo,-0.002614738542448874,-0.18433259671246205,una_cada_vez
+W0,R[medio_alto],total,0.014184895070553193,1.0,una_cada_vez
+W0,E[medio_alto],tareas y calificadores,0.000680422254131358,0.047968085117800055,una_cada_vez
+W0,E[medio_alto],equivalencia SOC-ISCO,1.3442359365371249e-06,9.47653070291412e-05,una_cada_vez
+W0,E[medio_alto],κ por clase,0.016107203427199245,1.1355179821271024,una_cada_vez
+W0,E[medio_alto],países,1.0663695734925555e-05,0.0007517641605303524,una_cada_vez
+W0,E[medio_alto],resto no aditivo,-0.002614738542448874,-0.18433259671246205,una_cada_vez
+W0,E[medio_alto],total,0.014184895070553193,1.0,una_cada_vez
+W0,M[medio_alto],tareas y calificadores,0.0,,una_cada_vez
+W0,M[medio_alto],equivalencia SOC-ISCO,0.0,,una_cada_vez
+W0,M[medio_alto],κ por clase,0.0,,una_cada_vez
+W0,M[medio_alto],países,0.0,,una_cada_vez
+W0,M[medio_alto],resto no aditivo,0.0,,una_cada_vez
+W0,M[medio_alto],total,0.0,,una_cada_vez
+W0,Dcub[medio_alto],tareas y calificadores,0.0028863806476489115,0.996052789503787,una_cada_vez
+W0,Dcub[medio_alto],equivalencia SOC-ISCO,3.2176552898256204e-06,0.0011103714022275637,una_cada_vez
+W0,Dcub[medio_alto],κ por clase,0.0,0.0,una_cada_vez
+W0,Dcub[medio_alto],países,3.3919076880959476e-05,0.011705036607764355,una_cada_vez
+W0,Dcub[medio_alto],resto no aditivo,-2.5698430799085854e-05,-0.008868197513778764,una_cada_vez
+W0,Dcub[medio_alto],total,0.0028978189490206107,1.0,una_cada_vez
+W0,V[medio_alto],tareas y calificadores,0.0032117275828953394,0.8310872099998755,una_cada_vez
+W0,V[medio_alto],equivalencia SOC-ISCO,3.2808572040550563e-06,0.0008489756337516137,una_cada_vez
+W0,V[medio_alto],κ por clase,0.001509040390223964,0.39048896125796556,una_cada_vez
+W0,V[medio_alto],países,2.3778867714391487e-05,0.006153172184016372,una_cada_vez
+W0,V[medio_alto],resto no aditivo,-0.0008833384552110906,-0.228578319075609,una_cada_vez
+W0,V[medio_alto],total,0.003864489242826659,1.0,una_cada_vez
+W0,D[alto],tareas y calificadores,0.003218155457221925,0.9873730623743052,una_cada_vez
+W0,D[alto],equivalencia SOC-ISCO,1.0575451204030488e-06,0.00032446896304778286,una_cada_vez
+W0,D[alto],κ por clase,0.0,0.0,una_cada_vez
+W0,D[alto],países,3.0257200727689358e-05,0.009283313170695128,una_cada_vez
+W0,D[alto],resto no aditivo,9.840365402781492e-06,0.0030191554919518637,una_cada_vez
+W0,D[alto],total,0.003259310568472799,1.0,una_cada_vez
+W0,R[alto],tareas y calificadores,0.0008238038190513144,0.06052627965069185,una_cada_vez
+W0,R[alto],equivalencia SOC-ISCO,6.637297878678715e-07,4.8765366005765997e-05,una_cada_vez
+W0,R[alto],κ por clase,0.014960439094466357,1.0991691218081263,una_cada_vez
+W0,R[alto],países,1.2029524219649104e-05,0.0008838297785772939,una_cada_vez
+W0,R[alto],resto no aditivo,-0.002186256247899601,-0.1606279966034012,una_cada_vez
+W0,R[alto],total,0.013610679919625588,1.0,una_cada_vez
+W0,E[alto],tareas y calificadores,0.0008238038190513144,0.06052627965069185,una_cada_vez
+W0,E[alto],equivalencia SOC-ISCO,6.637297878678715e-07,4.8765366005765997e-05,una_cada_vez
+W0,E[alto],κ por clase,0.014960439094466357,1.0991691218081263,una_cada_vez
+W0,E[alto],países,1.2029524219649104e-05,0.0008838297785772939,una_cada_vez
+W0,E[alto],resto no aditivo,-0.002186256247899601,-0.1606279966034012,una_cada_vez
+W0,E[alto],total,0.013610679919625588,1.0,una_cada_vez
+W0,M[alto],tareas y calificadores,0.0,,una_cada_vez
+W0,M[alto],equivalencia SOC-ISCO,0.0,,una_cada_vez
+W0,M[alto],κ por clase,0.0,,una_cada_vez
+W0,M[alto],países,0.0,,una_cada_vez
+W0,M[alto],resto no aditivo,0.0,,una_cada_vez
+W0,M[alto],total,0.0,,una_cada_vez
+W0,Dcub[alto],tareas y calificadores,0.0032190561607881455,0.9873505132104745,una_cada_vez
+W0,Dcub[alto],equivalencia SOC-ISCO,1.0576673100373449e-06,0.0003244082455261152,una_cada_vez
+W0,Dcub[alto],κ por clase,3.084572483503081e-33,9.461016125534165e-31,una_cada_vez
+W0,Dcub[alto],países,3.0344031946734652e-05,0.009307136632294143,una_cada_vez
+W0,Dcub[alto],resto no aditivo,9.839387708612812e-06,0.0030179419117053463,una_cada_vez
+W0,Dcub[alto],total,0.00326029724775353,1.0,una_cada_vez
+W0,V[alto],tareas y calificadores,0.0036147080907176624,0.7851085853438619,una_cada_vez
+W0,V[alto],equivalencia SOC-ISCO,1.0458820792406608e-06,0.0002271638481065023,una_cada_vez
+W0,V[alto],κ por clase,0.001980808208485999,0.43022824841526647,una_cada_vez
+W0,V[alto],países,1.6325041718624934e-05,0.0035457719095774846,una_cada_vez
+W0,V[alto],resto no aditivo,-0.0010088004021517813,-0.21910976951681227,una_cada_vez
+W0,V[alto],total,0.004604086820849746,1.0,una_cada_vez
+W0,D[bajo+medio_bajo],tareas y calificadores,0.0029101614561046164,0.968449296042264,una_cada_vez
+W0,D[bajo+medio_bajo],equivalencia SOC-ISCO,3.770841830008843e-06,0.0012548682163658986,una_cada_vez
+W0,D[bajo+medio_bajo],κ por clase,3.084572483503081e-33,1.0264901433470532e-30,una_cada_vez
+W0,D[bajo+medio_bajo],países,6.365070709351945e-05,0.021181808434719125,una_cada_vez
+W0,D[bajo+medio_bajo],resto no aditivo,2.7387382164551985e-05,0.009114027306651007,una_cada_vez
+W0,D[bajo+medio_bajo],total,0.0030049703871926963,1.0,una_cada_vez
+W0,R[bajo+medio_bajo],tareas y calificadores,0.0006008720536330921,0.049500475016906124,una_cada_vez
+W0,R[bajo+medio_bajo],equivalencia SOC-ISCO,1.1221391667807302e-06,9.244301087871772e-05,una_cada_vez
+W0,R[bajo+medio_bajo],κ por clase,0.01386287410226716,1.1420382242986014,una_cada_vez
+W0,R[bajo+medio_bajo],países,0.0001380994717545278,0.011376780481135785,una_cada_vez
+W0,R[bajo+medio_bajo],resto no aditivo,-0.0024642548872406377,-0.2030079228075221,una_cada_vez
+W0,R[bajo+medio_bajo],total,0.012138712879580923,1.0,una_cada_vez
+W0,E[bajo+medio_bajo],tareas y calificadores,0.0006649621126422338,0.046354606215051934,una_cada_vez
+W0,E[bajo+medio_bajo],equivalencia SOC-ISCO,1.094940706606908e-06,7.632847694422206e-05,una_cada_vez
+W0,E[bajo+medio_bajo],κ por clase,0.016615365801834873,1.158259582343276,una_cada_vez
+W0,E[bajo+medio_bajo],países,8.839029331200493e-06,0.0006161700286096413,una_cada_vez
+W0,E[bajo+medio_bajo],resto no aditivo,-0.002945147840027312,-0.20530668706388178,una_cada_vez
+W0,E[bajo+medio_bajo],total,0.014345114044487602,1.0,una_cada_vez
+W0,M[bajo+medio_bajo],tareas y calificadores,3.0030527752620558e-05,0.11275705230028713,una_cada_vez
+W0,M[bajo+medio_bajo],equivalencia SOC-ISCO,2.802632817200562e-07,0.0010523178871540417,una_cada_vez
+W0,M[bajo+medio_bajo],κ por clase,0.00023730918435440037,0.8910360927390825,una_cada_vez
+W0,M[bajo+medio_bajo],países,0.00014449207075830598,0.5425312573152951,una_cada_vez
+W0,M[bajo+medio_bajo],resto no aditivo,-0.00014578256040769611,-0.5473767202418187,una_cada_vez
+W0,M[bajo+medio_bajo],total,0.00026632948573935086,1.0,una_cada_vez
+W0,Dcub[bajo+medio_bajo],tareas y calificadores,0.0029101614561046164,0.968449296042264,una_cada_vez
+W0,Dcub[bajo+medio_bajo],equivalencia SOC-ISCO,3.770841830008843e-06,0.0012548682163658986,una_cada_vez
+W0,Dcub[bajo+medio_bajo],κ por clase,3.084572483503081e-33,1.0264901433470532e-30,una_cada_vez
+W0,Dcub[bajo+medio_bajo],países,6.365070709351945e-05,0.021181808434719125,una_cada_vez
+W0,Dcub[bajo+medio_bajo],resto no aditivo,2.7387382164551985e-05,0.009114027306651007,una_cada_vez
+W0,Dcub[bajo+medio_bajo],total,0.0030049703871926963,1.0,una_cada_vez
+W0,V[bajo+medio_bajo],tareas y calificadores,0.002953945672824936,0.888422857785162,una_cada_vez
+W0,V[bajo+medio_bajo],equivalencia SOC-ISCO,3.3721737817704507e-06,0.001014208316594945,una_cada_vez
+W0,V[bajo+medio_bajo],κ por clase,0.000971009967792784,0.29203903729866215,una_cada_vez
+W0,V[bajo+medio_bajo],países,4.9499935202457286e-05,0.014887502602812326,una_cada_vez
+W0,V[bajo+medio_bajo],resto no aditivo,-0.0006528956556786526,-0.19636360600323122,una_cada_vez
+W0,V[bajo+medio_bajo],total,0.0033249320939232946,1.0,una_cada_vez
+W0,D[medio_alto+alto],tareas y calificadores,0.0030467146964212317,0.9964386170925341,una_cada_vez
+W0,D[medio_alto+alto],equivalencia SOC-ISCO,1.232321986456886e-06,0.0004030351832549971,una_cada_vez
+W0,D[medio_alto+alto],κ por clase,2.7761152351527725e-32,9.079381239912106e-30,una_cada_vez
+W0,D[medio_alto+alto],países,1.6157824170925308e-05,0.005284472481461109,una_cada_vez
+W0,D[medio_alto+alto],resto no aditivo,-6.500847551693754e-06,-0.0021261247572501585,una_cada_vez
+W0,D[medio_alto+alto],total,0.00305760399502692,1.0,una_cada_vez
+W0,R[medio_alto+alto],tareas y calificadores,0.0007582279406203613,0.05503886164443819,una_cada_vez
+W0,R[medio_alto+alto],equivalencia SOC-ISCO,7.903669582771413e-07,5.737179459432713e-05,una_cada_vez
+W0,R[medio_alto+alto],κ por clase,0.015376225557233432,1.1161418693774778,una_cada_vez
+W0,R[medio_alto+alto],países,5.943352627369806e-06,0.0004314208768068849,una_cada_vez
+W0,R[medio_alto+alto],resto no aditivo,-0.0023649586043067387,-0.17166952369331723,una_cada_vez
+W0,R[medio_alto+alto],total,0.0137762286131327,1.0,una_cada_vez
+W0,E[medio_alto+alto],tareas y calificadores,0.0007582279406203613,0.05503886164443819,una_cada_vez
+W0,E[medio_alto+alto],equivalencia SOC-ISCO,7.903669582771413e-07,5.737179459432713e-05,una_cada_vez
+W0,E[medio_alto+alto],κ por clase,0.015376225557233432,1.1161418693774778,una_cada_vez
+W0,E[medio_alto+alto],países,5.943352627369806e-06,0.0004314208768068849,una_cada_vez
+W0,E[medio_alto+alto],resto no aditivo,-0.0023649586043067387,-0.17166952369331723,una_cada_vez
+W0,E[medio_alto+alto],total,0.0137762286131327,1.0,una_cada_vez
+W0,M[medio_alto+alto],tareas y calificadores,0.0,,una_cada_vez
+W0,M[medio_alto+alto],equivalencia SOC-ISCO,0.0,,una_cada_vez
+W0,M[medio_alto+alto],κ por clase,0.0,,una_cada_vez
+W0,M[medio_alto+alto],países,0.0,,una_cada_vez
+W0,M[medio_alto+alto],resto no aditivo,0.0,,una_cada_vez
+W0,M[medio_alto+alto],total,0.0,,una_cada_vez
+W0,Dcub[medio_alto+alto],tareas y calificadores,0.0030471298429750925,0.9964259694449704,una_cada_vez
+W0,Dcub[medio_alto+alto],equivalencia SOC-ISCO,1.2323754376546997e-06,0.00040299263683043893,una_cada_vez
+W0,Dcub[medio_alto+alto],κ por clase,3.084572483503081e-33,1.008669891203898e-30,una_cada_vez
+W0,Dcub[medio_alto+alto],países,1.620649781581944e-05,0.005299601963029208,una_cada_vez
+W0,Dcub[medio_alto+alto],resto no aditivo,-6.509275372758912e-06,-0.0021285640448300835,una_cada_vez
+W0,Dcub[medio_alto+alto],total,0.0030580594408558077,1.0,una_cada_vez
+W0,V[medio_alto+alto],tareas y calificadores,0.003420038327412956,0.806175789617129,una_cada_vez
+W0,V[medio_alto+alto],equivalencia SOC-ISCO,1.260766821823965e-06,0.0002971895607017526,una_cada_vez
+W0,V[medio_alto+alto],κ por clase,0.0017666736755770466,0.4164425684905924,una_cada_vez
+W0,V[medio_alto+alto],países,9.706370753287671e-06,0.0022879980740646982,una_cada_vez
+W0,V[medio_alto+alto],resto no aditivo,-0.0009553806599357098,-0.2252035457424877,una_cada_vez
+W0,V[medio_alto+alto],total,0.004242298480629404,1.0,una_cada_vez
+W0,H1a,tareas y calificadores,0.0006008720536330921,0.049500475016906124,una_cada_vez
+W0,H1a,equivalencia SOC-ISCO,1.1221391667807302e-06,9.244301087871772e-05,una_cada_vez
+W0,H1a,κ por clase,0.01386287410226716,1.1420382242986014,una_cada_vez
+W0,H1a,países,0.0001380994717545278,0.011376780481135785,una_cada_vez
+W0,H1a,resto no aditivo,-0.0024642548872406377,-0.2030079228075221,una_cada_vez
+W0,H1a,total,0.012138712879580923,1.0,una_cada_vez
+W0,H1b,tareas y calificadores,6.798944431232204e-05,0.12379688122823178,una_cada_vez
+W0,H1b,equivalencia SOC-ISCO,7.90263116630872e-07,0.001438930854313127,una_cada_vez
+W0,H1b,κ por clase,0.0003688303810819485,0.6715755856220501,una_cada_vez
+W0,H1b,países,0.00015007949719543457,0.27326850332454816,una_cada_vez
+W0,H1b,resto no aditivo,-3.848799324475546e-05,-0.0700799010291433,una_cada_vez
+W0,H1b,total,0.0005492015924615806,1.0,una_cada_vez
+W0,H1b_E,tareas y calificadores,3.168322145517788e-05,0.05909934957682227,una_cada_vez
+W0,H1b_E,equivalencia SOC-ISCO,6.87730391884034e-07,0.0012828373182335322,una_cada_vez
+W0,H1b_E,κ por clase,0.0004926354585773649,0.9189228191833304,una_cada_vez
+W0,H1b_E,países,2.1622083664244638e-05,0.04033210710155413,una_cada_vez
+W0,H1b_E,resto no aditivo,-1.052747636099945e-05,-0.019637113179940213,una_cada_vez
+W0,H1b_E,total,0.000536101017727672,1.0,una_cada_vez
+W0,H1b_M,tareas y calificadores,3.0030527752620565e-05,0.11275705230028717,una_cada_vez
+W0,H1b_M,equivalencia SOC-ISCO,2.802632817200562e-07,0.001052317887154042,una_cada_vez
+W0,H1b_M,κ por clase,0.00023730918435440034,0.8910360927390826,una_cada_vez
+W0,H1b_M,países,0.00014449207075830598,0.5425312573152952,una_cada_vez
+W0,H1b_M,resto no aditivo,-0.00014578256040769611,-0.5473767202418189,una_cada_vez
+W0,H1b_M,total,0.0002663294857393508,1.0,una_cada_vez
+W0,H1c_pendiente,tareas y calificadores,8.474289592989812e-06,0.11613821153268972,una_cada_vez
+W0,H1c_pendiente,equivalencia SOC-ISCO,7.426338701695852e-08,0.0010177628290687919,una_cada_vez
+W0,H1c_pendiente,κ por clase,5.4234297157164966e-05,0.7432687078308051,una_cada_vez
+W0,H1c_pendiente,países,1.7752008133880727e-05,0.2432872340695269,una_cada_vez
+W0,H1c_pendiente,resto no aditivo,-7.567576605925974e-06,-0.10371191626209053,una_cada_vez
+W0,H1c_pendiente,total,7.296728166512649e-05,1.0,una_cada_vez
+W0,H2a,tareas y calificadores,0.0008093344331009159,0.9314510101482931,una_cada_vez
+W0,H2a,equivalencia SOC-ISCO,2.3064218213915245e-05,0.02654426708538827,una_cada_vez
+W0,H2a,κ por clase,7.711431208757702e-34,8.874971946474453e-31,una_cada_vez
+W0,H2a,países,3.505467815440864e-05,0.04034390981271384,una_cada_vez
+W0,H2a,resto no aditivo,1.4430744028914606e-06,0.0016608129536047622,una_cada_vez
+W0,H2a,total,0.0008688964038721312,1.0,una_cada_vez
+W0,H3a,tareas y calificadores,6.651422493363629e-05,0.873511286980028,una_cada_vez
+W0,H3a,equivalencia SOC-ISCO,1.814927937879142e-06,0.023834902088607213,una_cada_vez
+W0,H3a,κ por clase,0.0,0.0,una_cada_vez
+W0,H3a,países,1.4882888953251407e-05,0.1954524990181639,una_cada_vez
+W0,H3a,resto no aditivo,-7.066231318305605e-06,-0.09279868808679903,una_cada_vez
+W0,H3a,total,7.614581050646123e-05,1.0,una_cada_vez
+W0,G[bajo+medio_bajo],tareas y calificadores,4.2359114862574834e-05,0.38869688917251255,una_cada_vez
+W0,G[bajo+medio_bajo],equivalencia SOC-ISCO,5.469408669255443e-06,0.05018854011114091,una_cada_vez
+W0,G[bajo+medio_bajo],κ por clase,7.530694539802443e-37,6.910336890716856e-33,una_cada_vez
+W0,G[bajo+medio_bajo],países,5.74458041738555e-05,0.5271357876771668,una_cada_vez
+W0,G[bajo+medio_bajo],resto no aditivo,3.7029140539592036e-06,0.03397878303917967,una_cada_vez
+W0,G[bajo+medio_bajo],total,0.00010897724175964499,1.0,una_cada_vez
+W0,G[bajo],tareas y calificadores,7.261148653122259e-05,0.5089549676294746,una_cada_vez
+W0,G[bajo],equivalencia SOC-ISCO,4.578810319707955e-06,0.03209420946156228,una_cada_vez
+W0,G[bajo],κ por clase,0.0,0.0,una_cada_vez
+W0,G[bajo],países,4.910559053214306e-05,0.3441953254732835,una_cada_vez
+W0,G[bajo],resto no aditivo,1.637191458262927e-05,0.1147554974356797,una_cada_vez
+W0,G[bajo],total,0.00014266780196570288,1.0,una_cada_vez
+W0,H3b,tareas y calificadores,8.817114945860785e-05,0.5614367425338942,una_cada_vez
+W0,H3b,equivalencia SOC-ISCO,2.095150001487996e-06,0.013341032743454457,una_cada_vez
+W0,H3b,κ por clase,0.0,0.0,una_cada_vez
+W0,H3b,países,7.175542823082254e-05,0.4569083439697024,una_cada_vez
+W0,H3b,resto no aditivo,-4.9761644442541e-06,-0.031686119247051,una_cada_vez
+W0,H3b,total,0.0001570455632466643,1.0,una_cada_vez
+W0,H3b_solo_bajo,tareas y calificadores,0.0001876430609612516,0.743036120015768,una_cada_vez
+W0,H3b_solo_bajo,equivalencia SOC-ISCO,1.8553668520529634e-06,0.007346952132911465,una_cada_vez
+W0,H3b_solo_bajo,κ por clase,4.819644505473564e-35,1.908501137668984e-31,una_cada_vez
+W0,H3b_solo_bajo,países,6.234340638311105e-05,0.24686978857714814,una_cada_vez
+W0,H3b_solo_bajo,resto no aditivo,6.937504226330656e-07,0.002747139274172361,una_cada_vez
+W0,H3b_solo_bajo,total,0.00025253558461904867,1.0,una_cada_vez
+W0,H3c,tareas y calificadores,3.40017848423434e-05,0.08897927382469584,una_cada_vez
+W0,H3c,equivalencia SOC-ISCO,3.245323310036633e-07,0.0008492686863126332,una_cada_vez
+W0,H3c,κ por clase,0.0002793257743425452,0.730967644103461,una_cada_vez
+W0,H3c,países,8.447415231139556e-06,0.02210604168127162,una_cada_vez
+W0,H3c,resto no aditivo,6.0032009737724526e-05,0.15709777170425898,una_cada_vez
+W0,H3c,total,0.0003821315164847563,1.0,una_cada_vez
+W0,H3c_E,tareas y calificadores,2.290182612102842e-05,0.049558983295871314,una_cada_vez
+W0,H3c_E,equivalencia SOC-ISCO,3.475783563019126e-07,0.0007521509360407007,una_cada_vez
+W0,H3c_E,κ por clase,0.00038064842104776895,0.8237137353420378,una_cada_vez
+W0,H3c_E,países,2.457336783664007e-06,0.005317615808029981,una_cada_vez
+W0,H3c_E,resto no aditivo,5.5757346826111045e-05,0.1206575146180201,una_cada_vez
+W0,H3c_E,total,0.0004621125091348744,1.0,una_cada_vez
+W0,H3c_salario_comun,tareas y calificadores,2.5585566980509973e-05,0.060049707345148,una_cada_vez
+W0,H3c_salario_comun,equivalencia SOC-ISCO,3.323997328947138e-07,0.0007801471312767084,una_cada_vez
+W0,H3c_salario_comun,κ por clase,0.0003429918202279181,0.8050069182424491,una_cada_vez
+W0,H3c_salario_comun,países,3.7402309343894793e-06,0.008778377793403933,una_cada_vez
+W0,H3c_salario_comun,resto no aditivo,5.342311572761546e-05,0.12538484948772233,una_cada_vez
+W0,H3c_salario_comun,total,0.0004260731336033277,1.0,una_cada_vez
+W0,H3c_M,tareas y calificadores,2.533387453011025e-06,0.10734381197512065,una_cada_vez
+W0,H3c_M,equivalencia SOC-ISCO,1.9864458819401616e-08,0.0008416899396746537,una_cada_vez
+W0,H3c_M,κ por clase,1.4395487246178285e-05,0.6099605784371446,una_cada_vez
+W0,H3c_M,países,6.916203012593313e-06,0.2930509483984362,una_cada_vez
+W0,H3c_M,resto no aditivo,-2.642575442893849e-07,-0.011197028750376203,una_cada_vez
+W0,H3c_M,total,2.3600684626312643e-05,1.0,una_cada_vez
+W2,D[bajo],tareas y calificadores,0.0029802033053245684,0.9497095677776118,una_cada_vez
+W2,D[bajo],equivalencia SOC-ISCO,4.468490937894897e-06,0.0014239862729043438,una_cada_vez
+W2,D[bajo],κ por clase,1.2338289934012323e-32,3.93187672109824e-30,una_cada_vez
+W2,D[bajo],países,0.00019698688885863344,0.06277435258914815,una_cada_vez
+W2,D[bajo],resto no aditivo,-4.3643226038741004e-05,-0.013907906639664347,una_cada_vez
+W2,D[bajo],total,0.003138015459082356,1.0,una_cada_vez
+W2,R[bajo],tareas y calificadores,0.0008931954801183813,0.08496045645635639,una_cada_vez
+W2,R[bajo],equivalencia SOC-ISCO,2.6128027801066805e-06,0.00024852892985853373,una_cada_vez
+W2,R[bajo],κ por clase,0.01142126046198752,1.0863864895832072,una_cada_vez
+W2,R[bajo],países,0.0007815244717752349,0.07433834735150753,una_cada_vez
+W2,R[bajo],resto no aditivo,-0.0025855202251430093,-0.24593382232092953,una_cada_vez
+W2,R[bajo],total,0.010513072991518234,1.0,una_cada_vez
+W2,E[bajo],tareas y calificadores,0.0007233643125938994,0.0492218774284382,una_cada_vez
+W2,E[bajo],equivalencia SOC-ISCO,1.2427888851098403e-06,8.45665193973212e-05,una_cada_vez
+W2,E[bajo],κ por clase,0.017247186920521466,1.173598013901287,una_cada_vez
+W2,E[bajo],países,2.4008209663314123e-05,0.0016336569730491008,una_cada_vez
+W2,E[bajo],resto no aditivo,-0.0032998103194176297,-0.22453811482217145,una_cada_vez
+W2,E[bajo],total,0.014695991912246157,1.0,una_cada_vez
+W2,M[bajo],tareas y calificadores,0.00033374583854946303,0.21822653723771013,una_cada_vez
+W2,M[bajo],equivalencia SOC-ISCO,1.9015880579002358e-06,0.0012433922140624647,una_cada_vez
+W2,M[bajo],κ por clase,0.0013419418116539373,0.8774560785672134,una_cada_vez
+W2,M[bajo],países,0.0008601543063259047,0.5624294720060975,una_cada_vez
+W2,M[bajo],resto no aditivo,-0.0010083885780740364,-0.6593554800250836,una_cada_vez
+W2,M[bajo],total,0.001529354966513169,1.0,una_cada_vez
+W2,Dcub[bajo],tareas y calificadores,0.0029802033053245684,0.9497095677776118,una_cada_vez
+W2,Dcub[bajo],equivalencia SOC-ISCO,4.468490937894897e-06,0.0014239862729043438,una_cada_vez
+W2,Dcub[bajo],κ por clase,1.2338289934012323e-32,3.93187672109824e-30,una_cada_vez
+W2,Dcub[bajo],países,0.00019698688885863344,0.06277435258914815,una_cada_vez
+W2,Dcub[bajo],resto no aditivo,-4.3643226038741004e-05,-0.013907906639664347,una_cada_vez
+W2,Dcub[bajo],total,0.003138015459082356,1.0,una_cada_vez
+W2,V[bajo],tareas y calificadores,0.002787086324201882,0.8905248056829601,una_cada_vez
+W2,V[bajo],equivalencia SOC-ISCO,3.7043720639451952e-06,0.0011836142941739863,una_cada_vez
+W2,V[bajo],κ por clase,0.0007144162048242322,0.2282689798494285,una_cada_vez
+W2,V[bajo],países,0.00023188229082829565,0.074090612188096,una_cada_vez
+W2,V[bajo],resto no aditivo,-0.0006073770194826716,-0.19406801201465873,una_cada_vez
+W2,V[bajo],total,0.0031297121724356836,1.0,una_cada_vez
+W2,D[medio_bajo],tareas y calificadores,0.002893577767601962,0.9499756035832839,una_cada_vez
+W2,D[medio_bajo],equivalencia SOC-ISCO,3.6336953897608123e-06,0.0011929598055996217,una_cada_vez
+W2,D[medio_bajo],κ por clase,3.084572483503081e-33,1.0126800943873278e-30,una_cada_vez
+W2,D[medio_bajo],países,9.571390928081047e-05,0.03142334025316623,una_cada_vez
+W2,D[medio_bajo],resto no aditivo,5.302418336601122e-05,0.017408096357950154,una_cada_vez
+W2,D[medio_bajo],total,0.0030459495556385448,1.0,una_cada_vez
+W2,R[medio_bajo],tareas y calificadores,0.0005445260070717004,0.04243823667767666,una_cada_vez
+W2,R[medio_bajo],equivalencia SOC-ISCO,9.941663734076287e-07,7.748145598875863e-05,una_cada_vez
+W2,R[medio_bajo],κ por clase,0.01465634348079321,1.1422583409966043,una_cada_vez
+W2,R[medio_bajo],países,0.00017348555792606155,0.013520788854545086,una_cada_vez
+W2,R[medio_bajo],resto no aditivo,-0.002544325830881161,-0.19829484798481478,una_cada_vez
+W2,R[medio_bajo],total,0.012831023381283219,1.0,una_cada_vez
+W2,E[medio_bajo],tareas y calificadores,0.0006455576844360244,0.04528260596569663,una_cada_vez
+W2,E[medio_bajo],equivalencia SOC-ISCO,1.0668448050515677e-06,7.483376636729992e-05,una_cada_vez
+W2,E[medio_bajo],κ por clase,0.01639801715384478,1.1502379528562092,una_cada_vez
+W2,E[medio_bajo],países,1.3354948201998884e-05,0.0009367820594556571,una_cada_vez
+W2,E[medio_bajo],resto no aditivo,-0.002801801108330103,-0.19653217464772887,una_cada_vez
+W2,E[medio_bajo],total,0.014256195522957755,1.0,una_cada_vez
+W2,M[medio_bajo],tareas y calificadores,9.113116206355459e-06,0.05937957601758675,una_cada_vez
+W2,M[medio_bajo],equivalencia SOC-ISCO,8.113898202844178e-08,0.0005286883478987579,una_cada_vez
+W2,M[medio_bajo],κ por clase,8.453071164003322e-05,0.5507883038021116,una_cada_vez
+W2,M[medio_bajo],países,0.0001752116435292173,1.1416504377343237,una_cada_vez
+W2,M[medio_bajo],resto no aditivo,-0.00011546437600459049,-0.7523470059019208,una_cada_vez
+W2,M[medio_bajo],total,0.0001534722343530439,1.0,una_cada_vez
+W2,Dcub[medio_bajo],tareas y calificadores,0.002893577767601962,0.9499756035832839,una_cada_vez
+W2,Dcub[medio_bajo],equivalencia SOC-ISCO,3.6336953897608123e-06,0.0011929598055996217,una_cada_vez
+W2,Dcub[medio_bajo],κ por clase,3.084572483503081e-33,1.0126800943873278e-30,una_cada_vez
+W2,Dcub[medio_bajo],países,9.571390928081047e-05,0.03142334025316623,una_cada_vez
+W2,Dcub[medio_bajo],resto no aditivo,5.302418336601122e-05,0.017408096357950154,una_cada_vez
+W2,Dcub[medio_bajo],total,0.0030459495556385448,1.0,una_cada_vez
+W2,V[medio_bajo],tareas y calificadores,0.0029844049959892416,0.8662218380497456,una_cada_vez
+W2,V[medio_bajo],equivalencia SOC-ISCO,3.3698389132664752e-06,0.0009780938114311367,una_cada_vez
+W2,V[medio_bajo],κ por clase,0.0010608234527015423,0.3079033985938013,una_cada_vez
+W2,V[medio_bajo],países,6.28641697420492e-05,0.01824628920492042,una_cada_vez
+W2,V[medio_bajo],resto no aditivo,-0.0006661498770162417,-0.1933496196598985,una_cada_vez
+W2,V[medio_bajo],total,0.0034453125803298582,1.0,una_cada_vez
+W2,D[medio_alto],tareas y calificadores,0.0028863806476489115,0.996052789503787,una_cada_vez
+W2,D[medio_alto],equivalencia SOC-ISCO,3.2176552898256204e-06,0.0011103714022275637,una_cada_vez
+W2,D[medio_alto],κ por clase,0.0,0.0,una_cada_vez
+W2,D[medio_alto],países,3.3919076880959476e-05,0.011705036607764355,una_cada_vez
+W2,D[medio_alto],resto no aditivo,-2.5698430799085854e-05,-0.008868197513778764,una_cada_vez
+W2,D[medio_alto],total,0.0028978189490206107,1.0,una_cada_vez
+W2,R[medio_alto],tareas y calificadores,0.000680422254131358,0.04796811095942284,una_cada_vez
+W2,R[medio_alto],equivalencia SOC-ISCO,1.3442359365371249e-06,9.47653580816131e-05,una_cada_vez
+W2,R[medio_alto],κ por clase,0.016107192285656362,1.1355178084077842,una_cada_vez
+W2,R[medio_alto],países,1.0663695734925555e-05,0.0007517645655247526,una_cada_vez
+W2,R[medio_alto],resto no aditivo,-0.002614735042664242,-0.1843324492908136,una_cada_vez
+W2,R[medio_alto],total,0.014184887428794942,1.0,una_cada_vez
+W2,E[medio_alto],tareas y calificadores,0.000680422254131358,0.047968085117800055,una_cada_vez
+W2,E[medio_alto],equivalencia SOC-ISCO,1.3442359365371249e-06,9.47653070291412e-05,una_cada_vez
+W2,E[medio_alto],κ por clase,0.016107203427199245,1.1355179821271024,una_cada_vez
+W2,E[medio_alto],países,1.0663695734925555e-05,0.0007517641605303524,una_cada_vez
+W2,E[medio_alto],resto no aditivo,-0.002614738542448874,-0.18433259671246205,una_cada_vez
+W2,E[medio_alto],total,0.014184895070553193,1.0,una_cada_vez
+W2,M[medio_alto],tareas y calificadores,0.0,0.0,una_cada_vez
+W2,M[medio_alto],equivalencia SOC-ISCO,0.0,0.0,una_cada_vez
+W2,M[medio_alto],κ por clase,1.991214199497181e-12,2.5767862822469696,una_cada_vez
+W2,M[medio_alto],países,0.0,0.0,una_cada_vez
+W2,M[medio_alto],resto no aditivo,-1.2184631905307591e-12,-1.5767862822469696,una_cada_vez
+W2,M[medio_alto],total,7.72751008966422e-13,1.0,una_cada_vez
+W2,Dcub[medio_alto],tareas y calificadores,0.0028863806476489115,0.996052789503787,una_cada_vez
+W2,Dcub[medio_alto],equivalencia SOC-ISCO,3.2176552898256204e-06,0.0011103714022275637,una_cada_vez
+W2,Dcub[medio_alto],κ por clase,0.0,0.0,una_cada_vez
+W2,Dcub[medio_alto],países,3.3919076880959476e-05,0.011705036607764355,una_cada_vez
+W2,Dcub[medio_alto],resto no aditivo,-2.5698430799085854e-05,-0.008868197513778764,una_cada_vez
+W2,Dcub[medio_alto],total,0.0028978189490206107,1.0,una_cada_vez
+W2,V[medio_alto],tareas y calificadores,0.0032117275828953394,0.8310870923308767,una_cada_vez
+W2,V[medio_alto],equivalencia SOC-ISCO,3.2808572040550563e-06,0.0008489755135498928,una_cada_vez
+W2,V[medio_alto],κ por clase,0.001509039395911082,0.3904886486760769,una_cada_vez
+W2,V[medio_alto],países,2.3778867714391487e-05,0.006153171312823071,una_cada_vez
+W2,V[medio_alto],resto no aditivo,-0.0008833369137466718,-0.22857788783332667,una_cada_vez
+W2,V[medio_alto],total,0.0038644897899781957,1.0,una_cada_vez
+W2,D[alto],tareas y calificadores,0.003218155457221925,0.9873730623743052,una_cada_vez
+W2,D[alto],equivalencia SOC-ISCO,1.0575451204030488e-06,0.00032446896304778286,una_cada_vez
+W2,D[alto],κ por clase,0.0,0.0,una_cada_vez
+W2,D[alto],países,3.0257200727689358e-05,0.009283313170695128,una_cada_vez
+W2,D[alto],resto no aditivo,9.840365402781492e-06,0.0030191554919518637,una_cada_vez
+W2,D[alto],total,0.003259310568472799,1.0,una_cada_vez
+W2,R[alto],tareas y calificadores,0.0008238038190513144,0.06052627965069185,una_cada_vez
+W2,R[alto],equivalencia SOC-ISCO,6.637297878678715e-07,4.8765366005765997e-05,una_cada_vez
+W2,R[alto],κ por clase,0.014960439094466357,1.0991691218081263,una_cada_vez
+W2,R[alto],países,1.2029524219649104e-05,0.0008838297785772939,una_cada_vez
+W2,R[alto],resto no aditivo,-0.002186256247899601,-0.1606279966034012,una_cada_vez
+W2,R[alto],total,0.013610679919625588,1.0,una_cada_vez
+W2,E[alto],tareas y calificadores,0.0008238038190513144,0.06052627965069185,una_cada_vez
+W2,E[alto],equivalencia SOC-ISCO,6.637297878678715e-07,4.8765366005765997e-05,una_cada_vez
+W2,E[alto],κ por clase,0.014960439094466357,1.0991691218081263,una_cada_vez
+W2,E[alto],países,1.2029524219649104e-05,0.0008838297785772939,una_cada_vez
+W2,E[alto],resto no aditivo,-0.002186256247899601,-0.1606279966034012,una_cada_vez
+W2,E[alto],total,0.013610679919625588,1.0,una_cada_vez
+W2,M[alto],tareas y calificadores,0.0,,una_cada_vez
+W2,M[alto],equivalencia SOC-ISCO,0.0,,una_cada_vez
+W2,M[alto],κ por clase,0.0,,una_cada_vez
+W2,M[alto],países,0.0,,una_cada_vez
+W2,M[alto],resto no aditivo,0.0,,una_cada_vez
+W2,M[alto],total,0.0,,una_cada_vez
+W2,Dcub[alto],tareas y calificadores,0.0032190561607881455,0.9873505132104745,una_cada_vez
+W2,Dcub[alto],equivalencia SOC-ISCO,1.0576673100373449e-06,0.0003244082455261152,una_cada_vez
+W2,Dcub[alto],κ por clase,3.084572483503081e-33,9.461016125534165e-31,una_cada_vez
+W2,Dcub[alto],países,3.0344031946734652e-05,0.009307136632294143,una_cada_vez
+W2,Dcub[alto],resto no aditivo,9.839387708612812e-06,0.0030179419117053463,una_cada_vez
+W2,Dcub[alto],total,0.00326029724775353,1.0,una_cada_vez
+W2,V[alto],tareas y calificadores,0.0036147080907176624,0.7851085853438619,una_cada_vez
+W2,V[alto],equivalencia SOC-ISCO,1.0458820792406608e-06,0.0002271638481065023,una_cada_vez
+W2,V[alto],κ por clase,0.001980808208485999,0.43022824841526647,una_cada_vez
+W2,V[alto],países,1.6325041718624934e-05,0.0035457719095774846,una_cada_vez
+W2,V[alto],resto no aditivo,-0.0010088004021517813,-0.21910976951681227,una_cada_vez
+W2,V[alto],total,0.004604086820849746,1.0,una_cada_vez
+W2,D[bajo+medio_bajo],tareas y calificadores,0.0029101614561046164,0.968449296042264,una_cada_vez
+W2,D[bajo+medio_bajo],equivalencia SOC-ISCO,3.770841830008843e-06,0.0012548682163658986,una_cada_vez
+W2,D[bajo+medio_bajo],κ por clase,3.084572483503081e-33,1.0264901433470532e-30,una_cada_vez
+W2,D[bajo+medio_bajo],países,6.365070709351945e-05,0.021181808434719125,una_cada_vez
+W2,D[bajo+medio_bajo],resto no aditivo,2.7387382164551985e-05,0.009114027306651007,una_cada_vez
+W2,D[bajo+medio_bajo],total,0.0030049703871926963,1.0,una_cada_vez
+W2,R[bajo+medio_bajo],tareas y calificadores,0.0005850539896469314,0.04869230673493732,una_cada_vez
+W2,R[bajo+medio_bajo],equivalencia SOC-ISCO,1.1822124006378545e-06,9.839202852448567e-05,una_cada_vez
+W2,R[bajo+medio_bajo],κ por clase,0.013701745813036502,1.1403556282645644,una_cada_vez
+W2,R[bajo+medio_bajo],países,0.00015185777645970676,0.012638671921413446,una_cada_vez
+W2,R[bajo+medio_bajo],resto no aditivo,-0.0024245127537070588,-0.2017849989494398,una_cada_vez
+W2,R[bajo+medio_bajo],total,0.01201532703783672,1.0,una_cada_vez
+W2,E[bajo+medio_bajo],tareas y calificadores,0.0006649621126422338,0.046354606215051934,una_cada_vez
+W2,E[bajo+medio_bajo],equivalencia SOC-ISCO,1.094940706606908e-06,7.632847694422206e-05,una_cada_vez
+W2,E[bajo+medio_bajo],κ por clase,0.016615365801834873,1.158259582343276,una_cada_vez
+W2,E[bajo+medio_bajo],países,8.839029331200493e-06,0.0006161700286096413,una_cada_vez
+W2,E[bajo+medio_bajo],resto no aditivo,-0.002945147840027312,-0.20530668706388178,una_cada_vez
+W2,E[bajo+medio_bajo],total,0.014345114044487602,1.0,una_cada_vez
+W2,M[bajo+medio_bajo],tareas y calificadores,3.30964595288312e-05,0.11476335007814409,una_cada_vez
+W2,M[bajo+medio_bajo],equivalencia SOC-ISCO,2.637809259225651e-07,0.0009146713327211709,una_cada_vez
+W2,M[bajo+medio_bajo],κ por clase,0.00025734984071457145,0.8923712772586097,una_cada_vez
+W2,M[bajo+medio_bajo],países,0.00015847832009649245,0.5495301669106426,una_cada_vez
+W2,M[bajo+medio_bajo],resto no aditivo,-0.0001607996473100005,-0.5575794655801174,una_cada_vez
+W2,M[bajo+medio_bajo],total,0.00028838875395581715,1.0,una_cada_vez
+W2,Dcub[bajo+medio_bajo],tareas y calificadores,0.0029101614561046164,0.968449296042264,una_cada_vez
+W2,Dcub[bajo+medio_bajo],equivalencia SOC-ISCO,3.770841830008843e-06,0.0012548682163658986,una_cada_vez
+W2,Dcub[bajo+medio_bajo],κ por clase,3.084572483503081e-33,1.0264901433470532e-30,una_cada_vez
+W2,Dcub[bajo+medio_bajo],países,6.365070709351945e-05,0.021181808434719125,una_cada_vez
+W2,Dcub[bajo+medio_bajo],resto no aditivo,2.7387382164551985e-05,0.009114027306651007,una_cada_vez
+W2,Dcub[bajo+medio_bajo],total,0.0030049703871926963,1.0,una_cada_vez
+W2,V[bajo+medio_bajo],tareas y calificadores,0.002926757475646602,0.885451881379544,una_cada_vez
+W2,V[bajo+medio_bajo],equivalencia SOC-ISCO,3.4178837144990065e-06,0.0010340356488441325,una_cada_vez
+W2,V[bajo+medio_bajo],κ por clase,0.0009603817960765927,0.2905508485942498,una_cada_vez
+W2,V[bajo+medio_bajo],países,4.912443517152628e-05,0.014861950095378376,una_cada_vez
+W2,V[bajo+medio_bajo],resto no aditivo,-0.000634298726566195,-0.1918987157180163,una_cada_vez
+W2,V[bajo+medio_bajo],total,0.003305382864043025,1.0,una_cada_vez
+W2,D[medio_alto+alto],tareas y calificadores,0.0030467146964212317,0.9964386170925341,una_cada_vez
+W2,D[medio_alto+alto],equivalencia SOC-ISCO,1.232321986456886e-06,0.0004030351832549971,una_cada_vez
+W2,D[medio_alto+alto],κ por clase,2.7761152351527725e-32,9.079381239912106e-30,una_cada_vez
+W2,D[medio_alto+alto],países,1.6157824170925308e-05,0.005284472481461109,una_cada_vez
+W2,D[medio_alto+alto],resto no aditivo,-6.500847551693754e-06,-0.0021261247572501585,una_cada_vez
+W2,D[medio_alto+alto],total,0.00305760399502692,1.0,una_cada_vez
+W2,R[medio_alto+alto],tareas y calificadores,0.0007582279406203613,0.055038874655311355,una_cada_vez
+W2,R[medio_alto+alto],equivalencia SOC-ISCO,7.903669582771413e-07,5.737180815669234e-05,una_cada_vez
+W2,R[medio_alto+alto],κ por clase,0.015376221143530213,1.1161418128415268,una_cada_vez
+W2,R[medio_alto+alto],países,5.943352627369806e-06,0.0004314209787923211,una_cada_vez
+W2,R[medio_alto+alto],resto no aditivo,-0.002364957447224668,-0.17166948028378703,una_cada_vez
+W2,R[medio_alto+alto],total,0.013776225356511553,1.0,una_cada_vez
+W2,E[medio_alto+alto],tareas y calificadores,0.0007582279406203613,0.05503886164443819,una_cada_vez
+W2,E[medio_alto+alto],equivalencia SOC-ISCO,7.903669582771413e-07,5.737179459432713e-05,una_cada_vez
+W2,E[medio_alto+alto],κ por clase,0.015376225557233432,1.1161418693774778,una_cada_vez
+W2,E[medio_alto+alto],países,5.943352627369806e-06,0.0004314208768068849,una_cada_vez
+W2,E[medio_alto+alto],resto no aditivo,-0.0023649586043067387,-0.17166952369331723,una_cada_vez
+W2,E[medio_alto+alto],total,0.0137762286131327,1.0,una_cada_vez
+W2,M[medio_alto+alto],tareas y calificadores,0.0,0.0,una_cada_vez
+W2,M[medio_alto+alto],equivalencia SOC-ISCO,0.0,0.0,una_cada_vez
+W2,M[medio_alto+alto],κ por clase,3.543933475185504e-13,2.5767862822475283,una_cada_vez
+W2,M[medio_alto+alto],países,0.0,0.0,una_cada_vez
+W2,M[medio_alto+alto],resto no aditivo,-2.1686026999477495e-13,-1.5767862822475283,una_cada_vez
+W2,M[medio_alto+alto],total,1.3753307752377543e-13,1.0,una_cada_vez
+W2,Dcub[medio_alto+alto],tareas y calificadores,0.0030471298429750925,0.9964259694449704,una_cada_vez
+W2,Dcub[medio_alto+alto],equivalencia SOC-ISCO,1.2323754376546997e-06,0.00040299263683043893,una_cada_vez
+W2,Dcub[medio_alto+alto],κ por clase,3.084572483503081e-33,1.008669891203898e-30,una_cada_vez
+W2,Dcub[medio_alto+alto],países,1.620649781581944e-05,0.005299601963029208,una_cada_vez
+W2,Dcub[medio_alto+alto],resto no aditivo,-6.509275372758912e-06,-0.0021285640448300835,una_cada_vez
+W2,Dcub[medio_alto+alto],total,0.0030580594408558077,1.0,una_cada_vez
+W2,V[medio_alto+alto],tareas y calificadores,0.003420038327412956,0.8061757492456421,una_cada_vez
+W2,V[medio_alto+alto],equivalencia SOC-ISCO,1.260766821823965e-06,0.00029718954581916174,una_cada_vez
+W2,V[medio_alto+alto],κ por clase,0.0017666732415345502,0.4164424453230319,una_cada_vez
+W2,V[medio_alto+alto],países,9.706370753287671e-06,0.002287997959486854,una_cada_vez
+W2,V[medio_alto+alto],resto no aditivo,-0.0009553800134483497,-0.22520338207397983,una_cada_vez
+W2,V[medio_alto+alto],total,0.0042422986930742675,1.0,una_cada_vez
+W2,H1a,tareas y calificadores,0.0005850539896469314,0.04869230673493732,una_cada_vez
+W2,H1a,equivalencia SOC-ISCO,1.1822124006378545e-06,9.839202852448567e-05,una_cada_vez
+W2,H1a,κ por clase,0.013701745813036502,1.1403556282645644,una_cada_vez
+W2,H1a,países,0.00015185777645970676,0.012638671921413446,una_cada_vez
+W2,H1a,resto no aditivo,-0.0024245127537070588,-0.2017849989494398,una_cada_vez
+W2,H1a,total,0.01201532703783672,1.0,una_cada_vez
+W2,H1b,tareas y calificadores,7.528269888053103e-05,0.13413190389898247,una_cada_vez
+W2,H1b,equivalencia SOC-ISCO,8.308579258256987e-07,0.0014803475050411796,una_cada_vez
+W2,H1b,κ por clase,0.00036591416987333557,0.6519527726631362,una_cada_vez
+W2,H1b,países,0.00016441412912786635,0.2929382247946622,una_cada_vez
+W2,H1b,resto no aditivo,-4.518314932391691e-05,-0.08050324886182203,una_cada_vez
+W2,H1b,total,0.0005612587064836417,1.0,una_cada_vez
+W2,H1b_E,tareas y calificadores,3.168322145517788e-05,0.05909934957682227,una_cada_vez
+W2,H1b_E,equivalencia SOC-ISCO,6.87730391884034e-07,0.0012828373182335322,una_cada_vez
+W2,H1b_E,κ por clase,0.0004926354585773649,0.9189228191833304,una_cada_vez
+W2,H1b_E,países,2.1622083664244638e-05,0.04033210710155413,una_cada_vez
+W2,H1b_E,resto no aditivo,-1.052747636099945e-05,-0.019637113179940213,una_cada_vez
+W2,H1b_E,total,0.000536101017727672,1.0,una_cada_vez
+W2,H1b_M,tareas y calificadores,3.30964595288312e-05,0.11476335007814406,una_cada_vez
+W2,H1b_M,equivalencia SOC-ISCO,2.637809259225651e-07,0.0009146713327211707,una_cada_vez
+W2,H1b_M,κ por clase,0.00025734984071457145,0.8923712772586094,una_cada_vez
+W2,H1b_M,países,0.00015847832009649243,0.5495301669106425,una_cada_vez
+W2,H1b_M,resto no aditivo,-0.00016079964731000046,-0.5575794655801172,una_cada_vez
+W2,H1b_M,total,0.0002883887539558172,1.0,una_cada_vez
+W2,H1c_pendiente,tareas y calificadores,9.328072879522119e-06,0.126385843734152,una_cada_vez
+W2,H1c_pendiente,equivalencia SOC-ISCO,7.765496445866606e-08,0.0010521453176893377,una_cada_vez
+W2,H1c_pendiente,κ por clase,5.341038221190672e-05,0.7236560334808615,una_cada_vez
+W2,H1c_pendiente,países,1.9894690347400596e-05,0.26955269945475896,una_cada_vez
+W2,H1c_pendiente,resto no aditivo,-8.90448947543308e-06,-0.12064672198746162,una_cada_vez
+W2,H1c_pendiente,total,7.380631092785501e-05,1.0,una_cada_vez
+W2,H2a,tareas y calificadores,0.0008093344331009159,0.9314510101482931,una_cada_vez
+W2,H2a,equivalencia SOC-ISCO,2.3064218213915245e-05,0.02654426708538827,una_cada_vez
+W2,H2a,κ por clase,7.711431208757702e-34,8.874971946474453e-31,una_cada_vez
+W2,H2a,países,3.505467815440864e-05,0.04034390981271384,una_cada_vez
+W2,H2a,resto no aditivo,1.4430744028914606e-06,0.0016608129536047622,una_cada_vez
+W2,H2a,total,0.0008688964038721312,1.0,una_cada_vez
+W2,H3a,tareas y calificadores,6.651422493363629e-05,0.873511286980028,una_cada_vez
+W2,H3a,equivalencia SOC-ISCO,1.814927937879142e-06,0.023834902088607213,una_cada_vez
+W2,H3a,κ por clase,0.0,0.0,una_cada_vez
+W2,H3a,países,1.4882888953251407e-05,0.1954524990181639,una_cada_vez
+W2,H3a,resto no aditivo,-7.066231318305605e-06,-0.09279868808679903,una_cada_vez
+W2,H3a,total,7.614581050646123e-05,1.0,una_cada_vez
+W2,G[bajo+medio_bajo],tareas y calificadores,4.2359114862574834e-05,0.38869688917251255,una_cada_vez
+W2,G[bajo+medio_bajo],equivalencia SOC-ISCO,5.469408669255443e-06,0.05018854011114091,una_cada_vez
+W2,G[bajo+medio_bajo],κ por clase,7.530694539802443e-37,6.910336890716856e-33,una_cada_vez
+W2,G[bajo+medio_bajo],países,5.74458041738555e-05,0.5271357876771668,una_cada_vez
+W2,G[bajo+medio_bajo],resto no aditivo,3.7029140539592036e-06,0.03397878303917967,una_cada_vez
+W2,G[bajo+medio_bajo],total,0.00010897724175964499,1.0,una_cada_vez
+W2,G[bajo],tareas y calificadores,7.261148653122259e-05,0.5089549676294746,una_cada_vez
+W2,G[bajo],equivalencia SOC-ISCO,4.578810319707955e-06,0.03209420946156228,una_cada_vez
+W2,G[bajo],κ por clase,0.0,0.0,una_cada_vez
+W2,G[bajo],países,4.910559053214306e-05,0.3441953254732835,una_cada_vez
+W2,G[bajo],resto no aditivo,1.637191458262927e-05,0.1147554974356797,una_cada_vez
+W2,G[bajo],total,0.00014266780196570288,1.0,una_cada_vez
+W2,H3b,tareas y calificadores,8.817114945860785e-05,0.5614367425338942,una_cada_vez
+W2,H3b,equivalencia SOC-ISCO,2.095150001487996e-06,0.013341032743454457,una_cada_vez
+W2,H3b,κ por clase,0.0,0.0,una_cada_vez
+W2,H3b,países,7.175542823082254e-05,0.4569083439697024,una_cada_vez
+W2,H3b,resto no aditivo,-4.9761644442541e-06,-0.031686119247051,una_cada_vez
+W2,H3b,total,0.0001570455632466643,1.0,una_cada_vez
+W2,H3b_solo_bajo,tareas y calificadores,0.0001876430609612516,0.743036120015768,una_cada_vez
+W2,H3b_solo_bajo,equivalencia SOC-ISCO,1.8553668520529634e-06,0.007346952132911465,una_cada_vez
+W2,H3b_solo_bajo,κ por clase,4.819644505473564e-35,1.908501137668984e-31,una_cada_vez
+W2,H3b_solo_bajo,países,6.234340638311105e-05,0.24686978857714814,una_cada_vez
+W2,H3b_solo_bajo,resto no aditivo,6.937504226330656e-07,0.002747139274172361,una_cada_vez
+W2,H3b_solo_bajo,total,0.00025253558461904867,1.0,una_cada_vez
+W2,H3c,tareas y calificadores,3.564645494475565e-05,0.09196557368932234,una_cada_vez
+W2,H3c,equivalencia SOC-ISCO,3.3753579217402157e-07,0.0008708207538750122,una_cada_vez
+W2,H3c,κ por clase,0.00028731248226565906,0.7412478267646626,una_cada_vez
+W2,H3c,países,1.0336254089329106e-05,0.02666687440860387,una_cada_vez
+W2,H3c,resto no aditivo,5.397378167816097e-05,0.1392489043835361,una_cada_vez
+W2,H3c,total,0.00038760650877007883,1.0,una_cada_vez
+W2,H3c_E,tareas y calificadores,2.290182612102842e-05,0.049558983295871314,una_cada_vez
+W2,H3c_E,equivalencia SOC-ISCO,3.475783563019126e-07,0.0007521509360407007,una_cada_vez
+W2,H3c_E,κ por clase,0.00038064842104776895,0.8237137353420378,una_cada_vez
+W2,H3c_E,países,2.457336783664007e-06,0.005317615808029981,una_cada_vez
+W2,H3c_E,resto no aditivo,5.5757346826111045e-05,0.1206575146180201,una_cada_vez
+W2,H3c_E,total,0.0004621125091348744,1.0,una_cada_vez
+W2,H3c_salario_comun,tareas y calificadores,2.8763443059061206e-05,0.06987327677861206,una_cada_vez
+W2,H3c_salario_comun,equivalencia SOC-ISCO,3.4420539940275837e-07,0.0008361571697719634,una_cada_vez
+W2,H3c_salario_comun,κ por clase,0.0003265794967089754,0.7933396400740504,una_cada_vez
+W2,H3c_salario_comun,países,5.4259102118222774e-06,0.013180832532047005,una_cada_vez
+W2,H3c_salario_comun,resto no aditivo,5.053849990983546e-05,0.12277009344551848,una_cada_vez
+W2,H3c_salario_comun,total,0.0004116515552890971,1.0,una_cada_vez
+W2,H3c_M,tareas y calificadores,3.0994022349266144e-06,0.15082029146735193,una_cada_vez
+W2,H3c_M,equivalencia SOC-ISCO,1.464778334572714e-08,0.0007127771054232006,una_cada_vez
+W2,H3c_M,κ por clase,1.117619408331054e-05,0.5438457874702088,una_cada_vez
+W2,H3c_M,países,8.909757930094519e-06,0.4335585335706589,una_cada_vez
+W2,H3c_M,resto no aditivo,-2.649702037080573e-06,-0.12893738961364276,una_cada_vez
+W2,H3c_M,total,2.0550299994596826e-05,1.0,una_cada_vez

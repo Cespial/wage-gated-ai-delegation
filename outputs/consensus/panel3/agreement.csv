@@ -1,0 +1,33 @@
+estadistico,panel,valor,ic_lo,ic_hi,n,umbral,cumple,objetivo,cumple_objetivo,brecha_min_dias,brecha_ok_7d,nota
+kappa_w_cuadratico,sonnet-openai,0.7586052759648105,0.7524735887581945,0.7646572920956654,18796,,,,,,,
+kappa_w_cuadratico,sonnet-gemma,0.6103359441815984,0.6014493470596974,0.6195926896309554,18796,,,,,,,
+kappa_w_cuadratico,openai-gemma,0.7034578414926556,0.6950791538709689,0.7128731869366983,18796,,,,,,,
+alfa_krippendorff_ordinal,sonnet-openai-gemma,0.6546939640855356,0.6468230949197429,0.6621025098707433,18796,0.67,False,0.8,False,,,
+alfa_krippendorff_ordinal,sonnet-openai,0.7002999623971609,0.6917924362944916,0.7088811040425953,18796,,,,,,,
+alfa_krippendorff_ordinal,sonnet-gemma,0.5655096020336192,0.5543846411339284,0.576136138015896,18796,,,,,,,
+alfa_krippendorff_ordinal,openai-gemma,0.6785013913165604,0.6683444572036947,0.6877931368118354,18796,,,,,,,
+kappa_w_test_retest,sonnet,0.9139822294840414,0.9027681584146595,0.924649063590576,1880,0.8,True,,,57.5690625,True,
+spearman_Do_isco4_con_imputados,sin_sonnet~sin_openai,0.9816381604864682,0.9654860357388538,0.9782902852739781,433,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_sin_imputados,sin_sonnet~sin_openai,0.9816736711866592,0.9653676078620951,0.9782366689223294,426,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_oes_us,sin_sonnet~sin_openai,0.9833020637898687,0.948203564727955,0.9902485928705441,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_geih_co,sin_sonnet~sin_openai,0.9906191369606003,0.9699765478424014,0.9925,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_con_imputados,sin_sonnet~sin_gemma,0.9825045321864379,0.9665998674098534,0.9794774032265524,433,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_sin_imputados,sin_sonnet~sin_gemma,0.9825084836100846,0.9662968465345938,0.9794013013332116,426,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_oes_us,sin_sonnet~sin_gemma,0.9816135084427765,0.9489493433395869,0.9902485928705441,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_geih_co,sin_sonnet~sin_gemma,0.9887429643527204,0.9714774859287054,0.992875234521576,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_con_imputados,sin_openai~sin_gemma,0.9985446778002388,0.9971475159218396,0.9982245286816991,433,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_sin_imputados,sin_openai~sin_gemma,0.9985318215037697,0.9971022612716648,0.9982106895871934,426,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_oes_us,sin_openai~sin_gemma,0.99812382739212,0.9932457786116322,0.9986913696060039,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_geih_co,sin_openai~sin_gemma,0.9973733583489681,0.9939962476547844,0.9988742964352718,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_con_imputados,sin_sonnet~panel3,0.9977180155781874,0.995574248035293,0.9972562714988494,433,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_sin_imputados,sin_sonnet~panel3,0.997686553269385,0.995502848331774,0.9972316905567224,426,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_oes_us,sin_sonnet~panel3,0.9973733583489681,0.9928705440900563,0.9990619136960601,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_geih_co,sin_sonnet~panel3,0.9983114446529079,0.9951219512195122,0.999249530956848,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_con_imputados,sin_openai~panel3,0.9853131818170942,0.9703185811170594,0.9822430541427285,433,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_sin_imputados,sin_openai~panel3,0.9853858544704095,0.9702529153264688,0.9821792858180207,426,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_oes_us,sin_openai~panel3,0.9859287054409004,0.948405253283302,0.9909943714821763,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_geih_co,sin_openai~panel3,0.9913696060037523,0.9727908067542211,0.9938086303939961,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_con_imputados,sin_gemma~panel3,0.9847730483600582,0.9697031558424121,0.9816881713189148,433,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco4_sin_imputados,sin_gemma~panel3,0.9847863666349188,0.969518199153106,0.9815752193637193,426,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_oes_us,sin_gemma~panel3,0.9834896810506566,0.9508395872420261,0.9898733583489682,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro
+spearman_Do_isco2_w_geih_co,sin_gemma~panel3,0.9891181988742962,0.9731707317073172,0.9936210131332082,40,0.9,True,,,,,P04-2 pendiente: Fable fija qué variante es el criterio del preregistro

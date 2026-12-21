@@ -1,0 +1,250 @@
+{
+ "etiqueta": "",
+ "valido": true,
+ "n_errores_por_tipo": {},
+ "n_tareas": 18796,
+ "pendientes": [
+  "PENDIENTE P04-1: corrida con --regla-par min --regla-par-continuas mediana; requiere ratificación",
+  "PENDIENTE P04-2: variante de D_o que sirve de criterio",
+  "PENDIENTE P04-3: calificación inválida; corrida con --faltantes detener",
+  "PENDIENTE P04-4: no aplica a 04a; se fija en 04b con --columnas (minutos y share de la muestra de agentes)",
+  "PENDIENTE P04-5: G2b-8: kappa entre versiones calculado; piloto ['0.40.19'], corrida ['0.40.22']; kappa_w = 1.0000, n = 50",
+  "PENDIENTE P04-6: Sonnet del ADI sin ID exacto del modelo (modelo='sonnet'); falta ratificar que se acepta y se declara",
+  "PENDIENTE P04-7: test-retest de sonnet: brecha mínima 57.57 días (cumple >= 7)",
+  "PENDIENTE P04-7: sin test-retest de openai",
+  "PENDIENTE P04-7: sin test-retest de gemma"
+ ],
+ "errores": [],
+ "fuentes": {
+  "sonnet": {
+   "fuente": "data/raw/adi/release_v2026.1/ratings_sonnet.jsonl.gz",
+   "tipo": "adi_jsonl",
+   "sha256": "727fd29f4c547bfcb2ddc6810fa6d56fd8bbfb78ec2279f44470c0551fbe93fc",
+   "n_esperado": 18796,
+   "n_faltantes": 0,
+   "faltantes_ej": [],
+   "n_sobrantes": 0,
+   "sobrantes_ej": [],
+   "n_duplicados": 0,
+   "n_leidas": 18796,
+   "n_validas": 18796,
+   "n_invalidas": 0,
+   "json_valido_final_pct": 100.0,
+   "json_valido_primer_intento_pct": null,
+   "umbral_pct": 99.0,
+   "cumple_final": true,
+   "modelo_declarado": "sonnet",
+   "id_exacto_registrado": false
+  },
+  "openai": {
+   "fuente": "outputs/api_raw/ratings/openai",
+   "tipo": "carpeta_03c",
+   "sha256_manifiesto": "caf09e28a4ad6d750fefe38366419c71ae27c1d6284741b115e513119d766b9a",
+   "n_esperado": 18796,
+   "n_faltantes": 0,
+   "faltantes_ej": [],
+   "n_sobrantes": 0,
+   "sobrantes_ej": [],
+   "n_leidas": 18796,
+   "n_validas": 18796,
+   "n_invalidas": 0,
+   "json_valido_final_pct": 100.0,
+   "json_valido_primer_intento_pct": 99.99467971908916,
+   "umbral_pct": 99.0,
+   "cumple_final": true,
+   "identidad": {
+    "rater": {
+     "openai": 18796
+    },
+    "model": {
+     "gpt-6.2-sol": 18796
+    },
+    "via": {
+     "codex": 18796
+    },
+    "cli_version": {
+     "codex-cli 0.172.0": 18796
+    },
+    "digest": {
+     "None": 18796
+    },
+    "ollama_version": {
+     "None": 18796
+    },
+    "ollama_url": {
+     "None": 18796
+    },
+    "parent_model": {
+     "None": 18796
+    },
+    "rubrica_sha256": {
+     "bcd076fb705f0f363f4a7eb2c2a403f16653f22f898eeb7d83bada74a0ea0e46": 18796
+    }
+   },
+   "avisos": {
+    "raw_no_coincide": {
+     "n": 0,
+     "ej": []
+    },
+    "tipos_no_enteros": {
+     "n": 0,
+     "ej": []
+    }
+   }
+  },
+  "gemma": {
+   "fuente": "outputs/api_raw/ratings/gemma_ollama04022",
+   "tipo": "carpeta_03c",
+   "sha256_manifiesto": "740fd06ed756152425ad3d4300cf009da023f4a20e4ea35211fbbc1e978f2acc",
+   "n_esperado": 18796,
+   "n_faltantes": 0,
+   "faltantes_ej": [],
+   "n_sobrantes": 0,
+   "sobrantes_ej": [],
+   "n_leidas": 18796,
+   "n_validas": 18796,
+   "n_invalidas": 0,
+   "json_valido_final_pct": 100.0,
+   "json_valido_primer_intento_pct": 100.0,
+   "umbral_pct": 99.0,
+   "cumple_final": true,
+   "identidad": {
+    "rater": {
+     "gemma": 18796
+    },
+    "model": {
+     "gemma3:27b": 18796
+    },
+    "via": {
+     "ollama": 18796
+    },
+    "cli_version": {
+     "None": 18796
+    },
+    "digest": {
+     "6be2e2ba6843b9255820e2de2cbbe75cfdef0294ac7a531572e654d6e0eefe7d": 18796
+    },
+    "ollama_version": {
+     "0.40.22": 18796
+    },
+    "ollama_url": {
+     "http://127.0.0.1:11535": 18746,
+     "http://127.0.0.1:11435": 50
+    },
+    "parent_model": {
+     "dhiltgen/gemma3:27b-it-q4_K_M-llamacpp": 18796
+    },
+    "rubrica_sha256": {
+     "bcd076fb705f0f363f4a7eb2c2a403f16653f22f898eeb7d83bada74a0ea0e46": 18796
+    }
+   },
+   "avisos": {
+    "raw_no_coincide": {
+     "n": 0,
+     "ej": []
+    },
+    "tipos_no_enteros": {
+     "n": 0,
+     "ej": []
+    }
+   }
+  },
+  "sonnet_retest": {
+   "fuente": "outputs/api_raw/ratings/sonnet_retest",
+   "tipo": "carpeta_03c",
+   "sha256_manifiesto": "51056952349a9f131efc871073593a7e9ce2f353359268172efc4857831f54fc",
+   "n_esperado": 1880,
+   "n_faltantes": 0,
+   "faltantes_ej": [],
+   "n_sobrantes": 0,
+   "sobrantes_ej": [],
+   "n_leidas": 1880,
+   "n_validas": 1880,
+   "n_invalidas": 0,
+   "json_valido_final_pct": 100.0,
+   "json_valido_primer_intento_pct": 100.0,
+   "umbral_pct": 99.0,
+   "cumple_final": true,
+   "identidad": {
+    "rater": {
+     "sonnet": 1880
+    },
+    "model": {
+     "claude-sonnet-5-5": 1880
+    },
+    "via": {
+     "claude": 1880
+    },
+    "cli_version": {
+     "2.1.352 (Claude Code)": 1880
+    },
+    "digest": {
+     "None": 1880
+    },
+    "ollama_version": {
+     "None": 1880
+    },
+    "ollama_url": {
+     "None": 1880
+    },
+    "parent_model": {
+     "None": 1880
+    },
+    "rubrica_sha256": {
+     "bcd076fb705f0f363f4a7eb2c2a403f16653f22f898eeb7d83bada74a0ea0e46": 1880
+    }
+   },
+   "avisos": {
+    "raw_no_coincide": {
+     "n": 0,
+     "ej": []
+    },
+    "tipos_no_enteros": {
+     "n": 0,
+     "ej": []
+    }
+   }
+  }
+ },
+ "n_prompt_comparados": 18796,
+ "ollama_G2b8": {
+  "version_piloto": [
+   "0.40.19"
+  ],
+  "version_corrida": [
+   "0.40.22"
+  ],
+  "n_tareas_piloto_en_corrida": 50,
+  "n_archivos_identicos_al_piloto": 0,
+  "cambio_de_version": true,
+  "estado": "kappa entre versiones calculado",
+  "n": 50,
+  "kappa_w": 1.0
+ },
+ "version_esperada_vs_observada": [
+  {
+   "fuente": "openai",
+   "campo": "cli_version",
+   "esperada": [
+    "codex-cli 0.172.0"
+   ],
+   "observada": [
+    "codex-cli 0.172.0"
+   ],
+   "coincide": true,
+   "aviso": ""
+  },
+  {
+   "fuente": "gemma",
+   "campo": "ollama_version",
+   "esperada": [
+    "0.40.19"
+   ],
+   "observada": [
+    "0.40.22"
+   ],
+   "coincide": false,
+   "aviso": "AVISO: la versión observada difiere de la esperada"
+  }
+ ]
+}

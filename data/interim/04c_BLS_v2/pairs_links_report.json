@@ -1,0 +1,16 @@
+{
+ "max_dif": 5.551115123125783e-17,
+ "isco_afectados": [],
+ "pares_en_un_solo_lado": 0,
+ "imputados_iguales": true,
+ "base": "BLS",
+ "filas": 31006,
+ "tareas": 18796,
+ "sin_dwa": 0,
+ "sha256_script": "f789db697f589d88f40f66376bb523ef62a1edc381292bad420eac1a55b9f5ea",
+ "salidas_sha256": {
+  "pairs_links.parquet": "4920d42eb3d7da3d069625259c716c39853864954b5d640ab9e5618bb0c89ae0",
+  "tasks_meta.parquet": "171b1611120dcbf3ddfb1f80534706d68142a1924603e03b59d7772a3c1968dc"
+ },
+ "commit": "5ec2d1662d33d4fba5fda837c453adaf5139a320"
+}

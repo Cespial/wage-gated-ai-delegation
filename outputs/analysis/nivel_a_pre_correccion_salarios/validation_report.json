@@ -1,0 +1,43 @@
+{
+ "valido": true,
+ "modo": "oficial",
+ "calificador_fallido": null,
+ "errores": [],
+ "entradas_sha256": {
+  "consenso": "3d442642b34b31db2bd86439481919257eb6c18f841e17effdd71c26a3082ca7",
+  "ratings": "f2408a869dba04b5f13ce78b1548b2a042f63b2cb3065197471bde27dd3c9fbf",
+  "acuerdo": "12f0d6e3dd618624fcce62f13780f9c37f33a3b13f5903ede59d13f1326127d4",
+  "man04a": "361e15189815b5f9073555c25cd9c1d512b7a185cdd13b80243e92ac5ef24cc3",
+  "man04b": "06d18d9e82aa503f1d4d29b7ae559c128caa2f9b16402fce56da744a1ee7ac54",
+  "muestra": "043494d8e7431b5480654d5553c602bb6dd21aaaf88f02cb5455c2adbc749cc4",
+  "clases": "c0b7f613fb11cb053922535ceb62fe11332b3fd1f8bc2832cd8a608438a190bb",
+  "tareas_meta": "171b1611120dcbf3ddfb1f80534706d68142a1924603e03b59d7772a3c1968dc",
+  "enlaces": "4920d42eb3d7da3d069625259c716c39853864954b5d640ab9e5618bb0c89ae0",
+  "ejecuciones": "8e979102fc31ec4511f2f60665640ee7df15e0e990c6d79f29494f6c72b247ad",
+  "panel": "feee9b78bd1753445e43afef1ed370a6b99c44bb3a486cbefb75760989f69c90",
+  "pesos4": "db9a028d21892d50dc70a500ac3a37fb51a1e1c5a338c78050ab73358926efc8",
+  "oews": "996e60358d31c68bac4e5115020d9be27dc0a0290543a152fa95851d66023db7",
+  "precios": "406e0e1c51114b451668211a83def660977eed9690ea31cd130e24b1e7b3152e",
+  "adi": "7735d58e9afc8077ef5fa046aa15724f15fcba58e8feb9f41622af5298544879",
+  "haiku": "b111d1743f1e93156f72fcedf8b926e051d0f12cf8a3e8f7fe2211cc5f1b7aeb",
+  "inf04c": "e31fca618eb169d48610e4788100a139f3dc05251e4d6ec85325a1c358ca75e4",
+  "inf04d": "da0bffbf43c5c7231a75fef81c974b8d2bdfee84f97f4f2d3ab64cc37fe3615a",
+  "inf04e": "f4c95a9c30c400c7808b5c23000695b3561852c9875ed89e32cd1dff23df416c"
+ },
+ "filas": {
+  "consenso": 18796,
+  "ratings": 56388,
+  "acuerdo": 34,
+  "muestra": 1200,
+  "clases": 12818,
+  "tareas_meta": 18796,
+  "enlaces": 31006,
+  "ejecuciones": 1200,
+  "panel": 3716,
+  "pesos4": 433,
+  "oews": 40,
+  "precios": 121,
+  "adi": 18796,
+  "haiku": 18793
+ }
+}

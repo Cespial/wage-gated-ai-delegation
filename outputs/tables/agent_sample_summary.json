@@ -1,0 +1,36 @@
+{
+ "semilla": 20261214,
+ "elegibles": 9405,
+ "clases": 14,
+ "cortes_minutos_terciles": [
+  75.0,
+  210.0
+ ],
+ "elegibles_por_nivel": {
+  "2": 8949,
+  "3": 456
+ },
+ "elegibles_por_tipo": {
+  "procesos_mentales": 3422,
+  "interaccion": 2931,
+  "produccion_trabajo": 1603,
+  "informacion_entrada": 1449
+ },
+ "muestra_1200_por_nivel": {
+  "2": 1128,
+  "3": 72
+ },
+ "muestra_300_por_nivel": {
+  "2": 270,
+  "3": 30
+ },
+ "clases_con_menos_de_12_en_300": [],
+ "minimo_por_clase_300": 14,
+ "instancias_300": 600,
+ "instancias_por_generador_300": {
+  "claude-sonnet-5-5": 300,
+  "gpt-6.2-sol": 300
+ },
+ "consenso": "ADI v2026.1",
+ "anidada": true
+}
